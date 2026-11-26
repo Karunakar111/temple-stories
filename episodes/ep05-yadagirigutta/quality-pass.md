@@ -21,3 +21,11 @@ Quote (replaces N5-N8 of the earlier quote):
   Sequence 37.5. Still pending from earlier quote: N1 9, N2 1.5, N3 1.5, N4 1.5, N9 9 = 22.5. Higgsfield total 60.
   ElevenLabs 162 unchanged (line 2, uphill line, chant).
 Gate: 5 keyframes (7.5) first, then the entrance side by side on E1, then clips (30).
+
+## Keyframes (26 Nov, 16:42 approval, 7.5 credits spent)
+Jobs: E1 9f0dd920, W f8b6e878, U 01d68265, R c3b98d6e, A ecfa82e8 (nano_banana_2, 1k, 1.5 each).
+Sheet: publishing/ep05/ep05-keyframes-sheet.png. Dream look of E1: assets/ep05-E1-dream-plate.png.
+Pass: E1 (full mouth, leaning arch, flat slab cap, matches S08's arch), W (eyes open, sitting up), R (eyes open, looking toward the light, hand to chest). Same face, orange sari, green border in W, U, R.
+Fail: A redrew the entrance as a symmetrical dolmen, not E1; a second woman in the group wears her sari. U reads as walking downhill (toward camera, slope rising behind).
+Retry quote (not spent): A as a direct edit of E1 adding the group from behind, 1.5. U side-on, climbing left to right up the slope, 1.5. Total 3.
+New connection line (user, 16:42): ఆమెకు కలలో కనిపించిన చోటే… వాళ్లు వెతుకుతున్న ఆ గుహ (replaces ఎన్నాళ్లుగానో వాళ్లు వెతుకుతున్న చోటు ఆ గుహ). About 50 ElevenLabs credits; narration batch now about 212.
