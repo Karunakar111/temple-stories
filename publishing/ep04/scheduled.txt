@@ -5,3 +5,7 @@ Stored post re-checked: Instagram caption equals instagram-caption.txt (normaliz
 Update 26 Nov ~15:30 IST (approved 15:10): split into two posts, both Today 6:00 PM IST.
 - Instagram only: the original post, full 88 s film, cover thumbnail, caption normalized SHA-256 f8a5859490e0ba51 (matches instagram-caption.txt).
 - YouTube only: new post, 59.3 s cut srikalahasti-ep04-youtube.mp4 (publish encode 33,380,851 bytes, sha256 468c86f2acc405ef..., matched in the page before attaching), Post as Shorts, Public, title "శ్రీకాళహస్తి పేరు వెనుక కథ | సాలెపురుగు, పాము, ఏనుగు | Srikalahasti Temple Story #Shorts", description SHA-256 411824ada8455588.
+
+LIVE (checked 26 Nov 18:15 IST)
+- Instagram (full 88 s), published 6:02 PM: https://www.instagram.com/reel/DgNHAXNgWmj/
+- YouTube (59 s cut, Public, Shorts), published 6:00 PM: https://www.youtube.com/shorts/nc65F3hnYzI
