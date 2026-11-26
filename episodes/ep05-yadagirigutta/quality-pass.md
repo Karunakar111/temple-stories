@@ -38,3 +38,9 @@ Sequence: publishing/ep05/ep05-discovery-sequence-v3.mp4 (32.5 s, -14.3 LUFS, pe
 Waking shot cropped (cx .5, cy .66, z 1.45) to her, the mat and the lamp.
 Session spend: Higgsfield 40.5, ElevenLabs 211.
 Open: line 2 and the chant are recorded but sit outside this sequence; the full film re-cut uses them.
+
+## Five forms (26 Nov, 18:20 approval, 7.5 credits spent)
+Jobs: F1 Jwala 0f18fe13, F2 Yogananda 207d0724, F3 Gandabherunda 76126f95, F4 Ugra 624cf10f (edit of E1), F5 Lakshmi 37e9... e370c6d6. nano_banana_2 1k.
+References: Incredible India (serpentine Jwala, Yogananda in yoga pose); Outlook (Jwala as flame); Anudinam (serpent-head image with tail; Yogananda in padmasana; Lakshmi on the Lord's lap and silver utsava murthis; Ugra as the wide cave entrance; Gandabherunda as a lamp in the crevice under the Anjaneya shrine); Wikipedia and Hare Krsna Sun (horizontal gap below Hanuman, "without an image").
+Composite: assets/ep05-F6-pancha-composite.png (two rows, 3 + 2, Telugu names, భావచిత్రం mark). Sheet: publishing/ep05/ep05-five-forms-sheet.png.
+Flag: F1 reads as a stone snake with an eye and mouth line, not a plain rock formation. Retry quote 1.5, not spent.
