@@ -29,3 +29,12 @@ Pass: E1 (full mouth, leaning arch, flat slab cap, matches S08's arch), W (eyes 
 Fail: A redrew the entrance as a symmetrical dolmen, not E1; a second woman in the group wears her sari. U reads as walking downhill (toward camera, slope rising behind).
 Retry quote (not spent): A as a direct edit of E1 adding the group from behind, 1.5. U side-on, climbing left to right up the slope, 1.5. Total 3.
 New connection line (user, 16:42): ఆమెకు కలలో కనిపించిన చోటే… వాళ్లు వెతుకుతున్న ఆ గుహ (replaces ఎన్నాళ్లుగానో వాళ్లు వెతుకుతున్న చోటు ఆ గుహ). About 50 ElevenLabs credits; narration batch now about 212.
+
+## Retry, animation, narration (26 Nov, 16:57 approval)
+Retries (3): U2 51786ce2 (profile, climbing lower left to upper right, path under feet) pass. A2 60196fec (E1 untouched, group from behind, other women cream/red border and pale blue) pass.
+Clips (30, kling3_0 pro 5 s, sound off): W cf5d7556 (S07 -> W), U 0cd54289, R 1c25878d, A 46c716cb. All pass on the frame check.
+Narration (211 ElevenLabs, one take each, voice JWn8KOVJuYWznmih5YXL, eleven_v4): line 2 revised 84, uphill line 59, recognition line 52, chant 16. Files in takes/.
+Sequence: publishing/ep05/ep05-discovery-sequence-v3.mp4 (32.5 s, -14.3 LUFS, peak -1.3 dBFS) + .te.srt, built by scripts/ops/ep05/discovery_v3.py with the pipeline bed and mix.
+Waking shot cropped (cx .5, cy .66, z 1.45) to her, the mat and the lamp.
+Session spend: Higgsfield 40.5, ElevenLabs 211.
+Open: line 2 and the chant are recorded but sit outside this sequence; the full film re-cut uses them.
