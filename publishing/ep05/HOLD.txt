@@ -1,1 +1,1 @@
-HOLD (26 Nov 2026): review package v2 sent. Do not schedule until Karunakar approves this export.
+HOLD (26 Nov 2026): release package ready for Karunakar's review. Do not schedule until approved.

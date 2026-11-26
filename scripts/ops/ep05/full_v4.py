@@ -111,7 +111,7 @@ add('p02', lambda o, d: animate(S02, d, o, lambda u: (lerp(1.0, 1.75, ease(u)), 
 T_AN = f3(18.56) - .10   # Anjaneya appears on "ఆంజనేయుణ్ని పంపాడు"
 add('p03', lambda o, d: clip(A / 'ep05-S03-clip.mp4', d, o, d, .46, .66, 1.6), 11.75, T_AN)
 # 4 Anjaneya shows the way: a light leads, the rishi's lamp follows to the foot of the hill
-add('p04', lambda o, d: clip(A / 'ep05-AN-clip.mp4', d, o, AN_TAKE, ss=AN_SS), T_AN, f3(22.43))
+add('p04', lambda o, d: clip(A / 'ep05-AN-clip.mp4', d, o, AN_TAKE, .58, .60, 1.2, ss=AN_SS), T_AN, f3(22.43))
 # 5 first darshan: his face lit from beyond frame
 S03 = A / 'ep05-S03-still.png'
 add('p05', lambda o, d: animate(S03, d, o, lambda u: (lerp(2.9, 3.1, u), .44, .42),
@@ -153,7 +153,7 @@ for k, img in enumerate(FORMS):
 add('p19c', lambda o, d: still(A / 'ep05-F6-pancha-composite.png', d, o, .5, .5, 1.0, 1.02), FORM_CUTS[5], f6(76.50))
 # 20 recap: the guiding light again, 21 the dream entrance, 22 the villagers at the cave, 23 the temple today
 T_RECAP_AN = f6(78.05)   # just after "ఆంజనేయుడు"
-add('p20a', lambda o, d: clip(A / 'ep05-AN-clip.mp4', d, o, d, ss=AN_POINT), f6(76.50), T_RECAP_AN)
+add('p20a', lambda o, d: clip(A / 'ep05-AN-clip.mp4', d, o, d, .58, .60, 1.2, ss=AN_POINT), f6(76.50), T_RECAP_AN)
 add('p20', lambda o, d: guide_shot(d, o), T_RECAP_AN, f6(79.62))
 add('p21', lambda o, d: still(A / 'ep05-E1-dream-plate.png', d, o, .5, .5, 1.04, 1.12), f6(79.62), f6(82.20))
 add('p22', lambda o, d: clip(A / 'ep05-A-clip.mp4', d, o, d, ss=2.4), f6(82.20), f6(84.46))
