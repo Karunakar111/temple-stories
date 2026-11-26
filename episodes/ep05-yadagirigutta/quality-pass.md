@@ -44,3 +44,6 @@ Jobs: F1 Jwala 0f18fe13, F2 Yogananda 207d0724, F3 Gandabherunda 76126f95, F4 Ug
 References: Incredible India (serpentine Jwala, Yogananda in yoga pose); Outlook (Jwala as flame); Anudinam (serpent-head image with tail; Yogananda in padmasana; Lakshmi on the Lord's lap and silver utsava murthis; Ugra as the wide cave entrance; Gandabherunda as a lamp in the crevice under the Anjaneya shrine); Wikipedia and Hare Krsna Sun (horizontal gap below Hanuman, "without an image").
 Composite: assets/ep05-F6-pancha-composite.png (two rows, 3 + 2, Telugu names, భావచిత్రం mark). Sheet: publishing/ep05/ep05-five-forms-sheet.png.
 Flag: F1 reads as a stone snake with an eye and mouth line, not a plain rock formation. Retry quote 1.5, not spent.
+
+## Anjaneya shot (26 Nov 19:07 approval, 10.5)
+Start frame AN1 0495ae78 (1.5 spent): Yada consistent (face, beard, staff, pot). Fails: Anjaneya holds the mace with both hands and does not point; the hilltop shrine from S03 is in the background. Retry quote 1.5 (edit of AN1), not spent. Remaining approved: 9 (end frame 1.5 + clip 7.5).
