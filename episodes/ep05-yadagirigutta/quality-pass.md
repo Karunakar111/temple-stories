@@ -47,3 +47,4 @@ Flag: F1 reads as a stone snake with an eye and mouth line, not a plain rock for
 
 ## Anjaneya shot (26 Nov 19:07 approval, 10.5)
 Start frame AN1 0495ae78 (1.5 spent): Yada consistent (face, beard, staff, pot). Fails: Anjaneya holds the mace with both hands and does not point; the hilltop shrine from S03 is in the background. Retry quote 1.5 (edit of AN1), not spent. Remaining approved: 9 (end frame 1.5 + clip 7.5).
+Corrected start AN1b e9db64d2 (pass), end frame AN2 6925d276 (consistent but little change), clip AN 73ae39c7 from AN1b only (pass: pointing, Yada steps after him). Total 12.
