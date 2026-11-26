@@ -1,14 +1,19 @@
-EP05 · యాదగిరిగుట్ట నరసింహుడు · review export (24 Nov 2026)
+EP05 · యాదగిరిగుట్ట నరసింహుడు · review export v2 (26 Nov 2026)
 
-Actual spend
-- Higgsfield: 49.5 credits (stills 24, clips 25.5).
-- ElevenLabs: 1,152 credits, one narration take.
-- Approved quote: 49.5 Higgsfield / 1,152 ElevenLabs.
+Spend to date
+- 24 Nov first export: Higgsfield 49.5, ElevenLabs 1,152.
+- 26 Nov discovery sequence: Higgsfield 40.5 (keyframes 7.5, retries 3, clips 30), ElevenLabs 211 (four lines, one take each).
+- 26 Nov full edit v2: no paid calls.
 
-Film: 88.68 s, 1080x1920, verified by the pipeline (decode, loudness, sync 0 ms, SRT, cover).
+Files
+- yadagirigutta-ep05.mp4: 94.08 s, -14.6 LUFS, -1.5 dBTP. Instagram.
+- yadagirigutta-ep05-youtube.mp4: 58.37 s cut, -14.8 LUFS. YouTube.
+- yadagirigutta-ep05.te.srt: 34 cues (full film). cover-1080x1920.jpg: arrival frame.
+- Build: scripts/ops/ep05/full_v2.py, then blessing_tail.py (chant, gain 7), then limiter 0.82.
 
-Notes
-- S03 still and clip reframed on the rishi so the small hilltop shrine (temple not yet built in the story) stays out of frame.
-- Follows the devasthanam's second telling; the description names the better-known version.
-
-Posting is left to Karunakar after a full watch-through.
+Editorial
+- Uphill line not used: "she led the villagers" is not in the devasthanam account. The climb plays on music with a "ప్రతీకాత్మక చిత్రం" mark (climb to arrival).
+- Recognition line: ఆమెకు కలలో కనిపించిన చోటే… వాళ్లు వెతుకుతున్న ఆ గుహ.
+- Line 2 revised: the dream is no longer revealed before the search.
+- Five forms: five points of light on the cave wall, one per name; no figures.
+- The guide (Anjaneya) is not drawn: a light leads the rishi's lamp to the foot of the hill.
