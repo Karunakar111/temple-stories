@@ -28,8 +28,8 @@ Screen direction: today, home to temple = left to right. History: outward = left
 
 | # | Narration | Shot | Place | Picture / action | Type |
 |---|---|---|---|---|---|
-| 1 | సికింద్రాబాద్ ఉజ్జయిని మహంకాళి బోనాల్లో, అమ్మవారికి అన్నం వండి తలపై మోసుకెళ్లడం ఎందుకు? | B1 | Her doorstep | Close: she lifts the bonam onto her head-cloth and steadies it with one hand | clip |
-| 2-3 | ఆ కుండలో ఉన్నది … దాన్నే బోనం అంటారు. కొత్త మట్టికుండలో గానీ, ఇత్తడి పాత్రలో గానీ, పాలు, బెల్లంతో అన్నం వండుతారు. | B2 | Courtyard kitchen | New clay pot of rice on a wood fire, she stirs once (steam added locally) | still |
+| 1 | ఉజ్జయిని మహంకాళి బోనాల్లో, ఇంట్లో వండిన అన్నాన్ని కుండలో తలపై మోసుకొచ్చి అమ్మవారికి సమర్పిస్తారు. ఈ సమర్పణ వెనుక కథేంటి? (v4, recorded as L01) | B1 | Her doorstep | Close: she lifts the bonam onto her head-cloth and steadies it with one hand | clip |
+| 2-3 | ఆ కుండలో ఉన్న భోజనాన్నే బోనం అంటారు. (v4, L02) కొత్త మట్టికుండలో గానీ, ఇత్తడి పాత్రలో గానీ, పాలు, బెల్లంతో అన్నం వండుతారు. | B2 | Courtyard kitchen | New clay pot of rice on a wood fire, she stirs once (steam added locally) | still |
 | 4 | పసుపు, కుంకుమ, వేపాకులతో పాత్రను అలంకరిస్తారు. | B3 | Courtyard, low stool | Pot already turmeric and kumkum; she ties one band of neem leaves round its neck | clip, one action |
 | 5 | ఇంటి నుంచి బయల్దేరిన బోనం, డప్పుల చప్పుళ్ల మధ్య అమ్మవారి గుడికి చేరుతుంది. | B4 | Her lane | She walks left to right behind two drummers | clip |
 | 6 | ఈ బోనాలను లష్కర్ బోనాలని కూడా అంటారు. లష్కర్ అంటే సైనిక శిబిరం. | B5 | Cantonment | Tents and parade ground at dawn (ప్రతీకాత్మక చిత్రం) | still |
@@ -141,3 +141,7 @@ Sheet: bonalu-repairs-before-after.png
 - S8e first lamp: L14 5.48-6.49 s into the start of L15 -> 3 s, 4.5.
 - B10 offering at the door: L16 3.85 s -> 4 s, 6.
 Total 46.5. Alternative for S8: one 5 s clip from the outside start frame to the inside end frame, 7.5 (total 43.5), but the outside-to-inside change risks a morph.
+
+## 28 Nov record correction
+The recording uses the approved v4 opening (L01, L02 generated from exactly that text). Only the storyboard table above still showed the old hook; corrected, no re-record.
+Clips submitted (46.5): B1 922c594e 6 s, B3 0699a9f0 4 s, B4 40f7aab7 5 s, S6 a9ac2901 5 s, S8 carry fbd9947d 4 s, S8e lamp dd718850 3 s (image kept still), B10 6786f2ac 4 s.
