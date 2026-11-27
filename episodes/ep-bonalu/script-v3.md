@@ -145,3 +145,9 @@ Total 46.5. Alternative for S8: one 5 s clip from the outside start frame to the
 ## 28 Nov record correction
 The recording uses the approved v4 opening (L01, L02 generated from exactly that text). Only the storyboard table above still showed the old hook; corrected, no re-record.
 Clips submitted (46.5): B1 922c594e 6 s, B3 0699a9f0 4 s, B4 40f7aab7 5 s, S6 a9ac2901 5 s, S8 carry fbd9947d 4 s, S8e lamp dd718850 3 s (image kept still), B10 6786f2ac 4 s.
+
+## 28 Nov clip review (46.5 spent, no retries)
+- Pass: B1 offering, B3 neem knot then hands away, S6 lamp and full bow, B10 lift-down, S8e lamp lit with the wooden image still (image region diff 2.5/255, compression only).
+- B4: a flame appears on the pot from about 1 s. Breaks the approved no-flame BN0 design. Rough uses the B4r still. Redo would be 7.5.
+- S8 carry: from about 1.7 s the rear carriers vanish and the palanquin floats into the shrine. Rough uses 0-1.65 s at 0.5x. Redo would be 6.
+- Rough v1: 96.9 s, -14.2 LUFS, -1.2 dBTP, built by scripts/ops/bonalu/rough_v1.py plus blessing tail.
