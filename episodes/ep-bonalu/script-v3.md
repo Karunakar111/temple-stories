@@ -1,0 +1,62 @@
+# Bonalu · సికింద్రాబాద్ ఉజ్జయిని మహంకాళి (storyboard v3, 27 Nov 2026)
+
+No fixed length. Story attributed to the temple tradition. No em dashes. Release: Ashadam 2027.
+Continuity plan: continuity-layout.png (places, routes, screen direction, character specs).
+
+## References (checked 27 Nov 2026)
+| Reference | Source, date, licence | Use | Limitation |
+|---|---|---|---|
+| Commons File:Mahkli.jpg | Author Sharath, "Entrance to the Sri Ujjaini Mahankali Temple", taken 15 July 2006, 800x600, released into the public domain by the author (PD-self) | Period street context only | Shows a painted road arch over a busy street, with deity figures on top. Recent views (Google Maps user photos, Jul 2023 and Dec 2025) show the temple's own entrance differently: a pavilion with sculpted figures, a blue Telugu name board "శ్రీ ఉజ్జయిని మహాకాళి దేవస్థానము సికింద్రాబాద్", flex banners and a red iron grille gate. The 2006 arch is not today's entrance; Maps photos are copyrighted, used only to compare. |
+| Commons File:Hyderabad bonalu series (10).jpg | Author Storysbyharish, taken 13 July 2025, 4029x6044, CC BY-SA 4.0 (attribution + share-alike), Wiki Loves Folklore 2026 | Bonam pot details only (clay pot, turmeric and kumkum, neem sprigs, lid, head cloth) | Categorised "Mahakali Temple, Golconda", so Golconda Bonalu, not Lashkar. A real, identifiable woman: her face and likeness are not used. Credit in description if used. |
+| Telangana Tourism, Bonalu | Government | Bonam recipe and decoration (milk, jaggery, new earthen or brass pot, neem, turmeric, vermilion) | Text only |
+| Telangana Tourism, Ujjaini Mahankali | Government | Vow and wooden idol installed after the return | Text only |
+| Incredible India, Sri Ujjaini Mahankali Temple | Government | Appaiah, palanquin bearer, 1813 epidemic; deity: seated, sword, two-headed damaru, spear, amrut vessel, silver shield | Text only |
+| Temple site sriujjainimahakalimatha.org | Devasthanam, "© 2020 All Rights Reserved" | Deity photo "Sri Ujjaini Mahakali Amma" exists | Needs the Executive Officer's permission; not downloadable here |
+
+## Deity (B11): two options
+| | A. Written description (no permission needed) | B. Temple photo (needs EO permission) |
+|---|---|---|
+| Basis | Incredible India text | The Devasthanam's own photo |
+| Drawing | Devotee's view through the sanctum door, arati flame in front; seated goddess, four arms with sword, damaru, spear, amrut vessel; silver kavacham catching lamplight; face soft behind the flame | Drawn from the photo's posture, kavacham and alankaram |
+| On screen | "భావచిత్రం" | "భావచిత్రం" |
+| Description line | "వర్ణన ఆధారంగా గీసిన భావచిత్రం; ఆలయ విగ్రహ యథాతథ రూపం కాదు" | "దేవస్థానం అనుమతితో, ఆలయ చిత్రం ఆధారంగా గీసిన భావచిత్రం" |
+| Claim | Not presented as the exact Secunderabad idol | Closer resemblance, with permission |
+Plan: generate B11 last, so B replaces A if permission arrives in time.
+
+## Storyboard (17 shots + 2 reference sheets)
+Screen direction: today, home to temple = left to right. History: outward = left to right, return = right to left.
+
+| # | Narration | Shot | Place | Picture / action | Type |
+|---|---|---|---|---|---|
+| 1 | సికింద్రాబాద్ ఉజ్జయిని మహంకాళి బోనాల్లో, అమ్మవారికి అన్నం వండి తలపై మోసుకెళ్లడం ఎందుకు? | B1 | Her doorstep | Close: she lifts the bonam onto her head-cloth and steadies it with one hand | clip |
+| 2-3 | ఆ కుండలో ఉన్నది … దాన్నే బోనం అంటారు. కొత్త మట్టికుండలో గానీ, ఇత్తడి పాత్రలో గానీ, పాలు, బెల్లంతో అన్నం వండుతారు. | B2 | Courtyard kitchen | New clay pot of rice on a wood fire, she stirs once (steam added locally) | still |
+| 4 | పసుపు, కుంకుమ, వేపాకులతో పాత్రను అలంకరిస్తారు. | B3 | Courtyard, low stool | Pot already turmeric and kumkum; she ties one band of neem leaves round its neck | clip, one action |
+| 5 | ఇంటి నుంచి బయల్దేరిన బోనం, డప్పుల చప్పుళ్ల మధ్య అమ్మవారి గుడికి చేరుతుంది. | B4 | Her lane | She walks left to right behind two drummers | clip |
+| 6 | ఈ బోనాలను లష్కర్ బోనాలని కూడా అంటారు. లష్కర్ అంటే సైనిక శిబిరం. | B5 | Cantonment | Tents and parade ground at dawn (ప్రతీకాత్మక చిత్రం) | still |
+| 7 | ఆలయ సంప్రదాయం చెప్పే కథ ప్రకారం, ఒకప్పుడు సికింద్రాబాద్ నుంచి ఒక సైనిక దళం ఉజ్జయినికి బదిలీ అయింది. | S1 | Road out of the cantonment | The column marching away, left to right | still |
+| 8 | ఆ దళంలో పల్లకీ మోసే సురిటి అప్పయ్య కూడా ఉన్నాడు. | S2 | On the road | Appaiah close, palanquin pole on his right shoulder | still |
+| 9 | అదే సమయంలో ఇక్కడ మహమ్మారి వ్యాపించి, వేలమంది చనిపోయారట. | S3 | Secunderabad lane (then) | Dusk: doors shut, one lamp, empty lane (no illness shown) | still |
+| 10 | ఆ కబురు ఉజ్జయినికి చేరింది. | S4 | Ujjain camp | A messenger hands Appaiah a letter; his face falls | still |
+| 11 | అప్పయ్య, అతని సహచరులు ఉజ్జయిని మహంకాళి సన్నిధికి వెళ్లారు. | S5 | Ujjain doorway | They climb worn steps toward lamplight (భావచిత్రం) | still |
+| 12 | ప్రజలు గండం గట్టెక్కితే, తమ ఊరిలో అమ్మవారిని ప్రతిష్ఠిస్తామని మొక్కుకున్నారు. | S6 | Ujjain doorway | The vow: Appaiah lights a lamp at the threshold, joins palms, bows to the step; companions fold hands. No idol | clip |
+| 13 | మహమ్మారి తగ్గిందని కథ చెబుతుంది. | S7 | Secunderabad lane (same angle as S3) | Morning: doors open, a child runs out, a woman sweeps | still |
+| 14a | తిరిగొచ్చాక, | S7b | Return road | Appaiah and companions walking home right to left with bundles | still |
+| 14b | చెక్కతో చేసిన అమ్మవారి విగ్రహాన్ని సికింద్రాబాద్‌లో ప్రతిష్ఠించి, మొక్కు చెల్లించుకున్నారు. | S8 | New small shrine | The fulfilment: they carry a cloth-covered figure inside; Appaiah lights the first lamp. Figure stays covered | clip |
+| 15 | అలా సికింద్రాబాద్ ఉజ్జయిని మహంకాళి ఆలయం మొదలైందని ఆలయ కథ. | S9 | The small shrine | Dusk, first lamp burning, people gathering | still |
+| 16 | అందుకే ఈ బోనంలో మొక్కు ఉంది. కృతజ్ఞత ఉంది. | B10 | Temple entrance (today) | She lowers her bonam at the gate to offer it | clip |
+| 17 | ఈసారి ఉజ్జయిని మహంకాళి బోనాల్లో, తలపై బోనంతో వెళ్తున్న అమ్మను చూసినప్పుడు గుర్తు చేసుకోండి. | B12 | Mahankali Street | Her face under the bonam in the queue | still |
+| 18 | ఆ కుండలో ఉన్నది ఇంట్లో వండిన అన్నం మాత్రమే కాదు. ఒక మొక్కు. | B11 | Sanctum (today) | Darshan, option A or B; then the blessing tail "జై మహంకాళి తల్లీ" | still, local lamp flicker |
+
+Historical passage check: journey (S1, S2, S4), news and vow (S4, S5, S6), relief (S7), return (S7b), establishment (S8, S9). Each place change and action has its own picture; the vow and fulfilment are animated actions.
+
+## B10 entrance: needs a decision
+- Best: your own photos of today's entrance (you are in Hyderabad; public frontage, no permission issue).
+- Fallback: a close shot at a red iron grille gate with marigold festoons, no name board or sculpted parapet, so nothing claims to be the exact frontage.
+- The 2006 Commons arch is not used for today.
+
+## Quote
+- W0 woman reference sheet 1.5, A0 Appaiah reference sheet 1.5 (made first; every later frame uses them)
+- Stills 12 x 1.5 = 18 (B2, B5, S1, S2, S3, S4, S5, S7, S7b, S9, B12, B11)
+- Clips 6 x 9 = 54 (B1, B3, B4, S6, S8, B10)
+- Higgsfield total 75. ElevenLabs about 1,180 (narration + chant). No paid retries without a separate quote.
+- Order: W0, A0, then 16 frames on one sheet for review; B10 after the entrance reference; B11 last.
