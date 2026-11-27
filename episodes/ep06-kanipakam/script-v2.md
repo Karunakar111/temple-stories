@@ -56,3 +56,9 @@ Cost: 3 stills 4.5 + 3 x 3 s clips 13.5 = 18 (was 9). S07 dropped: its ornate we
 - N3a2 (job 24fbccdc): single farm well, red contained, pulley above, channel behind, youngest eyes closed. Pass; doubles as the establishing shot.
 - N3b2 (job aaedff27), N3c2 (job 40afd2c1): same background angle, but red water shows on both sides of each man so he reads as standing inside the well; framing chest-up, not face. 3b also: red blotch on the neck, mustard kurta instead of the rust one, no pulley. Fail. Not animated.
 - Remaining 21 credits are exactly the three clips planned (strike 7.5, healing 3 x 4.5).
+
+## 27 Nov, final keyframes, animation and v2 edit
+- N3c: free crop of N3c2 (ep06-N3c-crop.png) passed at 1080x1920. N3b: crop failed (red patch, 4.7x soft); retry N3b3 (job 51902f7f) passed.
+- Clips: N2 (d9e085cd), N3a (298197dd), N3b (41e9b311), N3c (113348f3). All pass.
+- Takes: ep06-hook-v2, ep06-close-v2, ep06-callback, ep06-chant-om-gam (285 ElevenLabs).
+- Film: exports/films/ep06-kanipakam-v2/ (scripts/ops/ep06/full_v2.py + blessing_tail + limiter). Higgsfield 36 of 37.5.
