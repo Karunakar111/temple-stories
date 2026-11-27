@@ -51,3 +51,8 @@ Cost: 3 stills 4.5 + 3 x 3 s clips 13.5 = 18 (was 9). S07 dropped: its ornate we
 - N2b corrected strike (job 784006ac): rock set in the floor, seep water around it, contact first. Pass.
 - N3a/b/c (jobs 94368766, ce4742fd, ae0519c4): identities right, red water contained, but each frame shows TWO wells (pulley well behind, red well in front). Fail. Eldest also too small in 3b. Not animated.
 - Retry needs 4.5 credits (cap would be 42), or animate N1 locally (free shimmer) to stay inside 37.5 (total 34.5).
+
+## 27 Nov, healing v2 (4.5 credits; 13.5 of 34.5 spent; N1 to be animated locally)
+- N3a2 (job 24fbccdc): single farm well, red contained, pulley above, channel behind, youngest eyes closed. Pass; doubles as the establishing shot.
+- N3b2 (job aaedff27), N3c2 (job 40afd2c1): same background angle, but red water shows on both sides of each man so he reads as standing inside the well; framing chest-up, not face. 3b also: red blotch on the neck, mustard kurta instead of the rust one, no pulley. Fail. Not animated.
+- Remaining 21 credits are exactly the three clips planned (strike 7.5, healing 3 x 4.5).
