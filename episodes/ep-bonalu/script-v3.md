@@ -96,3 +96,12 @@ Flags (no retries made):
 - B11: the spear is drawn as a trishul; face is clear, not soft behind the flame (softening can be done locally). Retry 1.5 or accept with local softening.
 - S1: some marchers carry long guns (period-plausible); noted.
 Review sheet: bonalu-stage1-review-sheet.png
+
+## Repair quote (27 Nov), awaiting approval
+Canonical bonam: two-tier, as in B12 (big turmeric pot with red rosettes and white/green dots, small top pot, brown clay lamp, neem + marigold ring at the joint, blue head-ring). B1, B4, B10, B12 match; B3 does not; B2 is the plain cooking pot before decoration (kept).
+- B1 hook: new close-up at her green door lifting the bonam onto the blue ring (refs W0, B4 lane, B12 bonam) 1.5
+- B3: redo with canonical parts beside her (small top pot, clay lamp), still one action: tying the neem band (refs B2 courtyard, B12) 1.5
+- B10: redo with a clear offering: both hands lifting the bonam down at the open red grille door, pot clear of the festoon (refs entrance photo, W0, B12) 1.5
+- S8e: new end frame for the fulfilment: inside the shrine, covered figure set on a low platform, Appaiah lights the first lamp (refs S8, A0); the S8 clip runs start to end frame at no extra clip cost 1.5
+- B11: redo attributes: sword, straight single-blade spear, two-headed damaru, amrut vessel; face soft behind the flame 1.5
+Total 7.5. S7b kept.
