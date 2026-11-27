@@ -52,3 +52,8 @@ Not yet secured (photo references)
 
 ## 27 Nov
 - Darshan depiction approved. Opening the temple site needs the in-app permission prompt accepted; it went unanswered, so no photo reference yet.
+- Temple site opened (calls itself the official Devasthanam site; footer "© 2020 All Rights Reserved by Sri Ujjaini Mahakali Matha Devasthanam"; no photo-use statement).
+  - Deity photo exists: https://i0.wp.com/sriujjainimahakalimatha.org/wp-content/uploads/2021/07/ujjaini_Mahakali_Matha.jpeg (caption "Sri Ujjaini Mahakali Amma"); could not be downloaded here (blocked). Also Manikyala Amma photo and 2026 Navaratri alankaram photos.
+  - No entrance/facade photo on the site.
+  - Permission contact: Executive Officer, 3-4-30 to 40, Mahakali Street, General Bazar, Secunderabad 500003; support@sriujjainimahakalimatha.org; 040-27814744; Superintendent 9154994681.
+  - Garbha gudi: Mahakali and Manikyalamma, with Chandi Devi, Bala Devi and a Shiva lingam; wooden Mahakali idol 1815, stone Mahakali idol 1964.
