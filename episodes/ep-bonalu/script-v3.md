@@ -127,3 +127,17 @@ Total 12. S7b kept. B2 (plain cooking pot) kept.
 BN0 e6c34776; B1r 401f84c7; B3r 986f56e0; B4r fc237c3a; B10r 54306b5f; B12r c5ee6c95; S8e 61b8724a; B11r e4161478 (first B11 attempt 37d6222d flagged by the safety filter and refunded; three submissions bounced "busy" before creation, no charge).
 Review: B1r, B3r, B4r, B10r, B12r, B11r pass. S8e flag: the wooden image reads like a life-size standing woman in a red saree rather than a carved image; retry 1.5 only if approved.
 Sheet: bonalu-repairs-before-after.png
+
+## 28 Nov: S8 end redo + narration recorded
+- S8e2 (job 8d7765a9, 1.5): small carved wooden image on a carved pedestal, wood grain, flowers at its feet; Appaiah lights the first lamp. Reads as a sculpture. Pass.
+- Narration: flow W4EOvbsaUNaFJUFycBYn, voice JWn8KOVJuYWznmih5YXL, eleven_v4, one take per line (L01-L18 + chant), 1,179 credits. takes/L01.mp3 ... L18.mp3, chant-jai-mahankali.mp3.
+  Speech lengths (s): L01 8.78 | L02 2.99 | L03 5.32 | L04 4.04 | L05 5.10 | L06 5.61 | L07 7.51 | L08 3.65 | L09 4.25 | L10 1.94 | L11 3.94 | L12 4.80 | L13 2.23 | L14 6.49 | L15 4.94 | L16 3.85 | L17 6.61 | L18 4.39 | chant 1.41. Total speech 87.8 s. Loudness -19 to -22 LUFS (levelled in the mix). Pauses fall at the commas and sentence breaks.
+## Animation quote from the actual takes (kling3_0 pro, sound off, 1.5 credits per second)
+- B1 offering: L01 first sentence 0-6.31 s -> 6 s clip, 9. The question (6.91-8.78) plays over the held end frame.
+- B3 neem: L04 4.04 s -> 4 s, 6.
+- B4 walk: L05 5.10 s -> 5 s, 7.5.
+- S6 vow: L12 4.80 s -> 5 s, 7.5.
+- S8 carry in: L14 1.22-5.11 s ("చెక్కతో … ప్రతిష్ఠించి,") -> 4 s, 6.
+- S8e first lamp: L14 5.48-6.49 s into the start of L15 -> 3 s, 4.5.
+- B10 offering at the door: L16 3.85 s -> 4 s, 6.
+Total 46.5. Alternative for S8: one 5 s clip from the outside start frame to the inside end frame, 7.5 (total 43.5), but the outside-to-inside change risks a morph.
