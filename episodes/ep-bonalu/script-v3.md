@@ -105,3 +105,20 @@ Canonical bonam: two-tier, as in B12 (big turmeric pot with red rosettes and whi
 - S8e: new end frame for the fulfilment: inside the shrine, covered figure set on a low platform, Appaiah lights the first lamp (refs S8, A0); the S8 clip runs start to end frame at no extra clip cost 1.5
 - B11: redo attributes: sword, straight single-blade spear, two-headed damaru, amrut vessel; face soft behind the flame 1.5
 Total 7.5. S7b kept.
+
+## Final repair plan (27 Nov, supersedes the 7.5 quote), awaiting approval
+Bonam locked to the Lashkar photograph (refs/lashkar-bonam-lamp-2025.jpg): ONE turmeric-yellow clay pot with large red dots and small white dots; neem sprigs and orange marigolds packed on top; a small yellow lid cup on top; carried on a blue cloth head-ring. No second pot, no visible flame (none shows in the photo). The two-tier stack on the W0 sheet is not used.
+- BN0 bonam design reference, single pot from the photo, so every frame matches 1.5
+- B1 new opening for the offering-focused hook: close-up of her hands presenting the bonam at the temple grille, her face visible 1.5
+- B3 redo: plain red and white dots, the yellow lid cup beside her (not a clay lamp); same action, tying the neem 1.5
+- B4 redo: same walk and drummers, single-pot bonam 1.5
+- B10 redo: clear offering, both hands lifting the pot down at the open red grille door, clear of the festoon 1.5
+- B12 redo: same queue close-up, single-pot bonam 1.5
+- S8e end frame: inside the shrine, the wooden goddess image standing upright on a low platform in lamplight, simple carved form, Appaiah lighting the first lamp (భావచిత్రం; no specific iconography claimed) 1.5
+- B11 redo: sword, straight single-blade spear, two-headed damaru, amrut vessel; face calm and readable 1.5
+Total 12. S7b kept. B2 (plain cooking pot) kept.
+
+## Narration text v4 (for approval)
+1. ఉజ్జయిని మహంకాళి బోనాల్లో, ఇంట్లో వండిన అన్నాన్ని కుండలో తలపై మోసుకొచ్చి అమ్మవారికి సమర్పిస్తారు. ఈ సమర్పణ వెనుక కథేంటి?
+2. ఆ కుండలో ఉన్న భోజనాన్నే బోనం అంటారు.
+3-18 unchanged from the approved list.
