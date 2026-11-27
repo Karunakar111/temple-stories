@@ -1,0 +1,1 @@
+{"duration_s": 100.778, "video": "h264 1080x1920 30 fps yuv420p", "audio": "aac 48000 Hz 2 ch", "decode_errors": 0, "lufs": -14.4, "true_peak_dbtp": -1.6, "black_segments": [], "silences_over_2s": [], "subtitle_cues": 48, "subtitle_problems": [], "cover": "1080x1920", "sha256": "b283f6c843dbb3da", "ok": true, "fails": []}

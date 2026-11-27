@@ -1,0 +1,13 @@
+EP06 Kanipakam v3 review export (27 Nov 2026). Not scheduled; publishing/ep06/HOLD.txt stays.
+
+This round: 18 Higgsfield (4 frames 6: N3a3 a84a4f8a, V1 ca7efe6b, V2 5a436afe, V3 fa1ca9b7; clips 12: N3a3 a324c67a 3 s, V3 62763f3f 5 s). EP06 total 54.
+Film: 100.8 s, -14.4 LUFS, -1.6 dBTP, 48 SRT cues, release check ok.
+
+Changes from v2
+- 0:42-0:46 youngest: new frame with one continuous round rim; eyes open on "చూపు" (opening slowed to 0.4x), push in to his face.
+- 0:52 villagers arrive at the plain farm well (V1, cropped so no red shows outside the well).
+- 0:53-0:56 reveal on "బావిలో కనిపించిన రూపం వినాయకుడిది": plain stone Ganesha, elephant head and trunk, lower half sunk in dark water (local edit), ripples moving, marked "భావచిత్రం". Generic: no verified idol photo found, so no resemblance to the actual idol is attempted.
+- 0:56-1:02 villagers dig at the farm well (V3 clip).
+- Decorated sanctum (S08) moved to the present-day line "ఈనాటికీ…కొలువై ఉన్నాడు".
+- Posting copy: reveal described as an illustration of the legend (భావచిత్రం), not the temple's idol. Incredible India added to sources.
+Kept: strike, eldest and middle reactions, coconut footage.
