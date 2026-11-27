@@ -26,7 +26,7 @@ Story attributed to the temple tradition throughout. No em dashes.
 | 18 | ఆ కుండలో ఉన్నది ఇంట్లో వండిన అన్నం మాత్రమే కాదు. ఒక మొక్కు. | B11 | Darshan moment (see below), then blessing tail | frame, local lamp flicker |
 | tail | జై మహంకాళి తల్లీ (chant) | | Blessing over B11 | |
 
-## Darshan moment (B11): proposed depiction, for approval before generation
+## Darshan moment (B11): depiction approved 27 Nov
 Based on the government's written description (Incredible India): the idol is seated, holding a sword, a two-headed damaru, a spear and an amrut vessel, under a silver shield (Vendi Kavacham).
 - Devotee's view through the sanctum doorway, arati flame in the foreground, flowers and lamps framing.
 - Goddess seated, four arms with those four attributes, silver kavacham catching the lamplight; face calm, in soft focus behind the flame; no extra arms, weapons or ornaments beyond the description.
@@ -49,3 +49,6 @@ Not yet secured (photo references)
 - Stills (1.5 each): B2, B5, S1, S2, S3, S4, S5, S7, S9, B11, B12 = 16.5
 - Higgsfield total 70.5. ElevenLabs: narration 1,157 characters + chant, about 1,180.
 - Length estimate: about 88 s narration + about 8 s of pauses and held actions + 3.5 s tail = about 1:40.
+
+## 27 Nov
+- Darshan depiction approved. Opening the temple site needs the in-app permission prompt accepted; it went unanswered, so no photo reference yet.
