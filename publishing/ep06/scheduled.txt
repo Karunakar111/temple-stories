@@ -1,0 +1,5 @@
+EP06 Kanipakam: scheduled in Zoho Social on 28 Nov 2026, about 02:25 IST (approved by Karunakar 01:50).
+Release: Sat 28 Nov 2026, 6:00 PM IST, one post to Instagram @gudikathalu (Reel, Add to Feed on, not a trial reel, thumbnail cover-1080x1920.jpg) and YouTube @gudikathalutelugu (Post as Shorts, Public).
+Video: full film 100.8 s, publish encode 54,824,652 bytes, sha256 feca58bd66baec7b, reassembled in the page and matched before attaching. Same file on both channels.
+Caption: instagram-caption.txt, in-page match exact. YouTube title sha 2bb7221b336ab5fc, description sha fcccc95cdedcfcd2 (both match youtube-description.txt).
+Verified under Posts > Scheduled Posts (All and YouTube tabs).
