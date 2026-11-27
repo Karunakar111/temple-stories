@@ -60,3 +60,11 @@ Historical passage check: journey (S1, S2, S4), news and vow (S4, S5, S6), relie
 - Clips 6 x 9 = 54 (B1, B3, B4, S6, S8, B10)
 - Higgsfield total 75. ElevenLabs about 1,180 (narration + chant). No paid retries without a separate quote.
 - Order: W0, A0, then 16 frames on one sheet for review; B10 after the entrance reference; B11 last.
+
+## 27 Nov: references sent by Karunakar (saved in refs/)
+| File | What it shows | Matches | Use | Open point |
+|---|---|---|---|---|
+| ujjaini-mahankali-entrance-incredible-india.jpg (1044x556; named as Incredible India) | Corner view: gold-painted lattice grilles, red grille door, marigold festoon, flex board "SRI UJJAINI MAHAKALI DEVASTHNAM", colourful parapet with sculpted figures, overhead wires | Agrees with the 2023 and 2025 Maps views; replaces the 2006 Commons arch | B10 entrance (gate, lattice, festoon, board shape; text not legible in the drawing; parapet figures soft) | Government tourism photo: drawing reference only, not shown |
+| ujjaini-mahankali-deity-bonalu-2025.webp (1280x720) | Alankaram: turmeric-yellow face with large eyes, red forehead band, nose ring, tall gold crown before a silver arch; right hand raised with a sword and green-red bangles; left hand holds a small gold vessel; red saree, gold necklaces, heavy marigold and rose garlands; a smaller figure at lower right | Sword and vessel agree with Incredible India; damaru and spear not visible (covered by alankaram) | Option B for B11 | Source and photographer not known; temple identification rests on the file name. Per the rule for idol photos: need the source link and permission (Devasthanam or photographer) before drawing a close likeness |
+| lashkar-bonam-lamp-2025.jpg (1141x750) | Women carrying bonams: pots painted turmeric yellow with red and white dots, neem sprigs and marigolds on top, small lid cup (lamp), blue cloth head-ring; matching purple silk sarees with green borders | Agrees with Telangana Tourism (neem, turmeric, vermilion) | Bonam design for B1-B4, B10, B12; blue head-ring | Real, identifiable women: no faces or likeness used. Group uniform not copied; W0 keeps her own saree |
+Bonam design updated: turmeric-yellow pot, red and white dots, neem band and marigolds, small lamp cup on the lid, blue cloth head-ring.
