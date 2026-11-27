@@ -77,3 +77,12 @@ Bonam design updated: turmeric-yellow pot, red and white dots, neem band and mar
 
 ## B11 option A (for review): written-description darshan, labelled భావచిత్రం
 Basis: Incredible India text only. Devotee's view through the sanctum doorway at the lamp-lit hour; an arati flame in a brass plate fills the lower foreground; the goddess seated within, four arms holding a sword, a two-headed damaru, a spear and an amrut vessel, wearing a silver kavacham that catches the lamplight; her face calm and slightly soft behind the flame's glow; marigold garlands and small lamps frame the doorway. Not modelled on the Hans India photo or any specific photo. On screen: భావచిత్రం. Description: "వర్ణన ఆధారంగా గీసిన భావచిత్రం; ఆలయ విగ్రహ యథాతథ రూపం కాదు."
+
+## Reconciled quote (27 Nov) — supersedes the quote above
+Models as in approved episodes: frames nano_banana_2 1k 9:16 (1.5 each); clips kling3_0 pro, 5 s, sound off (7.5 each, from that shot's frame).
+Stage 1, keyframes (exact): W0 1.5, A0 1.5, 18 frames x 1.5 = 27. Total 30.
+  Frames: B1 B2 B3 B4 B5 S1 S2 S3 S4 S5 S6 S7 S7b S8 S9 B10 B12 B11(option A)
+Stage 2, animation after frame review: B1 B3 B4 S6 S8 B10 = 6 x 7.5 = 45.
+Total 75 = v2's 70.5 + S7b return frame 1.5 + two character sheets 3.
+Correction: the earlier "about 22.5" for the first stage was an arithmetic error (2 sheets + 16 frames = 27). With the entrance reference now in hand, B10 and B11 join stage 1: 30.
+Reused as references at no cost: W0 in every shot of the woman; A0 in S2, S4-S8, S7b; S7 is an edit of S3 (same lane); S9 an edit of S8; B3 built on B2's courtyard; B1 and B4 share her lane; B10 from the entrance reference; bonam design from the Lashkar reference. Local (free): steam on B2, lamp flicker on B11, slow pushes on stills, captions, mix.
