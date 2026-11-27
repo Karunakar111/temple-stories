@@ -5,7 +5,7 @@ Hook choice: darshan in water (every visitor sees it; officially sourced). Theer
 ## Lines (NEW = record; KEEP = existing take ep06-VO-narration.mp3)
 1. NEW  కాణిపాకంలో వినాయకుడిని నీళ్ల మధ్యే దర్శించుకుంటాం. ఆయన బావిలోనే ఎందుకున్నాడు?
 2. KEEP చిత్తూరు జిల్లాలోని ఈ క్షేత్రం గురించి దేవస్థానం చెప్పే కథ ఇది. (brothers, irrigation, dry well, strike, blood and red water, healing, villagers, the form in the well, no base found, coconuts, coconut water in the canal, "first they waited for water for the field...")
-3. NEW  మరి ఆ బావి? ఈనాటికీ వినాయకుడు నీళ్లు నిండిన అదే బావిలో కొలువై ఉన్నాడు. ఆ బావి నీటినే భక్తులకు తీర్థంగా ఇస్తారని చెబుతారు.
+3. NEW  మరి ఆ బావి? ఈనాటికీ వరసిద్ధి వినాయకుడు నీళ్లు నిండిన బావిలోనే కొలువై ఉన్నాడు.  (approved 27 Nov; theertham line dropped)
 4. NEW  ఈసారి కాణిపాకంలో నీళ్ల మధ్య స్వామిని చూసినప్పుడు గుర్తు చేసుకోండి. ఈ గుడి కథ మొదలైంది, నీళ్ల కోసం తవ్విన ఒక బావితో.
 5. NEW  ఓం గం గణపతయే నమః (closing chant over the blessing tail)
 
@@ -28,3 +28,21 @@ New:
 - N3 healing with red water: S07 edited so the well water is red; brothers realise they can see, hear, speak. 1.5 + 7.5 = 9
 Higgsfield 27. Coconut water in the canal: S09 + S02 (free).
 ElevenLabs: lines 1, 3, 4, 5, about 280 credits, one take each.
+
+## Approved 27 Nov (well hook; 27 Higgsfield + up to 280 ElevenLabs, one take per line)
+KEEP span of the existing take: from "ఆ బావి నీళ్లతో" (after the old hook) to before "మరి ఆ బావి?" at 76.48 s.
+
+Narration timings (existing take):
+- strike: పనిముట్టు గట్టి రాయికి తగిలింది 32.43-34.24; రక్తం వచ్చిందట 36.80-38.48; ఎర్రబడింది 39.12-40.40
+- healing: ఒకరికి చూపు 41.87-42.72 | ఒకరికి వినికిడి 42.99-44.16 | ఇంకొకరికి మాట వచ్చాయని 44.19-45.76
+
+Keyframes made: N1 (job c4979fac), N2 (job be4b7f2e), 1.5 each = 3 credits.
+N2 note: rock reads as a loose boulder; floor is dry, so the clip has red welling from the struck point and spreading as seep water rises.
+
+N3 revised (needs approval): one 5 s shot cannot show three reactions inside 0.85-1.6 s windows.
+Three close-ups at the S04 farm well (plain stone ring, wooden pulley frame, channel), red water in the well, mapping as S07:
+- N3a youngest (turban, beige kurta): eyes open, he sees. On ఒకరికి చూపు.
+- N3b eldest (grey beard, ochre kurta): turns to a sound, hand to ear. On ఒకరికి వినికిడి.
+- N3c middle (beard, green kurta): hand at throat, speaks his first word. On ఇంకొకరికి మాట వచ్చాయని.
+Add 0.5 s pauses at the two word gaps (after చూపు, after వినికిడి). Each 3 s clip trimmed so its action completes on screen.
+Cost: 3 stills 4.5 + 3 x 3 s clips 13.5 = 18 (was 9). S07 dropped: its ornate well and temple behind do not match S04.

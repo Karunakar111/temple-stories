@@ -1,0 +1,33 @@
+{
+  "source": "take (character timestamps)",
+  "audio_s": 83.069388,
+  "scale": 1.089,
+  "derived_at": "2026-11-24T15:06:25+00:00",
+  "clips": {
+    "S04": {
+      "duration": 5,
+      "quote": "7.5",
+      "spoken_s": 10.16
+    },
+    "S05": {
+      "duration": 4,
+      "quote": "6",
+      "spoken_s": 4.27
+    },
+    "S06": {
+      "duration": 5,
+      "quote": "7.5",
+      "spoken_s": 7.04
+    },
+    "S08": {
+      "duration": 5,
+      "quote": "7.5",
+      "spoken_s": 10.64
+    },
+    "S09": {
+      "duration": 5,
+      "quote": "7.5",
+      "spoken_s": 9.04
+    }
+  }
+}
