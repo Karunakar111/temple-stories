@@ -159,3 +159,10 @@ Clips submitted (46.5): B1 922c594e 6 s, B3 0699a9f0 4 s, B4 40f7aab7 5 s, S6 a9
 - Redos (13.5): B4 v2 ca9deba0 passes (natural walk, pot unchanged, unlit). S8 v2 340da8fd fails: walks away from the shrine, front carrier leaves frame at 1.25 s, a man steps out of the shrine at 1.5 s. Not used.
 - S8 in v2: original clip's clean first 1.65 s at normal speed (all four carriers holding, toward the shrine), clean cut to the interior clip, which holds its first frame 2.5 s then lights the lamp on "మొక్కు చెల్లించుకున్నారు".
 - Rough v2: 96.9 s, -14.3 LUFS, -1.2 dBTP.
+
+## 28 Nov corrected opening and final v1
+- Approved lines 1-2 recorded, one take each, same voice and model: L01 MCK5P1dCuGo1LJX7GGfk (57), L02 KtVrnyvCzFoeV0ojLP0w (53). Old takes kept in takes/superseded/.
+- Scribe transcript of L02 (bF65YFXc8PinxuSkbx2G): every word matches; it wrote భోజనాన్ని, but the vowel's formants match the take's ే. Estimate said 1.42 credits, run charged 25.52 (cap was 2). L01 not transcribed; its breath split and syllable timing fit the approved words.
+- Volume: per-line loudness in the stem L01 -20.0, L02 -20.2, L03-L05 -20.4 to -20.9 LUFS.
+- Opening retimed: 0.6 s beat after the question; B1 offering completes under line 1; everything after moves 3.1 s earlier.
+- Final: publishing/ep-bonalu/ujjaini-mahankali-bonalu.mp4, 93.83 s, 1080x1920, -14.2 LUFS, -1.0 dBTP, 0 decode errors, narration sync corr 0.988 lag 0 ms, 48 cues. Built by scripts/ops/bonalu/final_v1.py.
