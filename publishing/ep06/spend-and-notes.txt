@@ -1,14 +1,16 @@
-EP06 · కాణిపాకం వరసిద్ధి వినాయకుడు · review export (24 Nov 2026)
+EP06 Kanipakam release files (27 Nov 2026). Visual edit accepted (v3) with borders removed (v4 build). Not scheduled.
 
-Actual spend
-- Higgsfield: 56 credits (stills 20, clips 36).
-- ElevenLabs: 1,091 credits, one narration take.
-- Approved quote: 56 Higgsfield / 1,091 ElevenLabs.
+Files
+- kanipakam-ep06.mp4: 100.78 s, 1080x1920 30 fps, -14.4 LUFS, -1.5 dBTP, 0 decode errors, no black or >2 s silence. sha 59d405b6b28e0894
+- kanipakam-ep06.te.srt: 49 cues, text matches the narration word for word (incl. the closing chant), no overlaps, max 37 chars, max 19 chars/s. sha e483b28ea65dda41
+- cover-1080x1920.jpg: temple (niche shows a lamp, no drawn deity), "వినాయకుడు బావిలో ఎందుకున్నాడు?". sha 918a73ca64038752
+- instagram-caption.txt (841 chars, 9 hashtags), youtube-description.txt (title sha 2bb7221b336ab5fc, description sha fcccc95cdedcfcd2)
+- Both platforms use the same full film (YouTube Shorts allows up to 3 min).
 
-Film: 84.13 s, 1080x1920, verified by the pipeline (decode, loudness, sync 0 ms, SRT, cover).
+Checks
+- Mute check: every narration run has a burned caption or a title/card on screen (3 edge samples under 0.1 s between captions).
+- Borders: drawn paper frame cropped off S04 clip and still, V1, V3; frame scan finds no edge strips.
+- Reveal labelled భావచిత్రం on screen and described in both texts as an illustration of the legend.
 
-Notes
-- S03 exterior reframed on the gopuram everywhere it appears (including the closing card and the cover): the generated still added a painted shrine with deity figures.
-- The discovery (S08) is carried by the villagers at the rim; nothing below the water is shown.
-
-Posting is left to Karunakar after a full watch-through.
+Spend (EP06 v2-v4): Higgsfield 54, ElevenLabs 285. v1 files kept in archive-v1/.
+Build: scripts/ops/ep06/full_v4.py, then blessing_tail.py (chant, gain 7) and the -0.81 limiter.
