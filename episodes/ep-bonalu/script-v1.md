@@ -17,7 +17,7 @@ Narration only, no em dashes. Target under 90 s with the blessing tail.
 11. ఈసారి లష్కర్ బోనాల్లో తలపై బోనంతో వెళ్తున్న అమ్మను చూసినప్పుడు గుర్తు చేసుకోండి. ఆ కుండలో ఉన్నది ఇంట్లో వండిన అన్నం మాత్రమే కాదు. ఒక మొక్కు.
 Blessing tail: జై మహంకాళి తల్లీ / లష్కర్ బోనాలు (chant recorded separately)
 
-Length: about 910 characters at the narrator's 13.1 chars/s = about 70 s, plus about 4 s of pauses and a 3.5 s blessing tail = about 78 s.
+Length: 1015 characters at the narrator's 13.1 chars/s = about 77 s, plus about 4 s of pauses and a 3.5 s blessing tail = about 85 s.
 
 ## Changes from the pasted draft
 - Battalion "from Secunderabad to Ujjain" (sources), not a Hyderabad force stationed there. Suriti Appaiah named (palanquin bearer).
@@ -46,6 +46,6 @@ Length: about 910 characters at the narrator's 13.1 chars/s = about 70 s, plus a
 | B9 | 9 | Return: men carrying a covered offering to a small new shrine | frame | 1.5 |
 | B10 | 10 | The woman offering her bonam at the Secunderabad temple entrance (reference-based, no idol) | frame + 5 s clip | 9 |
 | B11 | 11 | Callback: her face under the bonam in the crowd | frame | 1.5 |
-| | | **Total** | | **46.5 Higgsfield + about 930 ElevenLabs (narration + chant)** |
+| | | **Total** | | **46.5 Higgsfield + about 1,040 ElevenLabs (narration + chant)** |
 
 Before artwork: verified, licence-checked reference photos for the Secunderabad temple entrance and a Lashkar bonam (Wikimedia Commons or temple/government sources).
