@@ -146,3 +146,172 @@ def pause_alignment(text, narration_path, noise="-35dB", min_pause=0.16):
         if en[q] == 0.0 and q:
             st[q] = en[q] = en[q - 1]
     return {"characters": list(text), "character_start_times_seconds": st, "character_end_times_seconds": en, "method": "pauses"}
+
+
+def _aksharas(word):
+    """Telugu syllable count: consonants and independent vowels not following a virama."""
+    n, prev = 0, ""
+    for c in word:
+        if ("అ" <= c <= "ఔ" or "క" <= c <= "హ") and prev != "్":
+            n += 1
+        prev = c
+    return max(n, 1) if word.strip() else 0
+
+
+def _syllable_peaks(path, runs):
+    import subprocess
+    import numpy as np
+    from scipy.signal import find_peaks
+    sr, hop, win = 16000, 160, 480
+    x = np.frombuffer(subprocess.check_output(["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"]), np.int16).astype(float)
+    e = np.array([np.sqrt(np.mean(x[i:i + win] ** 2)) for i in range(0, max(len(x) - win, 1), hop)])
+    db = 20 * np.log10(np.convolve(e, np.ones(5) / 5, "same") + 1)
+    t = find_peaks(db, prominence=3, distance=8)[0] * hop / sr
+    return [max(int(((t >= a) & (t < b)).sum()), 1) for a, b in runs]
+
+
+def breath_alignment(text, narration_path, noise="-35dB", min_pause=0.16):
+    """Zero-cost timing that follows the narrator's actual breaths, wherever they fall.
+    Speech runs between pauses get contiguous word groups chosen so each group's Telugu
+    syllable share matches the run's measured syllable-peak share. Returns (alignment,
+    run_ranges); pass run_ranges to from_alignment so captions break where the voice does."""
+    from .audio_mix import silences
+
+    sil, total = silences(narration_path, noise, min_pause)
+    runs, t = [], 0.0
+    for s, e in sil:
+        if s - t > 0.05:
+            runs.append((t, s))
+        t = e
+    if total - t > 0.05:
+        runs.append((t, total))
+    words = [(m.start(), m.end()) for m in re.finditer(r"\S+", text)]
+    while len(runs) > len(words):
+        k = min(range(len(runs) - 1), key=lambda q: runs[q + 1][0] - runs[q][1])
+        runs[k:k + 2] = [(runs[k][0], runs[k + 1][1])]
+    ak = [_aksharas(text[a:b]) for a, b in words]
+    pk = _syllable_peaks(narration_path, runs)
+    A, P, W, R = sum(ak), sum(pk), len(words), len(runs)
+    pre = [0]
+    for v in ak:
+        pre.append(pre[-1] + v)
+    INF = float("inf")
+    best = [[INF] * (W + 1) for _ in range(R + 1)]
+    back = [[0] * (W + 1) for _ in range(R + 1)]
+    best[0][0] = 0.0
+    for r in range(1, R + 1):
+        for j in range(r, W - (R - r) + 1):
+            for i in range(r - 1, j):
+                if best[r - 1][i] == INF:
+                    continue
+                c = ((pre[j] - pre[i]) / A - pk[r - 1] / P) ** 2
+                if r < R:                  # a breath usually lands on punctuation, longer ones on sentence ends
+                    gap = min(runs[r][0] - runs[r - 1][1], 0.6) / 0.6
+                    end = text[words[j - 1][1] - 1]
+                    c -= (0.012 if end in ".?!" else 0.006 if end in ",;:" else 0.0) * gap
+                if best[r - 1][i] + c < best[r][j]:
+                    best[r][j], back[r][j] = best[r - 1][i] + c, i
+    cuts, j = [], W
+    for r in range(R, 0, -1):
+        i = back[r][j]
+        cuts.append((i, j))
+        j = i
+    cuts.reverse()
+    st, en = [0.0] * len(text), [0.0] * len(text)
+    ranges = []
+    for (i, j), (a, b) in zip(cuts, runs):
+        lo, hi = words[i][0], words[j - 1][1]
+        ranges.append((lo, hi))
+        n = hi - lo
+        for k in range(lo, hi):
+            st[k] = round(a + (b - a) * (k - lo) / n, 4)
+            en[k] = round(a + (b - a) * (k - lo + 1) / n, 4)
+    # characters between runs (spaces) sit in the gap
+    last = 0.0
+    for k in range(len(text)):
+        if en[k] == 0.0:
+            st[k] = en[k] = last
+        last = en[k]
+    al = {"characters": list(text), "character_start_times_seconds": st, "character_end_times_seconds": en}
+    return al, ranges
+
+
+def punct_alignment(text, narration_path, noise="-35dB", min_pause=0.16):
+    """Zero-cost timing like pause_alignment, but when the narrator also breathes mid-sentence the
+    punctuation breaks keep the pauses nearest their expected times (instead of merging the shortest
+    gaps), and the extra breaths are skipped inside their chunk rather than smeared into it."""
+    from .audio_mix import silences
+
+    sil, total = silences(narration_path, noise, min_pause)
+    sil = [(s, e) for s, e in sil if s > 0.05 and e < total - 0.05]
+    head = 0.0
+    tail = total
+    s0, t0 = silences(narration_path, noise, min_pause)
+    if s0 and s0[-1][1] >= t0 - 0.05:
+        tail = s0[-1][0]
+    chunks, i = [], 0
+    for m in BREAK.finditer(text + "."):
+        j = min(m.end(), len(text))
+        if text[i:j].strip():
+            chunks.append((i, j))
+        i = j
+    if len(chunks) == 1 or not sil:
+        brk = []
+    else:
+        speech = (tail - head) - sum(e - s for s, e in sil)
+        w = [len(text[a:b].strip()) for a, b in chunks]
+        W = sum(w)
+        exp, acc = [], 0
+        for k in range(len(chunks) - 1):
+            acc += w[k]
+            exp.append(acc / W * speech)
+        # speech-time position of each pause
+        pos, used = [], 0.0
+        for s, e in sil:
+            pos.append(s - head - used)
+            used += e - s
+        P, B = len(sil), len(exp)
+        if P < B:
+            return pause_alignment(text, narration_path, noise, min_pause)
+        INF = float("inf")
+        best = [[INF] * (P + 1) for _ in range(B + 1)]
+        back = [[0] * (P + 1) for _ in range(B + 1)]
+        for q in range(P + 1):
+            best[0][q] = 0.0
+        for b in range(1, B + 1):
+            for q in range(b, P + 1):
+                for r in range(b - 1, q):
+                    c = best[b - 1][r] + abs(pos[q - 1] - exp[b - 1]) - 0.15 * (sil[q - 1][1] - sil[q - 1][0])
+                    if c < best[b][q]:
+                        best[b][q], back[b][q] = c, r
+        q = min(range(B, P + 1), key=lambda z: best[B][z])
+        brk = []
+        for b in range(B, 0, -1):
+            brk.append(q - 1)
+            q = back[b][q]
+        brk.reverse()
+    # chunk time spans
+    bounds = [head] + [x for k in brk for x in sil[k]] + [tail]
+    spans = [(bounds[2 * k], bounds[2 * k + 1]) for k in range(len(chunks))]
+    inner = [sil[k] for k in range(len(sil)) if k not in brk]
+    st, en = [0.0] * len(text), [0.0] * len(text)
+    for (a, b), (ta, tb) in zip(chunks, spans):
+        gaps = [(s, e) for s, e in inner if ta < s and e < tb]
+        dur = (tb - ta) - sum(e - s for s, e in gaps)
+
+        def at(x):  # speech-time offset inside the chunk -> clock time, skipping inner breaths
+            t = ta + x
+            for s, e in gaps:
+                if t >= s:
+                    t += e - s
+            return t
+        n = b - a
+        for k in range(a, b):
+            st[k] = round(at(dur * (k - a) / n), 4)
+            en[k] = round(at(dur * (k - a + 1) / n), 4)
+    last = 0.0
+    for k in range(len(text)):
+        if en[k] == 0.0:
+            st[k] = en[k] = last
+        last = en[k]
+    return {"characters": list(text), "character_start_times_seconds": st, "character_end_times_seconds": en}

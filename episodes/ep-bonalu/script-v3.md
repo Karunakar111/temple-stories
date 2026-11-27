@@ -151,3 +151,11 @@ Clips submitted (46.5): B1 922c594e 6 s, B3 0699a9f0 4 s, B4 40f7aab7 5 s, S6 a9
 - B4: a flame appears on the pot from about 1 s. Breaks the approved no-flame BN0 design. Rough uses the B4r still. Redo would be 7.5.
 - S8 carry: from about 1.7 s the rear carriers vanish and the palanquin floats into the shrine. Rough uses 0-1.65 s at 0.5x. Redo would be 6.
 - Rough v1: 96.9 s, -14.2 LUFS, -1.2 dBTP, built by scripts/ops/bonalu/rough_v1.py plus blessing tail.
+
+## 28 Nov opening reconciliation and rough v2
+- Audio: L01/L02 takes are byte-identical to the ElevenLabs generations, whose prompts match the approved v4 text exactly. Acoustic check (breaths and syllable counts per run) agrees with the approved words. Not a transcript; a Scribe check would cost about 4 ElevenLabs credits.
+- Captions: text matched, timing did not. The narrator breathes after "మోసుకొచ్చి", not at the caption break, so "అమ్మవారికి" showed about 1.2 s early. Same cause lagged L05 "డప్పుల…" by about 1.5 s.
+- Fix: L01 captions anchored to measured breaths; L02-L18 use gudi.captions.punct_alignment (punctuation breaks keep the nearest pause, extra breaths skipped).
+- Redos (13.5): B4 v2 ca9deba0 passes (natural walk, pot unchanged, unlit). S8 v2 340da8fd fails: walks away from the shrine, front carrier leaves frame at 1.25 s, a man steps out of the shrine at 1.5 s. Not used.
+- S8 in v2: original clip's clean first 1.65 s at normal speed (all four carriers holding, toward the shrine), clean cut to the interior clip, which holds its first frame 2.5 s then lights the lamp on "మొక్కు చెల్లించుకున్నారు".
+- Rough v2: 96.9 s, -14.3 LUFS, -1.2 dBTP.
