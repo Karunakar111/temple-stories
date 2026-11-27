@@ -122,3 +122,8 @@ Total 12. S7b kept. B2 (plain cooking pot) kept.
 1. ఉజ్జయిని మహంకాళి బోనాల్లో, ఇంట్లో వండిన అన్నాన్ని కుండలో తలపై మోసుకొచ్చి అమ్మవారికి సమర్పిస్తారు. ఈ సమర్పణ వెనుక కథేంటి?
 2. ఆ కుండలో ఉన్న భోజనాన్నే బోనం అంటారు.
 3-18 unchanged from the approved list.
+
+## Repairs done (27 Nov): 12 credits net
+BN0 e6c34776; B1r 401f84c7; B3r 986f56e0; B4r fc237c3a; B10r 54306b5f; B12r c5ee6c95; S8e 61b8724a; B11r e4161478 (first B11 attempt 37d6222d flagged by the safety filter and refunded; three submissions bounced "busy" before creation, no charge).
+Review: B1r, B3r, B4r, B10r, B12r, B11r pass. S8e flag: the wooden image reads like a life-size standing woman in a red saree rather than a carved image; retry 1.5 only if approved.
+Sheet: bonalu-repairs-before-after.png
