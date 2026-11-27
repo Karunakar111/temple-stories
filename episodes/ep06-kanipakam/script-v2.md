@@ -46,3 +46,8 @@ Three close-ups at the S04 farm well (plain stone ring, wooden pulley frame, cha
 - N3c middle (beard, green kurta): hand at throat, speaks his first word. On ఇంకొకరికి మాట వచ్చాయని.
 Add 0.5 s pauses at the two word gaps (after చూపు, after వినికిడి). Each 3 s clip trimmed so its action completes on screen.
 Cost: 3 stills 4.5 + 3 x 3 s clips 13.5 = 18 (was 9). S07 dropped: its ornate well and temple behind do not match S04.
+
+## 27 Nov, second keyframe pass (6 credits; 9 of 37.5 spent)
+- N2b corrected strike (job 784006ac): rock set in the floor, seep water around it, contact first. Pass.
+- N3a/b/c (jobs 94368766, ce4742fd, ae0519c4): identities right, red water contained, but each frame shows TWO wells (pulley well behind, red well in front). Fail. Eldest also too small in 3b. Not animated.
+- Retry needs 4.5 credits (cap would be 42), or animate N1 locally (free shimmer) to stay inside 37.5 (total 34.5).
