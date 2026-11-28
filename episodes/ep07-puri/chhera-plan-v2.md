@@ -59,3 +59,7 @@ Pass: 01, 02, 03, 05, 06, 07, 09, 10, 11, 13, 14. Check: 04 (Subhadra drawn with
 Repairs (7.5, approved; stage total 36): 04 118eaccb pass, 08 dc5bd5dc FAIL (still crouching, gripping), 12 efca09cb pass (built from 11), 15 3f57e97f FAIL (fronts face camera, Taladhwaja nearest: reads as the outward run), 16 d98712e8 pass.
 Repairs 2 (3, approved; stage total 39): 08 82ed37f3 pass (fresh composition), 15 bb49ef53 pass (side view, temple at left, Taladhwaja leading). Kept: 04 118eaccb, 16 d98712e8. 12 end frame dropped; the sweep will be animated from 11 alone.
 11: Nandighosha also stands behind the king, who is on Nandighosha. Tightest crop without it (x 400-768, y 520-1174 of 768x1376) loses his head, the broom bristles and the petals, and needs a 2.9x enlargement: rejected. Redo quote 1.5.
+Frame 11 fix (1.5, approved; keyframe stage total 40.5): 2d301918 pass. Duplicate Nandighosha removed; king, shawl, broom, petals, deck, railing, canopy unchanged; green and red-black chariots remain.
+King's sequence checked for the duplicate: 01, 09, 10, 11r, 13, 14 show no second Nandighosha (12r had it; dropped).
+Final keyframe set: 01, 02, 03, 04r, 05, 06, 07, 08r2, 09, 10, 11r, 13, 14, 15r2, 16r. Reused: S01 clip, S06 clip, S02 (road, outward), S08 (Gundicha).
+Next: pronunciation check, then narration recording and a clip quote from its actual timing.
