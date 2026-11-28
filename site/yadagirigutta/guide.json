@@ -26,12 +26,12 @@
     ],
     "photo": {
       "src": "img/hero.jpg",
-      "alt": "Gudi Kathalu illustration of a stone temple with gopurams on a hilltop at sunrise",
+      "alt": "The carved stone gopuram of the rebuilt Yadagirigutta temple",
       "caption": [
-        "గుట్టపై ఆలయం, గుడి కథలు చిత్రం",
-        "The hilltop temple, a Gudi Kathalu illustration"
+        "కొత్తగా కట్టిన రాతి గోపురం, 2024",
+        "A gopuram of the rebuilt stone temple, 2024"
       ],
-      "credit": ""
+      "credit": "Ravindraoudeptling, CC BY 4.0"
     }
   },
   "facts": [
@@ -191,7 +191,15 @@
         "ఆదివారాలు, పండుగల్లో కొండపై పార్కింగ్ నిండిపోతుంది. ఉదయాన్నే చేరుకోండి.",
         "On Sundays and festivals the hilltop parking fills up, so arrive early."
       ],
-      "art": 9
+      "art": 9,
+      "photo": {
+        "src": "img/steps.jpg",
+        "caption": [
+          "మెట్ల దారి ప్రవేశం, గోపురం, 2022",
+          "The steps entrance and a gopuram, 2022"
+        ],
+        "credit": "Chettyvardhan12, CC BY-SA 4.0"
+      }
     },
     {
       "text": [
@@ -213,7 +221,15 @@
         "ప్రధాన ఆలయంలో 12 మంది ఆళ్వార్ల రూపాలున్న స్తంభాలను చూడండి.",
         "Inside the main temple, look for the pillars carved with the twelve Alvars."
       ],
-      "art": 5
+      "art": 5,
+      "photo": {
+        "src": "img/courtyard.jpg",
+        "caption": [
+          "రాతి స్తంభాల ప్రాకారం, 2024",
+          "The pillared stone courtyard, 2024"
+        ],
+        "credit": "Ravindraoudeptling, CC BY 4.0"
+      }
     },
     {
       "text": [
@@ -389,5 +405,33 @@
     "యాదగిరిగుట్ట గోపురాలు, విష్ణు పుష్కరిణి, పాతగుట్ట ఆలయం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
     "Have photos of the Yadagirigutta gopurams, the Vishnu Pushkarini or the old Pathagutta temple? Send them to @gudikathalu on Instagram and we will add them here with your name."
   ],
-  "credits": []
+  "credits": [
+    {
+      "what": [
+        "రాతి గోపురం",
+        "The stone gopuram"
+      ],
+      "author": "Ravindraoudeptling",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Lakshminarasimha_Swamy_Temple_Yadagirigutta_Yadadri_Telangana_01.jpg"
+    },
+    {
+      "what": [
+        "స్తంభాల ప్రాకారం",
+        "The pillared courtyard"
+      ],
+      "author": "Ravindraoudeptling",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Lakshminarasimha_Swamy_Temple_Yadagirigutta_Yadadri_Telangana_12.jpg"
+    },
+    {
+      "what": [
+        "మెట్ల దారి ప్రవేశం",
+        "The steps entrance"
+      ],
+      "author": "Chettyvardhan12",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yadagirigutta_temple_steps_entrance.jpg"
+    }
+  ]
 }

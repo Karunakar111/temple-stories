@@ -257,7 +257,15 @@
         "2026 లో బోనాలు తెచ్చే మహిళలకు ఆరు ప్రత్యేక క్యూలు పెట్టారు. ఆ రోజు పోలీసుల సూచనలు పాటించండి.",
         "In 2026 there were six separate queues for women carrying bonam. Follow police directions on the day."
       ],
-      "art": 5
+      "art": 5,
+      "photo": {
+        "src": "img/procession.jpg",
+        "caption": [
+          "బోనాల ఊరేగింపు, 2013. ప్రతినిధి ఫోటో, ఈ గుడిది కాకపోవచ్చు",
+          "A Bonalu procession, 2013. A representative photo, not necessarily at this temple"
+        ],
+        "credit": "Lsprasath, CC BY-SA 4.0"
+      }
     }
   ],
   "miss": [
@@ -356,5 +364,15 @@
     "ఉజ్జయిని మహంకాళి ఆలయం, లష్కర్ బోనాల ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
     "Have photos of the Ujjaini Mahankali temple or Lashkar Bonalu? Send them to @gudikathalu on Instagram and we will add them here with your name."
   ],
-  "credits": []
+  "credits": [
+    {
+      "what": [
+        "బోనాల ఊరేగింపు (ప్రతినిధి ఫోటో)",
+        "A Bonalu procession (representative photo)"
+      ],
+      "author": "Lsprasath",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bonalu_Festival_Telangana_Folk_Culture.jpg"
+    }
+  ]
 }

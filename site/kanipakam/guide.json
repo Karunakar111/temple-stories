@@ -26,12 +26,12 @@
     ],
     "photo": {
       "src": "img/hero.jpg",
-      "alt": "Gudi Kathalu illustration of a temple gopuram behind a stepped temple tank, with a village well and coconuts in front",
+      "alt": "The temple tank in front of the Kanipakam temple, with a painted mandapam in the water",
       "caption": [
-        "కోనేరు, ఆలయం, పొలం బావి. గుడి కథలు చిత్రం",
-        "The tank, the temple and a field well, a Gudi Kathalu illustration"
+        "ఆలయం ముందు కోనేరు, మే 2019",
+        "The temple tank in front of the temple, May 2019"
       ],
-      "credit": ""
+      "credit": "IM3847, CC BY-SA 4.0"
     }
   },
   "facts": [
@@ -191,7 +191,15 @@
         "సెలవు రోజుల్లో ఉదయాన్నే చేరుకోండి.",
         "On holidays, arrive early in the morning."
       ],
-      "art": 7
+      "art": 7,
+      "photo": {
+        "src": "img/entrance.jpg",
+        "caption": [
+          "వరసిద్ధి వినాయక ఆలయ ప్రవేశం, 2023",
+          "The Varasiddhi Vinayaka temple entrance, 2023"
+        ],
+        "credit": "K.Venkataramana, CC0"
+      }
     },
     {
       "text": [
@@ -202,7 +210,15 @@
         "ప్రమాణం చేసేవారు ఈ కోనేరులో స్నానం చేసి వెళ్ళే సంప్రదాయం ఉందని పాత వర్ణనలు చెబుతాయి. ఇప్పుడు స్నానానికి అనుమతి ఉందో అక్కడే అడగండి.",
         "Older accounts say people taking the oath first bathed in this tank. Ask on site whether bathing is allowed now."
       ],
-      "art": 10
+      "art": 10,
+      "photo": {
+        "src": "img/hero.jpg",
+        "caption": [
+          "ఆలయం ముందు కోనేరు, 2019. ఇది స్వామి ఉన్న బావి కాదు",
+          "The temple tank, 2019. This is not the sacred well"
+        ],
+        "credit": "IM3847, CC BY-SA 4.0"
+      }
     },
     {
       "text": [
@@ -268,7 +284,15 @@
         "దారి సిబ్బందిని లేదా స్థానికులను అడగండి.",
         "Ask the temple staff or locals for the way."
       ],
-      "art": 1
+      "art": 1,
+      "photo": {
+        "src": "img/shiva.jpg",
+        "caption": [
+          "మణికంఠేశ్వర స్వామి ఆలయం, తోటలో శివలింగం, 2022",
+          "Sri Manikanteswara Swamy temple, with a linga in its garden, 2022"
+        ],
+        "credit": "Ramya Srivastav, CC0"
+      }
     },
     {
       "text": [
@@ -381,8 +405,36 @@
     "A suggested plan. Weekends, holidays and the Brahmotsavam take much longer."
   ],
   "photo_ask": [
-    "కాణిపాకం ఆలయం, కోనేరు, మణికంఠేశ్వర ఆలయం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
-    "Have photos of the Kanipakam temple, its tank or the Manikanteswara temple? Send them to @gudikathalu on Instagram and we will add them here with your name."
+    "కాణిపాకం ఆలయం లోపలి ప్రాంగణం, వరదరాజ స్వామి ఆలయం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
+    "Have photos of the Kanipakam temple courtyard or the Varadaraja Swamy temple? Send them to @gudikathalu on Instagram and we will add them here with your name."
   ],
-  "credits": []
+  "credits": [
+    {
+      "what": [
+        "ఆలయం ముందు కోనేరు",
+        "The temple tank"
+      ],
+      "author": "IM3847",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pond_infront_of_Kanipakam_temple_(May_2019)_2.jpg"
+    },
+    {
+      "what": [
+        "ఆలయ ప్రవేశం",
+        "The temple entrance"
+      ],
+      "author": "K.Venkataramana",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Varasidhi_Vinayaka_Temple,_Kanipakam,_Andhra_Pradesh.jpg"
+    },
+    {
+      "what": [
+        "మణికంఠేశ్వర స్వామి ఆలయం",
+        "Sri Manikanteswara Swamy temple"
+      ],
+      "author": "Ramya Srivastav",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sri_Manikateshwara_Swamy.jpg"
+    }
+  ]
 }
