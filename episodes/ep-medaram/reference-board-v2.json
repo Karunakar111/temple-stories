@@ -1,0 +1,124 @@
+{
+ "episode": "ep-medaram",
+ "revision": 2,
+ "prepared": "2026-11-29",
+ "note": "Drawing references only, not shown in the film. Imports are free. TODAY frames are gated on N01; procession frames on N03.",
+ "references": [
+  {
+   "id": "R01",
+   "subject": "Sammakka gadde with the old tree",
+   "file": "R-sammakka-gadde-tree.jpg",
+   "media_id": "385ca118-7678-4839-8b8e-6c3661ed7efc",
+   "use": "S01/S03 background colours only: pre-2026 layout, superseded by N01",
+   "credit": "Sammakka gadde at sammakka saarakka jatara.jpg, Kasyap, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R02",
+   "subject": "Sammakka gadde pole, turmeric and vermilion",
+   "file": "R-sammakka-gadde-pole.jpg",
+   "media_id": "5c0a971b-8e52-4bc4-9f6f-af8a31ad8df1",
+   "use": "S02: the pole close-up; colours and cloth",
+   "credit": "Sammakka pic Medaram Jatara.jpg, Tmamatha, CC BY 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R03",
+   "subject": "Saralamma gadde with jaggery sacks",
+   "file": "R-saralamma-gadde-jaggery.jpg",
+   "media_id": "6e795704-a93d-455b-9e0b-9ee50637eba7",
+   "use": "S03: jaggery as offered, railings",
+   "credit": "Saarakka gadde.jpg, Kasyap, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R04",
+   "subject": "Jaggery weighing scale at the gaddelu (2018)",
+   "file": "R-weighing-scale.jpg",
+   "media_id": "a9489191-bf3f-46d2-84c3-b5dce729fa12",
+   "use": "S01, S04, S19: jaggery block shape; the hanging scale for S04; no likeness of the people",
+   "credit": "Vice President's Secretariat, GODL-India, Wikimedia Commons (2018)"
+  },
+  {
+   "id": "R05",
+   "subject": "Offering heap around the gadde pole",
+   "file": "R-offering-heap.jpg",
+   "media_id": "87888382-5aa5-40f2-90eb-9c29c0704256",
+   "use": "S19: how offerings pile up",
+   "credit": "Medaram sammakka sarakka jatara.jpg, Srikanth4sravya, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R06",
+   "subject": "Gadde at night, poles and garlands",
+   "file": "R-gadde-night.jpg",
+   "media_id": "1755206a-bbe8-49b2-b49d-d9056f6bf967",
+   "use": "Night light and garlands only: pre-2026 layout",
+   "credit": "Sammakka sarakka jatara.jpg, Karthikreddy.c, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R09",
+   "subject": "Jampanna vagu bathing",
+   "file": "R-jampanna-vagu.jpg",
+   "media_id": "ad6e1051-1c31-4b27-9a37-385305555f30",
+   "use": "Jatara atmosphere; spare shot if needed",
+   "credit": "People in Jampanna vaagu.jpg, Sureshphotojournalist, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R10",
+   "subject": "Eturnagaram forest near Medaram",
+   "file": "R-forest-eturnagaram.jpg",
+   "media_id": "8085750b-4278-43fc-9133-7c4dda1d6f52",
+   "use": "LEGEND layout: forest type and light for the settlement edge and the hill path (S05, S13 to S16)",
+   "credit": "Eturnagaram forest.jpg, CC BY-SA, Wikimedia Commons (author to confirm)"
+  },
+  {
+   "id": "R11",
+   "subject": "Gaddelu entrance gate, 2022 (pre-rebuild)",
+   "file": "R-pib2022-gaddelu-gate.jpg",
+   "media_id": "6a674c2e-5d30-4d77-a9e2-13a097fa2ed9",
+   "use": "Context only: shows what changed; not the 2026 layout",
+   "credit": "PIB, Ministry of Tribal Affairs release, 17 Feb 2022"
+  },
+  {
+   "id": "R12",
+   "subject": "Koya dancers at Medaram, 2022",
+   "file": "R-pib2022-koya-dancers.jpg",
+   "media_id": "4ef56cda-6536-4f68-b1c6-935a079096dc",
+   "use": "Festival dress of Koya performers at Medaram (identified); not a priest reference",
+   "credit": "PIB, Ministry of Tribal Affairs release, 17 Feb 2022"
+  },
+  {
+   "id": "R13",
+   "subject": "Inside the gaddelu enclosure, 2022",
+   "file": "R-pib2022-gadde-interior.jpg",
+   "media_id": "32762875-53f7-4e81-a6df-e1d2603950a0",
+   "use": "Crowd density and offerings inside railings; pre-rebuild",
+   "credit": "PIB, Ministry of Tribal Affairs release, 17 Feb 2022"
+  },
+  {
+   "id": "N01",
+   "subject": "Current (2026) gaddelu layout",
+   "file": null,
+   "use": "Locks the TODAY layout: S01 to S04, S18 to S21. Text-verified so far: 46-pillar stone enclosure, 8-pillar circular platform, 50-ft arch facing the platforms. Old tree status unknown",
+   "credit": "Not found under a free licence. Route: permission for 2 to 3 photos from Telangana I&PR / Endowments / the official Medaram Jathara account, or photos you or a contact took in Jan 2026"
+  },
+  {
+   "id": "N03",
+   "subject": "Priests bringing Sammakka from Chilakalagutta (public moment)",
+   "file": null,
+   "use": "S02, S17: dress (reported: red headgear), torches, crowd; casket obscured",
+   "credit": "Not found under a free licence. Same route as N01"
+  },
+  {
+   "id": "N04",
+   "subject": "Period soldiers for the Kakatiya force",
+   "file": null,
+   "use": "S08, S10: kept generic, no insignia claims",
+   "credit": "Not found on Commons. Route: Kakatiya-era temple relief photos (Ramappa / Thousand Pillar friezes) under a free licence"
+  },
+  {
+   "id": "N05",
+   "subject": "Koya settlement and dress for the legend",
+   "file": null,
+   "use": "LEGEND layout and villagers (S05 to S16)",
+   "credit": "Not found (Commons hits were Odisha or a museum mural). Route: Tribal Welfare Department / Medaram tribal museum photos with permission"
+  }
+ ]
+}

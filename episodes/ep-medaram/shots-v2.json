@@ -1,0 +1,243 @@
+{
+ "episode": "ep-medaram",
+ "revision": 2,
+ "rule": "One spoken action, one picture. 'phrase' is the exact words the cut lands on.",
+ "status_meanings": {
+  "ref": "a rights-cleared photo stands in for the animatic only; final frame is new art drawn from it",
+  "gap-art": "reference is enough; needs a new still (paid, not yet quoted)",
+  "gap-ref": "a rights-cleared reference (or the locked layout) is missing; cannot draw yet"
+ },
+ "shots": [
+  {
+   "id": "S01",
+   "line": 1,
+   "phrase": "మేడారంలో బంగారం అందుకునే సమ్మక్క తల్లి…",
+   "layer": "today",
+   "picture": "Close: the opening family's hands (mother, daughter) lift a jaggery block toward the gadde; turmeric-vermilion pole soft behind. Title only (Medaram · Sammakka-Saralamma), no caption",
+   "ref": "R-weighing-scale.jpg",
+   "status": "gap-art",
+   "anim": true,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S02",
+   "line": 1,
+   "phrase": "గద్దెపైకి కుంకుమ భరిణిగా ఎందుకు వస్తుంది?",
+   "layer": "today",
+   "picture": "Glimpse of the public procession: torches at the forest edge at dusk, priests small in the distance, crowd backs in the foreground; casket not visible. Wider and darker than the payoff (S17)",
+   "ref": null,
+   "status": "gap-ref",
+   "anim": false,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S03",
+   "line": 2,
+   "phrase": "భక్తులు బెల్లాన్నే బంగారంగా సమర్పించి మొక్కులు తీర్చుకుంటారు.",
+   "layer": "today",
+   "picture": "Wider: the same family among devotees at the gadde, jaggery heaped by the railing",
+   "ref": "R-saralamma-gadde-jaggery.jpg",
+   "status": "gap-art",
+   "anim": false,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S04",
+   "line": 2,
+   "phrase": "కొందరు తమ బరువంత బెల్లం సమర్పిస్తారు.",
+   "layer": "today",
+   "picture": "A devotee sits on one pan of the garlanded hanging scale while jaggery blocks fill the other (form from R04)",
+   "ref": "R-weighing-scale.jpg",
+   "status": "gap-art",
+   "anim": false,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S05",
+   "line": 3,
+   "phrase": "ఈ ప్రశ్నకు సమాధానం కోయలు చెప్పుకునే గాథలో ఉంది.",
+   "layer": "legend",
+   "picture": "Dissolve into the legend: Koya forest settlement at dusk, mother and daughter (Sammakka, Saralamma) among the people. Corner label switches to the legend label",
+   "ref": "R-forest-eturnagaram.jpg",
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S06",
+   "line": 4,
+   "phrase": "ఒకప్పుడు తీవ్రమైన కరువు వచ్చింది.",
+   "layer": "legend",
+   "picture": "Same settlement: cracked field, dry crop",
+   "ref": null,
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S07",
+   "line": 4,
+   "phrase": "కప్పం కట్టలేని పరిస్థితి.",
+   "layer": "legend",
+   "picture": "Empty grain baskets; Sammakka and Saralamma look on",
+   "ref": null,
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S08",
+   "line": 5,
+   "phrase": "అయినా కప్పం వసూలు కోసం కాకతీయ సైన్యం వచ్చింది.",
+   "layer": "legend",
+   "picture": "Soldiers arrive on the forest path toward the settlement. Generic period soldiers, no real insignia",
+   "ref": null,
+   "status": "gap-ref",
+   "anim": true,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S09",
+   "line": 6,
+   "phrase": "కోయలు ఎదురు నిలిచారు.",
+   "layer": "legend",
+   "picture": "Koya men and women stand together facing them, bows lowered (dress from identified Medaram festival photo, R12)",
+   "ref": "R-pib2022-koya-dancers.jpg",
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S10",
+   "line": 6,
+   "phrase": "పోరాటం మొదలైంది.",
+   "layer": "legend",
+   "picture": "One readable action: the two lines rush toward each other. Non-graphic",
+   "ref": null,
+   "status": "gap-art",
+   "anim": true,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S11",
+   "line": 7,
+   "phrase": "ఆ పోరులో సమ్మక్క కూతురు సారలమ్మతో పాటు ఇతర కుటుంబసభ్యులు ప్రాణాలు కోల్పోయారు.",
+   "layer": "legend",
+   "picture": "Quiet aftermath: Saralamma lies still under a cloth beneath a tree; no wounds shown",
+   "ref": null,
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S12",
+   "line": 8,
+   "phrase": "సమ్మక్క కూడా యుద్ధంలోకి దిగింది.",
+   "layer": "legend",
+   "picture": "Sammakka rises with a spear and steps forward",
+   "ref": null,
+   "status": "gap-art",
+   "anim": true,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S13",
+   "line": 9,
+   "phrase": "తీవ్రంగా గాయపడిన ఆమె చిలకలగుట్ట వైపు వెళ్లి,",
+   "layer": "legend",
+   "picture": "Sammakka from behind, walking slowly up the forest path toward the hill",
+   "ref": "R-forest-eturnagaram.jpg",
+   "status": "gap-art",
+   "anim": true,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S14",
+   "line": 9,
+   "phrase": "కనిపించకుండా పోయింది.",
+   "layer": "legend",
+   "picture": "The same path, empty, mist settling",
+   "ref": "R-forest-eturnagaram.jpg",
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S15",
+   "line": 10,
+   "phrase": "వెతుక్కుంటూ వెళ్లినవారికి ఆమె కనిపించలేదు.",
+   "layer": "legend",
+   "picture": "Villagers search the same path, same direction",
+   "ref": null,
+   "status": "gap-art",
+   "anim": false,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S16",
+   "line": 10,
+   "phrase": "అక్కడ ఒక కుంకుమ భరిణి దొరికింది.",
+   "layer": "legend",
+   "picture": "At the foot of the hill, a hand lifts a small vermilion casket from the forest floor",
+   "ref": null,
+   "status": "gap-art",
+   "anim": true,
+   "layout": "LEGEND"
+  },
+  {
+   "id": "S17",
+   "line": 11,
+   "phrase": "నేటికీ జాతరలో కోయ పూజారులు చిలకలగుట్ట నుంచి",
+   "layer": "today",
+   "picture": "Payoff, close: Koya priests in red headgear come out of the forest with the crowd parting; casket small and obscured. Public moment only",
+   "ref": null,
+   "status": "gap-ref",
+   "anim": true,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S18",
+   "line": 11,
+   "phrase": "సమ్మక్క తల్లిని కుంకుమ భరిణి రూపంలో గద్దెపైకి తీసుకొస్తారు.",
+   "layer": "today",
+   "picture": "Arrival at the current (2026) gadde at night, devotees' hands raised. Layout from the TODAY plan",
+   "ref": "R-gadde-night.jpg",
+   "status": "gap-ref",
+   "anim": false,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S19",
+   "line": 12,
+   "phrase": "ఈసారి మేడారం గద్దెల దగ్గర బంగారం సమర్పించేటప్పుడు,",
+   "layer": "today",
+   "picture": "Matches S01: the family's hands set the jaggery block down at the gadde",
+   "ref": "R-offering-heap.jpg",
+   "status": "gap-art",
+   "anim": true,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S20",
+   "line": 12,
+   "phrase": "ఆ కుంకుమ భరిణి వెనుక ఉన్న తల్లుల పోరాటాన్ని గుర్తు చేసుకోండి.",
+   "layer": "today",
+   "picture": "The mother's face, eyes closed, palms joined",
+   "ref": null,
+   "status": "gap-art",
+   "anim": false,
+   "layout": "TODAY"
+  },
+  {
+   "id": "S21",
+   "line": 13,
+   "phrase": "సమ్మక్క–సారలమ్మ తల్లులకు జై!",
+   "layer": "today",
+   "picture": "Current gaddelu at dawn: poles, turmeric, vermilion. Then the follow card",
+   "ref": "R-sammakka-gadde-tree.jpg",
+   "status": "gap-ref",
+   "anim": false,
+   "layout": "TODAY"
+  }
+ ]
+}
