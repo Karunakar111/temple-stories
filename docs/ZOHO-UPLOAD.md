@@ -43,3 +43,13 @@ Actual publish times (Zoho Published Posts): EP01 23 Nov, Instagram 7:40 PM, You
 
 ## Separate YouTube cut (from EP04, 26 Nov 2026)
 YouTube gets its own shorter cut (about 55 to 60 s, whole sentences only, scripts/ops/short_cut.py) as a separate YouTube-only post; Instagram keeps the full film. In New Post, the + channel selector unticks a channel.
+
+## Stats snapshot, 28 Nov 2026 11:25 IST (Zoho Post Stats; followers from the Instagram profile)
+Instagram followers 3,834 (Zoho Brand Health still showed 3,531). YouTube subscribers 17 (Zoho, may lag).
+| Ep | IG views | IG reach | Likes | Comments | Shares | Saves | YT views (Zoho) |
+| EP01 Komuravelli (23 Nov 7:40 PM) | 3.82K | 2.83K | 312 | 4 | 87 | 50 | 18,547 |
+| EP02 Kolanupaka (24 Nov 4:26 PM) | 56K | 42.6K | 3.84K | 20 | 2.32K | 568 | 363 |
+| EP03 Vemulawada (25 Nov 6:02 PM) | 769K | 651K | 54.7K | 367 | 21.9K | 7.27K | 23,044 |
+| EP04 Srikalahasti (26 Nov 6:02 PM) | 57.1K | 47.8K | 3.98K | 26 | 1.01K | 310 | 61 (59 s cut) |
+| EP05 Yadagirigutta (27 Nov 6:02 PM, 17 h) | 12.5K | 10.1K | 955 | 4 | 253 | 120 | 84 (67 s cut) |
+| Bonalu (28 Nov 10:02 AM, 1 h 15 m) | 1.43K | 1.16K | 36 | 0 | 0 | 4 | 37 |
