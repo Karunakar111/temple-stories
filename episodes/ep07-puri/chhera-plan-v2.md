@@ -50,3 +50,9 @@ Odia ଛେରା ପହଁରା. Official reference: DD Odia (Doordarshan) sho
 - P01, P02, P03, P04, P05a, P05b, P05c, P06, P07, P08, P09, P09 end, P11, P12, P16, P18: 16 x 1.5 = 24
 - Total 28.5 credits. Reference imports are free.
 Clips and narration are quoted separately, after keyframe review and the pronunciation check.
+
+## 28 Nov keyframe stage (28.5 spent: 3 sheets + 16 frames, no retries)
+Reference imports (free): deity 247075fc, chariots 2021 dbc83ff4, Chhera 2021 4249d7f3, Chhera 2022 500bc743, models 75ca1c0a / 5badb8df / f86bc7c4, Bahuda 2022 47ca8700; uploads S02 8d21a9fd, S06 2f6eee94.
+Sheets: R1 deck+king 6c4c14ad, R2 chariots 48f79179, R3 deities 1a27c3e7 (passed; R3 has invented miniature figures, kept out of the frames).
+Frames K01-K16: e66d7b5e, 0248aefd, dc36a7da, c6445df6, 8b3b853c, 0a068581, c75b1903, d150e9cf, 65090e43, 84c2bd75, cddc5d64, 1f9e12b0, e435d309, 96a38d5f, efec3e23, 98f9468c.
+Pass: 01, 02, 03, 05, 06, 07, 09, 10, 11, 13, 14. Check: 04 (Subhadra drawn with a nose ring and a more human face than the reference). Fix: 08 (front men still grip and lean), 12 (shawl changes to a checked one), 15 (chariots face the camera, heading away from the temple), 16 (split layout with a dark band). Repair quote 6 credits (7.5 with 04).
