@@ -1,0 +1,52 @@
+# EP07 Puri: Chhera Pahanra version, plan v2 (28 Nov 2026)
+
+Changes from v1, per Karunakar (28 Nov, 20:20): deities shown on their names from verified references, then their chariots; the king's sequence on one consistent chariot platform; relaxed rope before the ceremony; Bahuda redone to match the established chariots; Gundicha checked; pronunciation from an official Odia broadcast before TTS; end on జై జగన్నాథ! then the follow card; no tomorrow teaser. Keyframes only in this quote; clips quoted from the final narration.
+
+## Verified references (Wikimedia Commons)
+| Use | File | Licence | Author |
+|---|---|---|---|
+| Deity iconography (Balabhadra white, Subhadra yellow, Jagannath black, round eyes) | Balabhadra Subhadra Jagannath.jpg | CC0 | Abani Kanta Biswal |
+| Three chariots at Bada Danda, ramps, platforms | Taladhwaja, Darpadalana and Nandighosha Ratha in front of Jagannath Temple in 2021 Ratha Jatra.jpg | CC BY 4.0 | Government of Odisha |
+| Same, morning before Chhera Pahanra | The Carts of Ratha Jatra in the morning of 2021 Ratha Jatra before Chhera Pahanra.jpg | CC BY 4.0 | Government of Odisha |
+| Labelled chariot identities (models) | Nandighosha Ratha.jpg, Taladhwaja Ratha.jpg, Darpadalana Ratha.jpg | CC BY-SA 4.0 | Aliva Sahoo |
+| King's costume, golden broom, platform railing | Chhera Pahanra by Gajapati Maharaja in 2021 Ratha Jatra.jpg; ...doing Chhera Pahanra in 2022 Ratha Jatra.jpg; Chhera Pahanra by Gajapati Maharaja on 2024 Bahuda Yatra.jpg | CC BY 4.0 | Government of Odisha |
+| Bahuda continuity | Three Chariots on the day of Bahuda Jatra 2022.jpg; Three Chariots in front of Jagannath Temple on Bahuda Jatra 2023.jpg | CC BY 4.0 | Government of Odisha |
+| Gundicha | Gundicha Temple.jpg | CC BY-SA 4.0 | Aliva Sahoo |
+Reference photos are drawing inputs only, not shown in the film. The Gajapati is a representative illustration (white attire, white turban, golden broom); no likeness of the present officeholder. Deity frames are labelled భావచిత్రం.
+
+## Checks
+- S08 Gundicha: matches the reference (blue spire with white bands, golden door, palms, crenellated side buildings). Accepted; spire tiers simplified.
+- S09 Bahuda: chariot canopies, tiers and side structures differ from S02. Replaced (P16).
+- Platform: one chariot, Nandighosa (yellow railing, red-yellow canopy, wooden deck, ramp), for P01, P07, P08, P09, P11, P12, P17.
+
+## Pronunciation (blocks TTS)
+Odia ଛେରା ପହଁରା. Official reference: DD Odia (Doordarshan) short "ନନ୍ଦିଘୋଷ ରଥରେ ପବିତ୍ର ଛେରା ପହଁରା!" https://www.youtube.com/shorts/5o-536k5qrQ (40 s; from the DD Odia Bahuda live stream https://youtube.com/live/eIHw9Cc_R00). Also DD Odia, 2023: https://www.youtube.com/watch?v=bEiXbgsmHr0 (3:35). Not yet verified by ear or transcript: YouTube offers only a wrong-language (Hindi) auto-caption, and this workspace cannot play audio.
+
+## Picture plan (keyframes)
+| Shot | Words | Picture | Source |
+|---|---|---|---|
+| P01 | పూరీ… రాజే ఎందుకు ఊడుస్తాడు? | golden broom on the Nandighosa deck, king's feet and hands | new |
+| P02 | జగన్నాథుడు | Jagannath (భావచిత్రం) | new, from R3 |
+| P03 | అన్న బలభద్రుడు | Balabhadra | new, from R3 |
+| P04 | చెల్లెలు సుభద్ర | Subhadra | new, from R3 |
+| P05a-c | ఒక్కొక్కరూ ఒక్కో రథంలో కొలువుదీరుతారు | Nandighosa, Taladhwaja, Darpadalana, one cut each | new, from R2 |
+| P06 | భక్తులు తాళ్లు పట్టి… లాగేముందు | same men as S06, relaxed hands, slack rope | new, from S06 |
+| P07 | గజపతి మహారాజు | king at the foot of the ramp | new, R1 |
+| P08 | ఒక్కో రథం మీదికి ఎక్కి | climbing the ramp onto the deck | new, R1 |
+| P09 + end | బంగారు చీపురుతో… ఊడుస్తాడు | complete sweep across the deck (start and end frames) | new, R1 |
+| P10 | ఛేరా పహంరా card | hold P09's end | reuse P09 |
+| P11 | ప్రథమ సేవకుడు | palms joined toward the deities' seat, same deck | new, R1 |
+| P12 | రాజు కూడా సేవకుడే | closer reaction | new, R1 |
+| P13 | తాళ్లు లాగుతారు | S06 clip | reuse |
+| P14 | చక్రాలు కదులుతాయి | S01 clip | reuse |
+| P15a | ప్రధాన వీధి మీదుగా | S02 as the start frame, chariots move toward camera, temple behind | reuse |
+| P15b | గుండిచా గుడికి | S08 | reuse (checked) |
+| P16 | బహుడా యాత్ర | same chariots seen from behind, rolling toward the temple spire | new, from S02 + R2 |
+| P17 | చీపురు పట్టిన రాజునీ | P01 callback | reuse P01 |
+| P18 | జై జగన్నాథ! + follow card | Nandighosa with Jagannath seated, lamps | new, R2 + R3 |
+
+## Keyframe quote (Higgsfield nano_banana_2, 1.5 each)
+- R1 Nandighosa deck and costume sheet, R2 three-chariot identity sheet, R3 deity sheet: 3 x 1.5 = 4.5
+- P01, P02, P03, P04, P05a, P05b, P05c, P06, P07, P08, P09, P09 end, P11, P12, P16, P18: 16 x 1.5 = 24
+- Total 28.5 credits. Reference imports are free.
+Clips and narration are quoted separately, after keyframe review and the pronunciation check.
