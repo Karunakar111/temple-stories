@@ -1,0 +1,12 @@
+{
+  "episode": "ep07-puri",
+  "script_sha256": "cee3cdd8fe764b6548773bcce6cc8a7ab256a58a0a830a0b696e0491c6fb9b4c",
+  "look_sha256": "0d79c191c59c8ee8f1746d5b63210541cb914903c1446b9d4abf90fc9e205774",
+  "voice": "JWn8KOVJuYWznmih5YXL",
+  "caps": {
+    "higgsfield": "43",
+    "elevenlabs": "1012"
+  },
+  "approved_by": "Karunakar (chat, 24 Nov 2026 19:55 IST: EP03-08 under 299.5 Higgsfield / 6,668 ElevenLabs, one take each)",
+  "approved_at": "2026-11-24T14:29:58+00:00"
+}

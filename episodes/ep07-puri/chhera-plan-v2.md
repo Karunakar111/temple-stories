@@ -67,3 +67,15 @@ Next: pronunciation check, then narration recording and a clip quote from its ac
 ## 28 Nov narration revision
 Line 5 is now "ఈ ఊడ్చే సేవ వెనుక ఓ అర్థం ఉంది." The ritual name is not spoken anywhere, so pronunciation no longer blocks recording. On-screen card "Chhera Pahanra · ఊడ్చే సేవ" while line 5 is spoken, no subtitle under it. Bahuda card unchanged. Ending: జై జగన్నాథ! then the follow card "ఇలాంటి గుడి కథల కోసం మమ్మల్ని ఫాలో అవ్వండి 🙏" (text only).
 Recording quote: 13 lines, 736 characters = 736 ElevenLabs credits (eleven_v4, voice JWn8KOVJuYWznmih5YXL, one take per line). Text: voice-chhera-v1.te.txt.
+
+## Narration recorded (28 Nov)
+- ElevenLabs 726 credits, eleven_v4, voice JWn8KOVJuYWznmih5YXL, one take per line, flow U7GTna6igtj83puw0ZhB. Takes in takes-chhera/.
+- L02 names: 0.3 s of silence added inside each breath between names. On screen: Jagannath 1.6 s, Balabhadra 1.7 s, Subhadra 1.5 s; each lands on its name and leaves before the next name.
+- Rough cut v1: review/ep07-puri-chhera-rough-v1.mp4, 67.35 s, -14.2 LUFS, TP -1.38. Script scripts/ops/ep07/rough_chhera_v1.py, then blessing_tail.py (chant, gain 7), then follow_card.py.
+- No title overlay on the opening (hook caption only). One label per shot.
+
+## Animation quote (kling3_0 pro, sound "off" = 1.5/s; sound false quotes 2/s, do not use)
+Core: K01 broom 5 s, K09 arrival 3 s, K10 ascent 3 s, K11 sweep 6 s, K13 palms 5 s, S02 road 4 s, K15 Bahuda 6 s = 32 s, 48 credits.
+Optional: K08 waiting crowd 4 s, K14 king close 5 s, K16 closing 5 s = 14 s, 21 credits.
+Edit change with clips: K10 starts 0.6 s earlier (on "ఒక్కో రథం మీదికి ఎక్కి") so the ascent completes.
+Status: on hold until approved.
