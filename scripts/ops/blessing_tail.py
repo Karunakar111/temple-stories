@@ -1,6 +1,6 @@
 """Append the closing blessing frame to a finished film (no paid calls, the approved picture is untouched).
 
-  python3 scripts/ops/blessing_tail.py IN.mp4 BG_STILL.png OUT.mp4 "ఓం నమః శివాయ" "వేములవాడ రాజన్న" [--seconds 2.5]
+  python3 scripts/ops/blessing_tail.py IN.mp4 BG_STILL.png OUT.mp4 "ఓం నమః శివాయ" "వేములవాడ రాజన్న" [--seconds 2.5] [--next "రేపు: శ్రీశైలం కథ"]
 
 The film cross-fades (0.4 s) into the temple still, dimmed, with a slow push; the blessing fades in over it.
 Sound: the film's own ending, then one soft temple bell in D (matches the bed's Sa) over a low Sa that fades.
@@ -40,13 +40,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("film"); ap.add_argument("bg"); ap.add_argument("out"); ap.add_argument("lines", nargs="+")
     ap.add_argument("--seconds", type=float, default=2.5)
+    ap.add_argument("--next", help='next-episode line under the blessing, e.g. "రేపు: శ్రీశైలం కథ"')
     ap.add_argument("--voice", help="spoken chant take (same cloned voice); starts as the blessing appears")
     ap.add_argument("--voice-gain", type=float, default=9.0, help="dB added to the take before a -2 dBFS limiter")
     a = ap.parse_args()
     out = Path(a.out); work = out.parent / (out.stem + "-tail-work")
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
 
-    png = assemble.render_overlays([{"kind": "blessing", "lines": a.lines}], work, 1.0)[0]
+    png = assemble.render_overlays([{"kind": "blessing", "lines": (a.lines + [""])[:2] + ([a.next] if a.next else [])}], work, 1.0)[0]
     shade = work / "shade.png"  # soft dark band behind the text, feathered top and bottom
     from PIL import Image
     im = Image.new("RGBA", (W, H))

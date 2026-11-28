@@ -59,6 +59,11 @@ const Block: React.FC<{ it: Item }> = ({ it }) => {
         <div style={{ fontSize: 40, color: GOLD, letterSpacing: 18, opacity: 0.9 }}>✦ ✦ ✦</div>
         <div style={{ fontSize: 128, fontWeight: 900, color: GOLD, lineHeight: 1.25 }}>{lines[0]}</div>
         {lines[1] ? <div style={{ fontSize: 62, fontWeight: 700, color: CREAM, lineHeight: 1.3 }}>{lines[1]}</div> : null}
+        {lines[2] ? (
+          // next-episode tease, e.g. రేపు: శ్రీశైలం కథ (a reason to follow, not an ask)
+          <div style={{ marginTop: 70, padding: "14px 34px 18px", borderRadius: 22, background: "rgba(20,10,14,0.72)", fontSize: 58, fontWeight: 800,
+            color: CREAM, lineHeight: 1.35 }}>{lines[2]}</div>
+        ) : null}
       </div>
     );
   }
@@ -112,8 +117,9 @@ export const Cover: React.FC<CoverProps> = ({ bg, title, line, badge }) => {
   return (
     <AbsoluteFill style={{ background: "#1a0e08" }}>
       {bg ? <Img src={staticFile(bg)} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : null}
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,5,2,0.55) 0%, rgba(10,5,2,0) 38%, rgba(10,5,2,0) 55%, rgba(10,5,2,0.8) 100%)" }} />
-      <div style={{ position: "absolute", left: 50, right: 50, top: 170, textAlign: "center", fontFamily: F, textShadow: SHADOW }}>
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,5,2,0.55) 8%, rgba(10,5,2,0) 44%, rgba(10,5,2,0) 55%, rgba(10,5,2,0.8) 100%)" }} />
+      {/* title starts at 290: the profile grid shows only the middle 1080x1440 (y 240 to 1680) of a 9:16 cover */}
+      <div style={{ position: "absolute", left: 50, right: 50, top: 290, textAlign: "center", fontFamily: F, textShadow: SHADOW }}>
         <div style={{ fontSize: 104, fontWeight: 900, color: GOLD, lineHeight: 1.15 }}>{title[0]}</div>
         {title[1] ? <div style={{ fontSize: 124, fontWeight: 900, color: CREAM, lineHeight: 1.15 }}>{title[1]}</div> : null}
       </div>

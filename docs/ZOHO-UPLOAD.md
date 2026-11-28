@@ -53,3 +53,9 @@ Instagram followers 3,834 (Zoho Brand Health still showed 3,531). YouTube subscr
 | EP04 Srikalahasti (26 Nov 6:02 PM) | 57.1K | 47.8K | 3.98K | 26 | 1.01K | 310 | 61 (59 s cut) |
 | EP05 Yadagirigutta (27 Nov 6:02 PM, 17 h) | 12.5K | 10.1K | 955 | 4 | 253 | 120 | 84 (67 s cut) |
 | Bonalu (28 Nov 10:02 AM, 1 h 15 m) | 1.43K | 1.16K | 36 | 0 | 0 | 4 | 37 |
+
+## Profile conversion (from 28 Nov 2026)
+- Pinned (by Karunakar, in the app): Vemulawada, Kolanupaka, Srikalahasti. Bio: "రోజూ ఒక గుడి కథ, ఆచారం వెనుక కారణం 🛕". Instagram web has no pin option.
+- Covers: the profile grid shows only the middle 1080x1440 of a 9:16 cover (y 240 to 1680). The Cover title now starts at y 290 (src/preview/TextLayers.tsx). Covers already posted can be fixed in the app: reel > Edit > Edit cover / profile grid crop. Grid-safe versions: publishing/ep06/cover-1080x1920-gridsafe.jpg, publishing/ep-bonalu/cover-1080x1920-gridsafe.jpg. Zoho cannot upload a new thumbnail when editing a scheduled post (only Choose Frame).
+- Ending: blessing_tail.py --next "రేపు: <next temple> కథ" adds a next-episode line under the blessing (a reason to follow, not an ask).
+- Highlights need stories, which Instagram web and this Zoho plan do not post: share each reel to the story in the app, then add to a highlight. Covers: publishing/highlights/.
