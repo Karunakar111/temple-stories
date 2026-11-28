@@ -1,0 +1,23 @@
+{
+ "locked": "2026-11-28T21:16+05:30",
+ "note": "Final keyframes for EP07 Chhera Pahanra version. Higgsfield keyframe stage 40.5 credits.",
+ "frames": {
+  "K01 broom": ["assets/ep07-K01-broom.png", "e66d7b5e-8628-4c29-a6dd-e39e9f25b39b"],
+  "K02 Jagannath": ["assets/ep07-K02-jagannath.png", "0248aefd-d240-441e-b31f-5108e7626bb1"],
+  "K03 Balabhadra": ["assets/ep07-K03-balabhadra.png", "dc36a7da-382e-48cd-9e46-65d07b6a1260"],
+  "K04 Subhadra": ["assets/ep07-K04r-subhadra.png", "118eaccb-75f3-447d-9fd1-b38ef2e9d513"],
+  "K05 Nandighosha": ["assets/ep07-K05-nandighosha.png", "8b3b853c-cab9-403c-9aa8-5d6e87e999b0"],
+  "K06 Taladhwaja": ["assets/ep07-K06-taladhwaja.png", "0a068581-513a-4633-9128-fec53d993e2f"],
+  "K07 Darpadalana": ["assets/ep07-K07-darpadalana.png", "c75b1903-a81a-4eef-a893-e4e9785bf755"],
+  "K08 rope slack": ["assets/ep07-K08r2-rope-slack.png", "82ed37f3-2b9b-411b-999d-415c018c0f1c"],
+  "K09 king arrives": ["assets/ep07-K09-king-arrives.png", "65090e43-63bf-4b0f-aded-d42dc5f76b12"],
+  "K10 king ascends": ["assets/ep07-K10-king-ascends.png", "84c2bd75-dd11-48b5-b38f-9d8196f2fa50"],
+  "K11 sweep start": ["assets/ep07-K11r-sweep-start.png", "2d301918-1d0f-408b-8fc5-7f731c4caede"],
+  "K13 joined palms": ["assets/ep07-K13-palms.png", "e435d309-caaf-44f1-bbce-c8d17d6d10de"],
+  "K14 reaction": ["assets/ep07-K14-reaction.png", "96a38d5f-bc84-4c87-977b-e754f20281d7"],
+  "K15 Bahuda": ["assets/ep07-K15r2-bahuda.png", "bb49ef53-f4f8-40b3-b5c4-88106b8f2fcc"],
+  "K16 closing": ["assets/ep07-K16r-closing.png", "d98712e8-4b1e-4121-b09a-1336628427c5"]
+ },
+ "reused": {"pull": "assets/ep07-S06-clip.mp4", "wheel": "assets/ep07-S01-clip.mp4", "road outward": "assets/ep07-S02-still.png", "Gundicha": "assets/ep07-S08-still.png"},
+ "clip_rules": "Protect the full sweep (from K11 alone) and the joined-palms moment (K13). King's clothes, broom, railing and canopy stay stable in every clip."
+}
