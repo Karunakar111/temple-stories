@@ -79,3 +79,10 @@ Core: K01 broom 5 s, K09 arrival 3 s, K10 ascent 3 s, K11 sweep 6 s, K13 palms 5
 Optional: K08 waiting crowd 4 s, K14 king close 5 s, K16 closing 5 s = 14 s, 21 credits.
 Edit change with clips: K10 starts 0.6 s earlier (on "ఒక్కో రథం మీదికి ఎక్కి") so the ascent completes.
 Status: on hold until approved.
+
+## Phone-review cut v2 (28 Nov)
+- review/ep07-puri-chhera-v2-phone.mp4, 68.29 s, -14.2 LUFS, TP -1.33. scripts/ops/ep07/rough_chhera_v2.py + blessing_tail + follow_card.
+- Opens 1.2 s on Jagannath (K02) with title "పూరీ జగన్నాథుడు" alone, then the broom under the opening question.
+- Sweep slot cut to 3.06 s (బంగారు చీపురుతో ... ఊడుస్తాడు); joined palms (K13) from L05 with the Chhera card, through L06; K14 on L07.
+- Travel shots kept: they come after the king's sequence and don't slow it.
+- Sweep clip quote: K11 start frame, 4 s, kling3_0 pro, sound off, 6 credits (quote:A7v2N2500dIUFORUQP6Plw). Not generated; awaiting approval.
