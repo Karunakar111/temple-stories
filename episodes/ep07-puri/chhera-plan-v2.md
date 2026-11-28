@@ -63,3 +63,7 @@ Frame 11 fix (1.5, approved; keyframe stage total 40.5): 2d301918 pass. Duplicat
 King's sequence checked for the duplicate: 01, 09, 10, 11r, 13, 14 show no second Nandighosha (12r had it; dropped).
 Final keyframe set: 01, 02, 03, 04r, 05, 06, 07, 08r2, 09, 10, 11r, 13, 14, 15r2, 16r. Reused: S01 clip, S06 clip, S02 (road, outward), S08 (Gundicha).
 Next: pronunciation check, then narration recording and a clip quote from its actual timing.
+
+## 28 Nov narration revision
+Line 5 is now "ఈ ఊడ్చే సేవ వెనుక ఓ అర్థం ఉంది." The ritual name is not spoken anywhere, so pronunciation no longer blocks recording. On-screen card "Chhera Pahanra · ఊడ్చే సేవ" while line 5 is spoken, no subtitle under it. Bahuda card unchanged. Ending: జై జగన్నాథ! then the follow card "ఇలాంటి గుడి కథల కోసం మమ్మల్ని ఫాలో అవ్వండి 🙏" (text only).
+Recording quote: 13 lines, 736 characters = 736 ElevenLabs credits (eleven_v4, voice JWn8KOVJuYWznmih5YXL, one take per line). Text: voice-chhera-v1.te.txt.
