@@ -21,7 +21,9 @@ def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-sh
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('film'); ap.add_argument('bg'); ap.add_argument('out')
-    ap.add_argument('--seconds', type=float, default=2.4); a = ap.parse_args()
+    ap.add_argument('--seconds', type=float, default=2.4)
+    ap.add_argument('--dip', action='store_true', help='dip through black instead of a crossfade, and lay a quiet drone under the card')
+    a = ap.parse_args()
     out = Path(a.out); work = out.parent / (out.stem + '-card-work'); work.mkdir(parents=True, exist_ok=True)
     png = assemble.render_overlays([{'kind': 'blessing', 'lines': LINES}], work, 1.0)[0]
     shade = work / 'shade.png'; im = Image.new('RGBA', (W, H))
@@ -36,9 +38,19 @@ def main():
         f"eq=brightness=-0.08:saturation=0.85,vignette=PI/4[b0];[b0][2:v]overlay[bg];"
         f"[1:v]format=rgba,fade=t=in:st=0.15:d=0.4:alpha=1[tx];[bg][tx]overlay,format=yuv420p[v]",
         '-map', '[v]', '-c:v', 'libx264', '-crf', '19', '-pix_fmt', 'yuv420p', str(card))
-    fd = dur(a.film); tot = round(fd + T - XF, 3)
-    run('-i', a.film, '-i', str(card), '-filter_complex',
-        f'[0:v][1:v]xfade=transition=fade:duration={XF}:offset={fd - XF:.3f},format=yuv420p[v];[0:a]apad=whole_dur={tot}[a]',
+    xf = 0.5 if a.dip else XF
+    fd = dur(a.film); tot = round(fd + T - xf, 3)
+    if a.dip:
+        from gudi import audio_mix
+        bed = audio_mix.make_bed(work / 'bed.wav', T + 0.5, 7)
+        fcx = (f"[0:v][1:v]xfade=transition=fadeblack:duration={xf}:offset={fd - xf:.3f},format=yuv420p[v];"
+               f"[2:a]volume=0.6,afade=t=in:d=0.6,afade=t=out:st={T - 0.6:.2f}:d=0.6,adelay={round((fd - xf) * 1000)}:all=1[b];"
+               f"[0:a]apad=whole_dur={tot}[f];[f][b]amix=inputs=2:normalize=0:duration=first[a]")
+        extra = ['-i', str(bed)]
+    else:
+        fcx = f'[0:v][1:v]xfade=transition=fade:duration={xf}:offset={fd - xf:.3f},format=yuv420p[v];[0:a]apad=whole_dur={tot}[a]'
+        extra = []
+    run('-i', a.film, '-i', str(card), *extra, '-filter_complex', fcx,
         '-map', '[v]', '-map', '[a]', '-t', str(tot), '-r', str(FPS), '-c:v', 'libx264', '-crf', '19', '-pix_fmt', 'yuv420p',
         '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', str(out))
     subprocess.run(['ffmpeg', '-v', 'error', '-xerror', '-i', str(out), '-f', 'null', '-'], check=True)

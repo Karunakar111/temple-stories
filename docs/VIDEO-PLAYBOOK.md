@@ -41,16 +41,16 @@ Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid c
 ## 7. Clips (Kling 3.0 pro, image-to-video, at most 3 to 4)
 - Only for physical actions the narration names; the still is the start frame. Settings: `mode: pro`, `sound: "off"` (the string; `false` prices at 2/s instead of 1.5/s), 9:16, 4 to 5 s.
 - `estimate_video_cost` each, then submit the exact quotes with `generate_video_batch` using `{"ref": "<quote_ref>"}`.
-- Check each clip with a frame strip (`fps=1.5,tile`) before using it. In the edit, a clip may be sped up (≤1.35x) so its action finishes inside its shot.
+- Check each clip with a frame strip (`fps=1.5,tile`) before using it. In the edit, a clip may be sped up (≤1.35x) so its action finishes inside its shot. A stray artefact can be kept out with a moving ffmpeg crop that follows the action (Medaram S18).
 
 ## 8. Edit (`scripts/ops/<episode>/final_v1.py`, then the two tail scripts)
 1. Narration stem: takes placed back to back with set gaps; pad inside a take where an action needs time (e.g. 1.0 s after "ఆ నీరు ఎర్రబడింది"). Each take loudnorm -20 LUFS.
-2. Timing: `captions.punct_alignment` per line → character times. Each shot starts 0.15 s before its first word; captions are split so none straddles a cut (`captions.from_alignment` with shot ranges).
+2. Timing: `captions.breath_alignment` per line → character times and breath runs (punct_alignment ran up to 1 s early on long lines). Each shot starts 0.15 s before its first word. Caption ranges = breath runs split at every cut (`captions.from_alignment`); fold fragments under 0.7 s into their neighbour in the same shot.
 3. Captions: one gold keyword per phrase (`phrase["names"] = [keyword]`; matching is "word starts with keyword").
 4. Corner labels: "కోయల గాథ · భావచిత్రం" for legend, "నేటి జాతర · భావచిత్రం" for today; one per stretch.
 5. `gudi.film.make_film(spec)`: picture (stills with a slow push, clips), text layers, sound bed, mix check, mux, SRT.
 6. `scripts/ops/blessing_tail.py FILM BG OUT "<chant>" "<place>" --voice takes/L15.mp3 --voice-gain 7 --seconds 3.6` (the chant in the narrator's voice over the chant frame).
-7. `scripts/ops/follow_card.py IN BG OUT --seconds 2.0` (2.0 s keeps the end silence under 2 s).
+7. `scripts/ops/follow_card.py IN BG OUT --seconds 2.8 --dip` (dips through black so chant and card never overlap; a quiet drone under the card keeps the release check's 2 s silence rule).
 8. SRT: the film's phrases plus a cue for the chant. Cover: `assemble.render_cover` with the background copied into `public/` first (it only reads staged files).
 9. `scripts/ops/release_check.py MP4 SRT COVER` must return ok (decode, -14 LUFS ±1, true peak ≤ -1, no black, no silence over 2 s, cues valid, 1080x1920 cover).
 

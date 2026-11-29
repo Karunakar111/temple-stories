@@ -34,3 +34,18 @@ Contact sheet review/medaram-stills-contact-v1.jpg sent for one review. Animatio
 |---|---|---|---|---|
 | Kling 3.0 pro, sound off: S01 scale 5 s, S12 red stream 4 s, S18 casket lift 4 s | 19.5 | 19.5 | 57.5 | All three passed frame-strip check. S18 leaves a red patch where the box sat (reads as spilled vermilion); kept |
 | Virality Predictor | unknown | 0 | 57.5 | Skipped: no price available before running, and only 2.5 credits remain under the cap |
+
+## Independent review (separate agent) and edit-only fixes
+Report: hook, chant ending and iconography pass; captions failed (L12 about 0.8 s early; L01, L05, L07, L10 early); 3 copy lines overclaimed. All fixed in the edit, no new images or clips:
+- Captions and cuts re-timed from the narrator's actual breaths (captions.breath_alignment), breaks at breaths and cuts, fragments under 0.7 s folded in. S19 to S20 cut moved to 60.46 s so "చిలకలగుట్ట నుంచి" stays on the procession; the casket is on screen through "కుంకుమ భరిణి".
+- One gold keyword per line (second జంపన్న removed).
+- S04 re-cropped to huts and sky; the cracked field first appears on "కరువు".
+- S18: tilt-up crop follows the lifted casket so the red patch never shows.
+- Ending: dip through black from chant to follow card, card held 2.8 s with a quiet drone; "మేడారం" subline dropped.
+- Copy: Instagram hook says "కొందరు భక్తులు"; story framed "కోయలు చెప్పుకునే గాథ ప్రకారం"; Jampanna line matches the narration; YouTube no longer says "that casket".
+- Not fixed (needs audio): L14 implies every devotee gives body weight. Option: re-record L14 with "కొందరు" (81 ElevenLabs characters; 165 left).
+
+## Totals
+- Higgsfield: 57.5 of 60 (17 stills 34, 2 review fixes 4, 3 Kling clips 19.5). Virality Predictor skipped: price not confirmable, 2.5 credits left.
+- ElevenLabs: 942 characters.
+- Final: publishing/ep-medaram/medaram-sammakka-saralamma.mp4, 82.6 s, release check ok.
