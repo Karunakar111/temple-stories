@@ -26,12 +26,12 @@
     ],
     "photo": {
       "src": "img/hero.jpg",
-      "alt": "Gudi Kathalu illustration of devotees carrying jaggery to a forest platform shrine beside a stream",
+      "alt": "Crowds of devotees around the gaddelu at the Medaram jatara, seen from above",
       "caption": [
-        "గుడి కథలు చిత్రం: బంగారం (బెల్లం) మోసుకెళ్తున్న భక్తులు, గద్దెలు, జంపన్న వాగు",
-        "Gudi Kathalu illustration: devotees carrying bangaram (jaggery) to the gaddelu, by the stream"
+        "మేడారం జాతరలో గద్దెల చుట్టూ భక్తులు, ఫిబ్రవరి 2018",
+        "Devotees around the gaddelu at the Medaram jatara, February 2018"
       ],
-      "credit": ""
+      "credit": "Lsprasath, CC BY-SA 4.0"
     }
   },
   "facts": [
@@ -198,7 +198,15 @@
         "పార్కింగ్ ఎక్కడో, తిరిగి కలిసే చోటు ఎక్కడో ముందే చూసుకోండి.",
         "Note where you parked and agree on a meeting point."
       ],
-      "art": 7
+      "art": 7,
+      "photo": {
+        "src": "img/forest.jpg",
+        "caption": [
+          "వరంగల్-ఏటూరునాగారం దారిలో అడవి, 2017",
+          "Forest along the Warangal-Eturnagaram road, 2017"
+        ],
+        "credit": "Manikanta1973, CC BY-SA 4.0"
+      }
     },
     {
       "text": [
@@ -220,7 +228,15 @@
         "బెల్లం బుట్టలు నెత్తిన మోసుకెళ్ళే భక్తులను చూడండి.",
         "Watch for devotees carrying baskets of jaggery on their heads."
       ],
-      "art": 0
+      "art": 0,
+      "photo": {
+        "src": "img/offerings.jpg",
+        "caption": [
+          "గద్దె దగ్గర భక్తుల సమర్పణలు: బెల్లం, కొబ్బరికాయలు, వస్త్రాలు, 2020",
+          "Offerings heaped at a gadde: jaggery, coconuts and cloth, 2020"
+        ],
+        "credit": "Srikanth4sravya, CC BY-SA 4.0"
+      }
     },
     {
       "text": [
@@ -242,7 +258,15 @@
         "విగ్రహాలు ఉండవు. పసుపు, కుంకుమ పూసిన గద్దెలనే కొలుస్తారు.",
         "There are no idols: the gaddelu, smeared with turmeric and kumkuma, are what is worshipped."
       ],
-      "art": 5
+      "art": 5,
+      "photo": {
+        "src": "img/gadde.jpg",
+        "caption": [
+          "2016 జాతరలో సమ్మక్క గద్దె. 2026 పునర్నిర్మాణానికి ముందు చిత్రం",
+          "Sammakka's gadde at the 2016 jatara, before the 2026 rebuild"
+        ],
+        "credit": "Kasyap, CC BY-SA 4.0"
+      }
     },
     {
       "text": [
@@ -253,7 +277,15 @@
         "కొందరు సమర్పించిన బెల్లంలో కొంచెం ప్రసాదంగా ఇంటికి తీసుకెళ్ళి ఏడాది పాటు దాచుకుంటారు.",
         "Some devotees take a pinch of the offered jaggery home as prasadam and keep it through the year."
       ],
-      "art": 4
+      "art": 4,
+      "photo": {
+        "src": "img/pole.jpg",
+        "caption": [
+          "పసుపు, కుంకుమ పూసిన కర్ర, గద్దెల దగ్గర, జనవరి 2018",
+          "A pole daubed with turmeric and kumkuma at the gaddelu, January 2018"
+        ],
+        "credit": "Tmamatha, CC BY 4.0"
+      }
     },
     {
       "text": [
@@ -366,8 +398,54 @@
     "A suggested plan. During the jatara and the mini jatara, traffic and queues take much longer."
   ],
   "photo_ask": [
-    "మేడారం గద్దెలు, జంపన్న వాగు, జాతర ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
-    "Have photos of the Medaram gaddelu, Jampanna Vagu or the jatara? Send them to @gudikathalu on Instagram and we will add them here with your name."
+    "2026 లో కొత్తగా కట్టిన గద్దెలు, జంపన్న వాగు, చిలకలగుట్ట ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
+    "Have photos of the gaddelu rebuilt in 2026, Jampanna Vagu or Chilakalagutta? Send them to @gudikathalu on Instagram and we will add them here with your name."
   ],
-  "credits": []
+  "credits": [
+    {
+      "what": [
+        "జాతరలో గద్దెల చుట్టూ భక్తులు",
+        "Devotees around the gaddelu"
+      ],
+      "author": "Lsprasath",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sammakka_Saralamma_Jatara_Telangana_Folk_Culture.jpg"
+    },
+    {
+      "what": [
+        "సమ్మక్క గద్దె, 2016",
+        "Sammakka's gadde, 2016"
+      ],
+      "author": "Kasyap",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sammakka_gadde_at_sammakka_saarakka_jatara.jpg"
+    },
+    {
+      "what": [
+        "గద్దె దగ్గర సమర్పణలు",
+        "Offerings at a gadde"
+      ],
+      "author": "Srikanth4sravya",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Medaram_sammakka_sarakka_jatara.jpg"
+    },
+    {
+      "what": [
+        "పసుపు, కుంకుమ పూసిన కర్ర",
+        "Pole with turmeric and kumkuma"
+      ],
+      "author": "Tmamatha",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sammakka_pic_Medaram_Jatara.jpg"
+    },
+    {
+      "what": [
+        "ఏటూరునాగారం దారిలో అడవి",
+        "Forest on the Eturnagaram road"
+      ],
+      "author": "Manikanta1973",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Eturnagaram_forest.jpg"
+    }
+  ]
 }
