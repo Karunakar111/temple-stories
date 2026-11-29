@@ -1,0 +1,373 @@
+{
+  "slug": "medaram",
+  "title": "Medaram Sammakka Saralamma",
+  "description": "మేడారం సమ్మక్క సారలమ్మ: కోయ వీర వనితల కథ, జంపన్న వాగు, బంగారం మొక్కు, దారి, జాతర తేదీలు, అడుగడుగునా గైడ్. Medaram Sammakka Saralamma visit guide.",
+  "short_name": [
+    "మేడారం",
+    "Medaram"
+  ],
+  "share_msg": "మేడారం సమ్మక్క సారలమ్మ దర్శనం పూర్తి చేశాను. మీరూ ఈ గైడ్ చూడండి:",
+  "checked": [
+    "నవంబర్ 2026",
+    "November 2026"
+  ],
+  "hero": {
+    "h1": [
+      "మేడారం సమ్మక్క సారలమ్మ",
+      "Medaram Sammakka Saralamma"
+    ],
+    "sub": [
+      "మేడారం, తాడ్వాయి మండలం, ములుగు జిల్లా, తెలంగాణ",
+      "Medaram, Tadvai mandal, Mulugu district, Telangana"
+    ],
+    "lead": [
+      "కాకతీయ సైన్యంతో పోరాడిన కోయ తల్లీకూతుళ్ళు, అడవి దేవతలుగా కొలువైన చోటు. రెండేళ్ళకోసారి ఆసియాలోనే అతి పెద్ద గిరిజన జాతర ఇక్కడ జరుగుతుంది. వరంగల్ నుంచి సుమారు 100 కి.మీ.",
+      "Where the Koya mother and daughter who fought the Kakatiya army are worshipped as forest goddesses. Every two years it hosts what is called Asia's biggest tribal festival. About 100 km from Warangal."
+    ],
+    "photo": {
+      "src": "img/hero.jpg",
+      "alt": "Gudi Kathalu illustration of devotees carrying jaggery to a forest platform shrine beside a stream",
+      "caption": [
+        "గుడి కథలు చిత్రం: బంగారం (బెల్లం) మోసుకెళ్తున్న భక్తులు, గద్దెలు, జంపన్న వాగు",
+        "Gudi Kathalu illustration: devotees carrying bangaram (jaggery) to the gaddelu, by the stream"
+      ],
+      "credit": ""
+    }
+  },
+  "facts": [
+    {
+      "value": "~250 km",
+      "desc": [
+        "హైదరాబాద్ నుంచి వరంగల్ మీదుగా రోడ్డుపై, సుమారు. వరంగల్ నుంచి సుమారు 100 కి.మీ. మీ దారి మ్యాప్‌లో చూసుకోండి",
+        "from Hyderabad by road via Warangal, approximately; about 100 km from Warangal. Check your route on the map"
+      ]
+    },
+    {
+      "value": [
+        "వేళలు కనుక్కోండి",
+        "Ask timings"
+      ],
+      "desc": [
+        "జాతర లేని రోజుల్లో అధికారిక దర్శన వేళలు మాకు దొరకలేదు. పగటి వేళలో చేరేలా ప్లాన్ చేసుకోండి, ముందే కనుక్కోండి",
+        "we found no official darshan timetable outside the jatara; plan to arrive in daylight and confirm before you go"
+      ]
+    },
+    {
+      "value": [
+        "ఒక రోజు",
+        "A full day"
+      ],
+      "desc": [
+        "హైదరాబాద్ నుంచి వెళ్ళి రావడానికి. జాతర రోజుల్లో ఇంకా ఎక్కువ",
+        "for a round trip from Hyderabad; much longer in jatara season"
+      ]
+    },
+    {
+      "value": [
+        "సౌకర్యమైన దుస్తులు",
+        "Comfortable clothes"
+      ],
+      "desc": [
+        "నిరాడంబరమైన సంప్రదాయ దుస్తులు మంచిది. వాగులో స్నానం చేస్తే మార్చుకోవడానికి మరో జత",
+        "modest traditional clothes are best; carry a change if you bathe in the stream"
+      ]
+    }
+  ],
+  "map": {
+    "coords": "18.24194,80.08528",
+    "addr": [
+      "శ్రీ సమ్మక్క సారలమ్మ గద్దెలు, మేడారం, తాడ్వాయి మండలం, ములుగు జిల్లా, తెలంగాణ",
+      "Sri Sammakka Saralamma Gaddelu, Medaram, Tadvai mandal, Mulugu district, Telangana"
+    ],
+    "rows": [
+      [
+        "హైదరాబాద్ నుంచి వరంగల్ మీదుగా రోడ్డుపై సుమారు 250 కి.మీ.",
+        "About 250 km from Hyderabad by road, via Warangal"
+      ],
+      [
+        "వరంగల్ నుంచి సుమారు 100 కి.మీ. ఒక పాత వర్ణన ప్రకారం వరంగల్ నుంచి పస్రా 72 కి.మీ., పస్రా నుంచి మేడారం 21 కి.మీ.",
+        "About 100 km from Warangal. One older description gives Warangal to Pasra 72 km, then Pasra to Medaram 21 km"
+      ],
+      [
+        "దగ్గరి పెద్ద రైల్వే స్టేషన్లు వరంగల్, కాజీపేట. అక్కడి నుంచి బస్సు లేదా టాక్సీ",
+        "The nearest big railway stations are Warangal and Kazipet; continue by bus or taxi"
+      ],
+      [
+        "దగ్గరి విమానాశ్రయం హైదరాబాద్ (శంషాబాద్)",
+        "The nearest airport is Hyderabad (Shamshabad)"
+      ],
+      [
+        "మేడారం అడవి మధ్యలో ఉన్న ఊరు. రాత్రి ప్రయాణం కంటే పగటి ప్రయాణం మేలు",
+        "Medaram is a village in the forest; travel by day rather than at night"
+      ]
+    ]
+  },
+  "story": {
+    "h2": [
+      "సమ్మక్క, సారలమ్మ ఎవరు?",
+      "Who are Sammakka and Saralamma?"
+    ],
+    "paras": [
+      [
+        "మేడారంలో గుడి లేదు, విగ్రహం లేదు. అడవిలో ఉన్న గద్దెలే (వేదికలు) దేవతల స్థానం. ఇక్కడ పూజలు బ్రాహ్మణ పూజారులు కాదు, కోయ గిరిజన పూజారులే తమ ఆచారం ప్రకారం చేస్తారు.",
+        "Medaram has no temple building and no idol. The gaddelu, raised platforms in the forest, are the seat of the goddesses. The rituals are not done by Brahmin priests but by Koya tribal priests, in their own tradition."
+      ],
+      [
+        "కథ ఇలా సాగుతుంది. కోయ దొర మేడరాజుకు అడవిలో పులుల మధ్య ఒక పసిపాప దొరికింది. ఆమెకు సమ్మక్క అని పేరు పెట్టి పెంచాడు. పెద్దయ్యాక సమ్మక్క పగిడిద్దరాజును పెళ్ళి చేసుకుంది. వాళ్ళ కూతురు సారలమ్మ. జంపన్న ఈ కుటుంబంలోనే పెరిగిన వీరుడు.",
+        "The legend goes like this. The Koya chief Meda Raju found a baby girl in the forest, surrounded by tigers. He named her Sammakka and raised her. Sammakka grew up and married Pagididda Raju. Their daughter was Saralamma. Jampanna, a young warrior, grew up in the same family."
+      ],
+      [
+        "కప్పం విషయంలో కాకతీయ రాజు ప్రతాపరుద్రుడి సైన్యం దండెత్తి వచ్చిందని కథ. ఆ యుద్ధంలో పగిడిద్దరాజు, సారలమ్మ, మరెందరో పోరాడి ప్రాణాలు విడిచారు. జంపన్న ఒక వాగులో పడి చనిపోయాడు, ఆ వాగు నీళ్ళు ఎర్రబడ్డాయి. అప్పటి నుంచి దాన్ని జంపన్న వాగు అంటారు.",
+        "The story says the army of the Kakatiya king Prataparudra came to fight over tribute. In that war Pagididda Raju, Saralamma and many others fought and died. Jampanna fell into a stream and died, and its water turned red. Since then it has been called Jampanna Vagu."
+      ],
+      [
+        "సమ్మక్క గాయపడినా పోరాడుతూనే చిలకలగుట్ట వైపు వెళ్ళి కనిపించకుండా పోయింది. వెతుకుతూ వెళ్ళిన వాళ్ళకు ఒక పుట్ట దగ్గర పసుపు, కుంకుమ ఉన్న భరిణె దొరికింది. అదే సమ్మక్క అని కొలవడం మొదలుపెట్టారు. అందుకే జాతరలో పూజారులు సమ్మక్కను కుంకుమ భరిణె రూపంలో చిలకలగుట్ట నుంచి, సారలమ్మను కన్నెపల్లి నుంచి గద్దెలకు తీసుకువస్తారు.",
+        "Wounded, Sammakka kept fighting, went towards Chilakalagutta hill and disappeared. Those who searched for her found a casket of turmeric and kumkuma near an anthill, and began to worship it as Sammakka. That is why, at the jatara, the priests bring Sammakka from Chilakalagutta as a kumkuma bharani (vermilion casket), and Saralamma from Kannepalli, to the gaddelu."
+      ],
+      [
+        "కాబట్టి సమ్మక్క సారలమ్మ తల్లీకూతుళ్ళు, తమ ప్రజల కోసం పోరాడిన వీర వనితలు అని భక్తుల నమ్మకం. ఈ యుద్ధం జరిగినట్టు చారిత్రక ఆధారం లేదని కొందరు అధికారులు అంటారు, కానీ కోట్లాది భక్తులకు ఇది తరతరాల కథ. ఇక్కడ బెల్లాన్నే బంగారం అంటారు. బంగారు నగలు కొనలేని ఒక పేద భక్తుడికి 'నీ బెల్లమే నాకు బంగారం' అని సమ్మక్క కలలో చెప్పిందని జానపద కథ.",
+        "So devotees believe Sammakka and Saralamma were a mother and daughter, warrior women who fought for their people. Some officials say there is no historical proof that this war took place, but for crores of devotees it is a story passed down for generations. Here jaggery is called bangaram, gold. A folk tale says Sammakka told a poor devotee in a dream, who could not afford gold jewellery: 'your jaggery is my gold'."
+      ]
+    ],
+    "episode": [
+      "గుడి కథలు: మేడారం సమ్మక్క సారలమ్మ కథ",
+      "Gudi Kathalu: the story of Medaram Sammakka Saralamma"
+    ]
+  },
+  "plan": {
+    "car": [
+      "హైదరాబాద్ నుంచి వరంగల్ మీదుగా సుమారు 250 కి.మీ. వరంగల్ నుంచి సుమారు 100 కి.మీ. చివరి దారి అడవిలో సాగుతుంది. పగటి వేళలో ప్రయాణం చేయండి.",
+      "About 250 km from Hyderabad via Warangal, and about 100 km from Warangal. The last stretch runs through forest; travel by day."
+    ],
+    "bus": [
+      "జాతర రోజుల్లో TGSRTC వేలాది ప్రత్యేక బస్సులు నడుపుతుంది (2026 జాతరకు సుమారు 4,000). మిగతా రోజుల్లో హనుమకొండ, వరంగల్ నుంచి బస్సుల కోసం TGSRTC లో కనుక్కోండి.",
+      "In jatara season TGSRTC runs thousands of special buses (about 4,000 for the 2026 jatara). On other days, check with TGSRTC for buses from Hanamkonda and Warangal."
+    ],
+    "train": [
+      "దగ్గరి పెద్ద స్టేషన్లు వరంగల్, కాజీపేట. అక్కడి నుంచి మేడారానికి బస్సు లేదా టాక్సీ, సుమారు 100 కి.మీ.",
+      "The nearest big stations are Warangal and Kazipet. From there take a bus or taxi to Medaram, about 100 km."
+    ]
+  },
+  "when": [
+    [
+      "మహా జాతర రెండేళ్ళకోసారి మాఘ మాసంలో జరుగుతుంది. గత మహా జాతర 28 నుంచి 31 జనవరి 2026 వరకు జరిగింది. రెండు కోట్లకు పైగా భక్తులు వచ్చారని మంత్రి చెప్పారు.",
+      "The Maha Jatara is held every two years in the month of Magha. The last one ran from 28 to 31 January 2026, and a minister said more than two crore devotees came."
+    ],
+    [
+      "మధ్య సంవత్సరం మినీ జాతర (మండమెలిగె) 17 నుంచి 20 ఫిబ్రవరి 2027 వరకు అని పూజారుల సంఘం ప్రకటించింది: 17న సారలమ్మ, 18న సమ్మక్క పూజలు, 19న మొక్కులు, 20న దేవతలు వనానికి.",
+      "The priests' association has announced the mini jatara for 17 to 20 February 2027: Saralamma's rituals on the 17th, Sammakka's on the 18th, vows on the 19th and the goddesses' return to the forest on the 20th."
+    ],
+    [
+      "జాతరకు ముందు, తర్వాత వారాలు, సంక్రాంతి సెలవులు, ఆదివారాల్లో రద్దీ ఎక్కువ. జాతర ముగిసిన తర్వాత ఒక బుధవారం ఐదు లక్షల మందికి పైగా వచ్చారు.",
+      "The weeks before and after a jatara, the Sankranti holidays and Sundays are crowded. After the 2026 jatara ended, more than five lakh people came on a single Wednesday."
+    ]
+  ],
+  "when_note": [
+    "జాతర లేని రోజుల్లో గద్దెల దర్శన వేళల గురించి అధికారిక సమాచారం మాకు దొరకలేదు. జాతర తేదీలు, పూజల సమయాలు కోయ పూజారులు ప్రకటిస్తారు. వెళ్ళే ముందు తాజా వార్తలు చూడండి, స్థానికంగా కనుక్కోండి.",
+    "We found no official information on darshan hours at the gaddelu outside the jatara. The Koya priests announce the jatara dates and ritual times. Check the latest news before you go and confirm locally."
+  ],
+  "carry": [
+    [
+      "నిరాడంబరమైన సంప్రదాయ దుస్తులు, వాగులో స్నానం చేస్తే మార్చుకోవడానికి మరో జత.",
+      "Modest traditional clothes, and a change of clothes if you bathe in the stream."
+    ],
+    [
+      "బంగారం (బెల్లం), పసుపు, కుంకుమ. మేడారంలో తాత్కాలిక దుకాణాల్లో బెల్లం దొరుకుతుంది.",
+      "Bangaram (jaggery), turmeric and kumkuma. Makeshift shops in Medaram sell jaggery."
+    ],
+    [
+      "తాగునీళ్ళు, టోపీ, చెప్పులు. గద్దెల దగ్గర నేల మీద నడవాలి.",
+      "Drinking water, a cap and sandals: you walk on open ground near the gaddelu."
+    ],
+    [
+      "చిల్లర, UPI. అడవి ప్రాంతంలో మొబైల్ సిగ్నల్ సరిగా ఉండకపోవచ్చు.",
+      "Small change and UPI; mobile signal may be weak in the forest area."
+    ],
+    [
+      "జాతర రద్దీలో పిల్లలు, పెద్దవాళ్ళ మీద కన్నేసి ఉంచండి. కలిసే చోటు ముందే అనుకోండి.",
+      "In jatara crowds, keep an eye on children and elders, and agree on a meeting point in advance."
+    ]
+  ],
+  "stops": [
+    {
+      "text": [
+        "మేడారం చేరడం",
+        "Arriving in Medaram",
+        "మేడారం ములుగు జిల్లా తాడ్వాయి మండలంలో అడవి మధ్య ఉన్న ఊరు. జాతర రోజుల్లో వాహనాలను దూరంగా పార్కింగ్ స్థలాల్లో ఆపుతారు.",
+        "Medaram is a forest village in Tadvai mandal, Mulugu district. In jatara season, vehicles are stopped at parking grounds some distance away.",
+        "పార్కింగ్ ఎక్కడో, తిరిగి కలిసే చోటు ఎక్కడో ముందే చూసుకోండి.",
+        "Note where you parked and agree on a meeting point."
+      ],
+      "art": 7
+    },
+    {
+      "text": [
+        "జంపన్న వాగులో స్నానం",
+        "A dip in Jampanna Vagu",
+        "భక్తులు ముందుగా జంపన్న వాగులో స్నానం చేసి గద్దెల దగ్గరికి వెళ్తారు. జంపన్న ఈ వాగులో పడి చనిపోయాడని, అప్పుడు నీళ్ళు ఎర్రబడ్డాయని కథ. ఇది గోదావరికి ఉపనది.",
+        "Devotees first bathe in Jampanna Vagu and then go to the gaddelu. The legend says Jampanna died in this stream and its water turned red. It flows into the Godavari.",
+        "నీటి లోతు, ప్రవాహం చూసుకుని దిగండి. జాతరలో గజ ఈతగాళ్ళు ఉండే చోట్లలోనే స్నానం చేయండి.",
+        "Check the depth and current before you step in. At jatara time, bathe only where lifeguards are posted."
+      ],
+      "art": 10
+    },
+    {
+      "text": [
+        "బంగారం కొనడం",
+        "Buying bangaram",
+        "ఇక్కడ దేవతలకు బెల్లమే బంగారం. తాత్కాలిక దుకాణాల్లో చిన్న చిన్న బెల్లం ముద్దలు అమ్ముతారు. భక్తులు ఒక కిలో నుంచి ఐదు కిలోల వరకు సమర్పిస్తారు.",
+        "Here jaggery is the goddesses' gold. Makeshift shops sell small mounds of jaggery. Devotees offer anything from one to five kilos.",
+        "బెల్లం బుట్టలు నెత్తిన మోసుకెళ్ళే భక్తులను చూడండి.",
+        "Watch for devotees carrying baskets of jaggery on their heads."
+      ],
+      "art": 0
+    },
+    {
+      "text": [
+        "నిలువెత్తు బంగారం (తులాభారం)",
+        "Body-weight bangaram (tulabharam)",
+        "మొక్కు ఉన్నవాళ్ళు తమ బరువుకు సమానమైన బెల్లాన్ని తూకం వేసి సమర్పిస్తారు. దీన్నే నిలువెత్తు బంగారం, తులాభారం అంటారు.",
+        "Those with a vow weigh themselves against blocks of jaggery and offer an equal weight. This is called nilu vetthu bangaram, or tulabharam.",
+        "తూకం ఎక్కడ వేస్తారో అక్కడే అడగండి.",
+        "Ask on site where the weighing is done."
+      ],
+      "art": 2
+    },
+    {
+      "text": [
+        "గద్దెల దర్శనం",
+        "Darshan at the gaddelu",
+        "సమ్మక్క, సారలమ్మ గద్దెలు ఇక్కడి పవిత్ర స్థానం. జాతరలో పగిడిద్దరాజు (పూనుగొండ్ల నుంచి), గోవిందరాజు (కొండాయి నుంచి) కూడా గద్దెలపై కొలువుదీరుతారు. జనవరి 2026 లో గద్దెల ప్రాంగణాన్ని కొత్తగా పునర్నిర్మించారు.",
+        "The gaddelu of Sammakka and Saralamma are the sacred centre here. At the jatara, Pagididda Raju (from Poonugondla) and Govinda Raju (from Kondai) are also seated on their gaddelu. The gaddelu premises were rebuilt and reopened in January 2026.",
+        "విగ్రహాలు ఉండవు. పసుపు, కుంకుమ పూసిన గద్దెలనే కొలుస్తారు.",
+        "There are no idols: the gaddelu, smeared with turmeric and kumkuma, are what is worshipped."
+      ],
+      "art": 5
+    },
+    {
+      "text": [
+        "బంగారం, ఒడి బియ్యం సమర్పణ",
+        "Offering bangaram and odi biyyam",
+        "గద్దెల దగ్గర భక్తులు బెల్లం, కొబ్బరికాయలు, బియ్యం సమర్పిస్తారు. ఒడి బియ్యం సమర్పణ కూడా ఇక్కడి మొక్కుల్లో ఒకటి.",
+        "At the gaddelu, devotees offer jaggery, coconuts and rice. The odi biyyam offering of rice is one of the vows made here.",
+        "కొందరు సమర్పించిన బెల్లంలో కొంచెం ప్రసాదంగా ఇంటికి తీసుకెళ్ళి ఏడాది పాటు దాచుకుంటారు.",
+        "Some devotees take a pinch of the offered jaggery home as prasadam and keep it through the year."
+      ],
+      "art": 4
+    },
+    {
+      "text": [
+        "చిలకలగుట్ట వైపు",
+        "Towards Chilakalagutta",
+        "సమ్మక్క కనిపించకుండా పోయిందని చెప్పే కొండ చిలకలగుట్ట. జాతరలో పూజారులు ఇక్కడి నుంచే కుంకుమ భరిణె రూపంలో సమ్మక్కను గద్దెలకు తీసుకువస్తారు. ఆ దారి సుమారు 1.5 కి.మీ. అని వార్తలు చెబుతున్నాయి.",
+        "Chilakalagutta is the hill where Sammakka is said to have disappeared. At the jatara the priests bring her from here to the gaddelu as the kumkuma bharani; news reports put the route at about 1.5 km.",
+        "ఇది పవిత్ర అటవీ ప్రాంతం. కొండ వైపు వెళ్ళే ముందు స్థానికులను, పూజారులను అడగండి.",
+        "This is a sacred forest site. Ask locals or the priests before heading towards the hill."
+      ],
+      "art": 9
+    }
+  ],
+  "miss": [
+    [
+      "గద్దెలకు ముందు జంపన్న వాగులో స్నానం",
+      "The dip in Jampanna Vagu before the gaddelu"
+    ],
+    [
+      "బెల్లాన్ని 'బంగారం' అని ఎందుకంటారో కథ",
+      "The story of why jaggery is called 'bangaram'"
+    ],
+    [
+      "విగ్రహాలు లేని గద్దెల పూజ, కోయ పూజారుల ఆచారం",
+      "Worship at idol-less platforms, led by Koya priests"
+    ],
+    [
+      "సమ్మక్క వచ్చే చిలకలగుట్ట",
+      "Chilakalagutta, where Sammakka comes from"
+    ]
+  ],
+  "nearby": [
+    {
+      "title": [
+        "కన్నెపల్లి",
+        "Kannepalli"
+      ],
+      "text": [
+        "సారలమ్మ ఊరు. జాతరలో సారలమ్మను ఇక్కడి నుంచే మేడారానికి తీసుకువస్తారు. దారి స్థానికంగా కనుక్కోండి.",
+        "Saralamma's village; at the jatara she is brought from here to Medaram. Ask locally for the way."
+      ]
+    },
+    {
+      "title": [
+        "కొమురవెల్లి మల్లన్న →",
+        "Komuravelli Mallanna →"
+      ],
+      "text": [
+        "తెలంగాణలో మరో పెద్ద జాతర జరిగే క్షేత్రం. మా పూర్తి గైడ్ చూడండి.",
+        "Another great jatara shrine of Telangana. Open our full guide."
+      ],
+      "href": "/komuravelli/"
+    }
+  ],
+  "sevas": {
+    "at_temple": [
+      "జంపన్న వాగులో స్నానం, బంగారం (బెల్లం) సమర్పణ, నిలువెత్తు బంగారం (తులాభారం), ఒడి బియ్యం, కొబ్బరికాయలు, పసుపు కుంకుమ. పూజలన్నీ కోయ పూజారులు తమ ఆచారం ప్రకారం చేస్తారు.",
+      "A dip in Jampanna Vagu, the bangaram (jaggery) offering, nilu vetthu bangaram (tulabharam), odi biyyam, coconuts, turmeric and kumkuma. All rituals are performed by the Koya priests in their own tradition."
+    ],
+    "note": [
+      "ఇక్కడ టికెట్ సేవలు, ధరల పట్టిక గురించి అధికారిక సమాచారం మాకు దొరకలేదు. ఎవరైనా డబ్బు అడిగితే రసీదు అడగండి.",
+      "We found no official list of paid sevas or prices here. If anyone asks for money, ask for a receipt."
+    ],
+    "online": {
+      "status": [
+        "అధికారిక బుకింగ్ లేదు",
+        "No official booking found"
+      ],
+      "text": [
+        "మేడారానికి అధికారిక ఆన్‌లైన్ దర్శనం లేదా సేవా బుకింగ్ మాకు దొరకలేదు. 2026 జాతరకు TGSRTC బంగారం ప్రసాదాన్ని ఇంటికి పంపే సేవ నడిపింది. మళ్ళీ ఉంటుందో జాతర ముందు TGSRTC ప్రకటనల్లో చూడండి. 'Medaram' పేరుతో ఉన్న ప్రైవేట్ సైట్లకు డబ్బు కట్టకండి.",
+        "We found no official online darshan or seva booking for Medaram. For the 2026 jatara, TGSRTC ran a service delivering bangaram prasadam to homes; check TGSRTC announcements before the next jatara to see if it returns. Do not pay private sites that use the Medaram name."
+      ],
+      "links": [
+        [
+          "Telangana Tourism: Medaram",
+          "https://telanganatourism.gov.in/partials/about/festivals-of-telangana/samakka-saarakka-jaathara.html"
+        ]
+      ]
+    }
+  },
+  "day": [
+    [
+      "5:00",
+      "హైదరాబాద్ నుంచి బయలుదేరండి.",
+      "Leave Hyderabad."
+    ],
+    [
+      "8:00",
+      "వరంగల్ దగ్గర అల్పాహారం.",
+      "Breakfast near Warangal."
+    ],
+    [
+      "10:30",
+      "మేడారం చేరి, జంపన్న వాగులో స్నానం.",
+      "Reach Medaram and take a dip in Jampanna Vagu."
+    ],
+    [
+      "11:30",
+      "బంగారం కొని, గద్దెల దర్శనం, మొక్కులు.",
+      "Buy bangaram, darshan at the gaddelu and your vows."
+    ],
+    [
+      "14:00",
+      "భోజనం, తర్వాత తిరుగు ప్రయాణం. చీకటి పడేలోపు అడవి దారి దాటండి.",
+      "Lunch, then head back; clear the forest road before dark."
+    ]
+  ],
+  "day_note": [
+    "ఇది సూచన మాత్రమే. జాతర, మినీ జాతర రోజుల్లో ట్రాఫిక్, క్యూల వల్ల చాలా ఎక్కువ సమయం పడుతుంది.",
+    "A suggested plan. During the jatara and the mini jatara, traffic and queues take much longer."
+  ],
+  "photo_ask": [
+    "మేడారం గద్దెలు, జంపన్న వాగు, జాతర ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
+    "Have photos of the Medaram gaddelu, Jampanna Vagu or the jatara? Send them to @gudikathalu on Instagram and we will add them here with your name."
+  ],
+  "credits": []
+}

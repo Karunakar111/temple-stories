@@ -9,7 +9,8 @@
     {"date": "2026-11-27", "ep": 5, "slug": "yadagirigutta", "temple_en": "Yadagirigutta Narasimha", "temple_te": "యాదగిరిగుట్ట నరసింహుడు", "hook": "గుహ దారి ఎవరికి తెలిసింది?", "status": "done"},
     {"date": "2026-11-28", "slot": "morning (extra reel)", "slug": "ujjaini-mahankali", "temple_en": "Ujjaini Mahankali (Lashkar Bonalu)", "temple_te": "ఉజ్జయిని మహంకాళి", "hook": "బోనం ఎందుకు సమర్పిస్తారు?", "status": "done"},
     {"date": "2026-11-28", "ep": 6, "slug": "kanipakam", "temple_en": "Kanipakam Varasiddhi Vinayaka", "temple_te": "కాణిపాకం వరసిద్ధి వినాయకుడు", "hook": "బావిలో ఎందుకున్నాడు?", "status": "done"},
-    {"date": "2026-11-29", "ep": 7, "slug": "puri", "temple_en": "Puri Jagannath", "temple_te": "పూరీ జగన్నాథుడు", "hook": "పూరీ జగన్నాథుడి రథం ఎక్కడికి వెళ్తుంది?", "status": "todo"},
-    {"date": "2026-11-30", "ep": 8, "slug": "bhadrachalam", "temple_en": "Bhadrachalam Ramadasu", "temple_te": "భద్రాచలం రామదాసు", "hook": "భద్రాచలం రామదాసు జైలుకెందుకు వెళ్లాడు?", "status": "todo"}
+    {"date": "2026-11-29", "ep": 7, "slug": "medaram", "temple_en": "Medaram Sammakka Saralamma", "temple_te": "మేడారం సమ్మక్క సారలమ్మ", "hook": "సమ్మక్క, సారలమ్మ ఎవరు?", "status": "done", "note": "Karunakar switched today's reel from Puri to Medaram on 29 Nov 2026."},
+    {"date": "2026-11-30", "ep": 8, "slug": "bhadrachalam", "temple_en": "Bhadrachalam Ramadasu", "temple_te": "భద్రాచలం రామదాసు", "hook": "భద్రాచలం రామదాసు జైలుకెందుకు వెళ్లాడు?", "status": "todo"},
+    {"date": "unscheduled", "slug": "puri", "temple_en": "Puri Jagannath", "temple_te": "పూరీ జగన్నాథుడు", "hook": "పూరీ జగన్నాథుడి రథం ఎక్కడికి వెళ్తుంది?", "status": "todo", "note": "Moved off 29 Nov 2026; set a date to schedule it."}
   ]
 }
