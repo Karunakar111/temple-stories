@@ -31,7 +31,8 @@
    0.375099,
    0.367149
   ],
-  "note": "Brain-activity prediction proxy (fsaverage cortical response), not platform retention data."
+  "note": "Brain-activity prediction proxy (fsaverage cortical response), not platform retention data.",
+  "first_second_engagement": 0.323
  },
  "B_mid_action": {
   "job": "59daa29c-f639-46ec-8b56-c9334f6feebe",
@@ -47,6 +48,16 @@
  },
  "C_punch_in": {
   "job": "4fabb189-1881-43bb-ac81-ab21b98a9a4c",
-  "status": "still running after 25 min at 13:00 IST"
+  "credits": 0,
+  "scores": {
+   "overall_score": 46,
+   "brain_engagement": 39,
+   "hook_score": 30,
+   "viral_potential": 46,
+   "sustain": 95,
+   "peak_second": 10
+  },
+  "first_second_engagement": 0.405,
+  "chosen": true
  }
 }

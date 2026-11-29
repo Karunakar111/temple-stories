@@ -55,3 +55,4 @@ Report: hook, chant ending and iconography pass; captions failed (L12 about 0.8 
 - Virality Predictor: the full reel was rejected (limit 16 s), so it ran on the first 15.9 s. Cost 0 credits (no transaction). Scores: overall 42, hook 24 (0 to 3 s), viral potential 45, sustain 91, brain engagement 36, peak at 10 s. Saved: publishing/ep-medaram/virality-first16.json.
 - Higgsfield total stays 57.5.
 - Opening test (free): B starts the scale clip mid-action (hook 25, overall 43); A as built (hook 24, overall 42). No meaningful difference. C (close on the jaggery landing, widening out) still processing after 25 min.
+- C finished (07:5x UTC): hook 30, overall 46, sustain 95, first-second engagement 0.405 (A 0.323). Clear win: the final reel now opens close on the jaggery landing and widens out (OPEN=C), still ending on the chant. Opening A kept in publishing/ep-medaram/superseded/. Predictor cost 0 credits for all three runs; Higgsfield total stays 57.5.
