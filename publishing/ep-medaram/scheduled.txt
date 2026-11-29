@@ -1,0 +1,5 @@
+EP Medaram (Sammakka-Saralamma): scheduled in Zoho Social on 29 Nov 2026, about 13:42 IST (approved by Karunakar: "lets schedule this for today").
+Release: Sun 29 Nov 2026, 6:00 PM IST, one post to Instagram @gudikathalu (Reel, Add to Feed on, not a trial reel, thumbnail cover-1080x1920.jpg) and YouTube Gudi Kathalu (Post as Shorts, Public).
+Video: final with opening C, ends on the chant, 80.3 s, publish encode 47,226,765 bytes, sha256 fcb406f14db7fa7d, reassembled in the page and matched before attaching. Same file on both channels.
+Caption: instagram-caption.txt, in-page match exact. YouTube title sha db75a6362cd5072b, description sha c779f7c6d13f3896 (both match youtube-description.txt).
+Verified under Posts > Scheduled Posts (All tab): Today 06:00 PM IST, Instagram + YouTube, Custom Scheduled.
