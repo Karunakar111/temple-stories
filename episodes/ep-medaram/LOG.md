@@ -49,3 +49,8 @@ Report: hook, chant ending and iconography pass; captions failed (L12 about 0.8 
 - Higgsfield: 57.5 of 60 (17 stills 34, 2 review fixes 4, 3 Kling clips 19.5). Virality Predictor skipped: price not confirmable, 2.5 credits left.
 - ElevenLabs: 942 characters.
 - Final: publishing/ep-medaram/medaram-sammakka-saralamma.mp4, 82.6 s, release check ok.
+
+## Ending and Virality Predictor (12:16)
+- Follow card removed at Karunakar's call: the reel now ends on the chant (80.3 s). The follow-card cut is in publishing/ep-medaram/superseded/.
+- Virality Predictor: the full reel was rejected (limit 16 s), so it ran on the first 15.9 s. Cost 0 credits (no transaction). Scores: overall 42, hook 24 (0 to 3 s), viral potential 45, sustain 91, brain engagement 36, peak at 10 s. Saved: publishing/ep-medaram/virality-first16.json.
+- Higgsfield total stays 57.5.

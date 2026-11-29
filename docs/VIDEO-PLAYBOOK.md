@@ -50,7 +50,7 @@ Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid c
 4. Corner labels: "కోయల గాథ · భావచిత్రం" for legend, "నేటి జాతర · భావచిత్రం" for today; one per stretch.
 5. `gudi.film.make_film(spec)`: picture (stills with a slow push, clips), text layers, sound bed, mix check, mux, SRT.
 6. `scripts/ops/blessing_tail.py FILM BG OUT "<chant>" "<place>" --voice takes/L15.mp3 --voice-gain 7 --seconds 3.6` (the chant in the narrator's voice over the chant frame).
-7. `scripts/ops/follow_card.py IN BG OUT --seconds 2.8 --dip` (dips through black so chant and card never overlap; a quiet drone under the card keeps the release check's 2 s silence rule).
+7. The reel ends on the chant (Karunakar, 29 Nov). No follow card or like/comment/follow ask. `scripts/ops/follow_card.py` stays available but is not used.
 8. SRT: the film's phrases plus a cue for the chant. Cover: `assemble.render_cover` with the background copied into `public/` first (it only reads staged files).
 9. `scripts/ops/release_check.py MP4 SRT COVER` must return ok (decode, -14 LUFS ±1, true peak ≤ -1, no black, no silence over 2 s, cues valid, 1080x1920 cover).
 
@@ -58,7 +58,7 @@ Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid c
 Launch a separate agent that did not make the video, with the reel, SRT, script, timing file, shot list, iconography sheet and copy. It checks: facts sourced, hook in 3 s, caption sync, chant ending, iconography, shot-to-word. Apply its fixes in the edit only (timing, captions, labels, crops, copy); no new clips.
 
 ## 10. Virality Predictor (optional)
-Upload the final MP4 (`media_upload`, PUT, `media_confirm`) and run `virality_predictor` once, only if its price is known and fits under the cap. If the price cannot be confirmed, skip and say so.
+Accepts videos up to 16 s only, so run it on the first 15.9 s (the hook and opening): `ffmpeg -t 15.9`, then `media_upload`, PUT with `If-None-Match: *`, `media_confirm`, and `virality_predictor` create with the video media id. It cost 0 credits on 29 Nov 2026. Poll the job with `jobs_wait` (it queues for a few minutes); the result is an HTML page whose embedded JSON holds the scores (overall, hook for 0 to 3 s, viral potential, sustain, peak second). It is a predicted brain-response proxy, not retention data; use it to compare openings, not as a verdict.
 
 ## 11. Publish
 Posting time 6 PM IST (Instagram and YouTube). Publishing and scheduling are separate decisions the owner approves.
