@@ -1,34 +1,52 @@
 {
- "job": "866252ce-db9a-4550-a12b-74417431241b",
- "input": "first 15.9 s of the final reel (tool limit 16 s)",
- "credits": 0,
- "scores": {
-  "overall_score": 42,
-  "brain_engagement": 36,
-  "hook_score": 24,
-  "viral_potential": 45,
-  "sustain": 91,
-  "peak_second": 10,
-  "peak_frame_index": 10,
-  "peak_score": 0.432362
+ "A_as_built": {
+  "job": "866252ce-db9a-4550-a12b-74417431241b",
+  "input": "first 15.9 s of the final reel (tool limit 16 s)",
+  "credits": 0,
+  "scores": {
+   "overall_score": 42,
+   "brain_engagement": 36,
+   "hook_score": 24,
+   "viral_potential": 45,
+   "sustain": 91,
+   "peak_second": 10,
+   "peak_frame_index": 10,
+   "peak_score": 0.432362
+  },
+  "engagement_by_second": [
+   0.322848,
+   0.294471,
+   0.295192,
+   0.305447,
+   0.32938,
+   0.354834,
+   0.366477,
+   0.3778,
+   0.398728,
+   0.417515,
+   0.432362,
+   0.409161,
+   0.393219,
+   0.394831,
+   0.375099,
+   0.367149
+  ],
+  "note": "Brain-activity prediction proxy (fsaverage cortical response), not platform retention data."
  },
- "engagement_by_second": [
-  0.322848,
-  0.294471,
-  0.295192,
-  0.305447,
-  0.32938,
-  0.354834,
-  0.366477,
-  0.3778,
-  0.398728,
-  0.417515,
-  0.432362,
-  0.409161,
-  0.393219,
-  0.394831,
-  0.375099,
-  0.367149
- ],
- "note": "Brain-activity prediction proxy (fsaverage cortical response), not platform retention data."
+ "B_mid_action": {
+  "job": "59daa29c-f639-46ec-8b56-c9334f6feebe",
+  "credits": 0,
+  "scores": {
+   "overall_score": 43,
+   "brain_engagement": 37,
+   "hook_score": 25,
+   "viral_potential": 45,
+   "sustain": 92,
+   "peak_second": 10
+  }
+ },
+ "C_punch_in": {
+  "job": "4fabb189-1881-43bb-ac81-ab21b98a9a4c",
+  "status": "still running after 25 min at 13:00 IST"
+ }
 }

@@ -54,3 +54,4 @@ Report: hook, chant ending and iconography pass; captions failed (L12 about 0.8 
 - Follow card removed at Karunakar's call: the reel now ends on the chant (80.3 s). The follow-card cut is in publishing/ep-medaram/superseded/.
 - Virality Predictor: the full reel was rejected (limit 16 s), so it ran on the first 15.9 s. Cost 0 credits (no transaction). Scores: overall 42, hook 24 (0 to 3 s), viral potential 45, sustain 91, brain engagement 36, peak at 10 s. Saved: publishing/ep-medaram/virality-first16.json.
 - Higgsfield total stays 57.5.
+- Opening test (free): B starts the scale clip mid-action (hook 25, overall 43); A as built (hook 24, overall 42). No meaningful difference. C (close on the jaggery landing, widening out) still processing after 25 min.

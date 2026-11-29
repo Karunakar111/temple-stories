@@ -3,7 +3,7 @@
 Inputs: takes/L01-L15.mp3, stills/*.png, clips/*.mp4, shots-v3.json (phrases + keywords),
 shot-frames-v4.json (which still and crop each shot uses). Output: the film without the chant tail;
 blessing_tail.py and follow_card.py then finish it (see docs/VIDEO-PLAYBOOK.md)."""
-import json, subprocess, sys
+import json, os, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, '/home/claude/temple-stories'); sys.path.insert(0, '/home/claude/temple-stories/scripts/ops/medaram')
 from gudi import film, captions, audio_mix
@@ -11,7 +11,7 @@ from contact_sheet import cut
 
 R = Path('/home/claude/temple-stories'); E = R / 'episodes/ep-medaram'
 T, ST, CL = E / 'takes', E / 'stills', E / 'clips'
-W = Path('/home/claude/work/medaram-final2'); W.mkdir(parents=True, exist_ok=True)
+W = Path('/home/claude/work/medaram-final2' + ('' if os.environ.get('OPEN', 'A') == 'A' else '-' + os.environ['OPEN'])); W.mkdir(parents=True, exist_ok=True)
 def run(*a): subprocess.run(['ffmpeg', '-v', 'error', '-y', *a], check=True)
 
 shots = json.loads((E / 'shots-v3.json').read_text())['shots']
@@ -23,7 +23,9 @@ KW = {s['line']: s['keyword'] for s in shots}; KW[1] = '‘బంగారం'
 N = 14                      # L15 (chant) goes on the blessing frame
 GAP = {i: 0.35 for i in range(1, N)}; GAP.update({2: 0.5, 3: 0.45, 6: 0.6, 7: 0.5, 8: 0.5, 11: 0.55})
 PAD = {8: (5.10, 1.0)}      # L08: hold 1.0 s after "ఆ నీరు ఎర్రబడింది." so the red finishes spreading
-CLIPS = {'S01': ('G01-clip.mp4', 1.35), 'S12': ('G12-clip.mp4', 1.35), 'S18': ('G18-clip-crop.mp4', 1.2)}  # file, speed
+import os
+OPEN = os.environ.get('OPEN', 'A')   # opening variant: A as built, B mid-action start, C punch-in on the jaggery widening out
+CLIPS = {'S01': {'A': ('G01-clip.mp4', 1.35), 'B': ('G01-clip-B.mp4', 1.14), 'C': ('G01-clip-C.mp4', 1.2)}[OPEN], 'S12': ('G12-clip.mp4', 1.35), 'S18': ('G18-clip-crop.mp4', 1.2)}  # file, speed
 
 def speech_end(p):
     s, t = audio_mix.silences(str(p), '-40dB', 0.12)
@@ -119,13 +121,13 @@ if __name__ == '__main__':
         L = lab[layer[g['id']]]
         if marks and marks[-1]['lines'][0] == L and abs(marks[-1]['end'] - g['start']) < 1e-6: marks[-1]['end'] = g['end']
         else: marks.append({'kind': 'mark', 'lines': [L], 'start': g['start'], 'end': g['end']})
-    spec = {'slug': 'medaram-v2-pre', 'tag': 'gudi:medaram:v2', 'fps': 30, 'scale': 1.0, 'out_dir': str(W), 'total_s': total,
+    spec = {'slug': 'medaram-v2-pre' + ('' if OPEN == 'A' else '-' + OPEN), 'tag': 'gudi:medaram:v2', 'fps': 30, 'scale': 1.0, 'out_dir': str(W), 'total_s': total,
             'narration': str(nar), 'narration_start': 0.0, 'segments': [{k: v for k, v in g.items() if k != 'id'} for g in segs],
             'phrases': phrases, 'names': [], 'overlays': marks}
     timing = {'total': total, 'lines': {i: [round(starts[i], 2), round(ends[i], 2)] for i in starts},
               'shots': [[g['id'], round(g['start'], 2), round(g['end'], 2), g['kind']] for g in segs],
               'phrases': [[round(p['start'], 2), round(p['end'], 2), p['text'], (p['names'] or [''])[0]] for p in phrases]}
-    (E / 'timing-final-v2.json').write_text(json.dumps(timing, ensure_ascii=False, indent=1))
+    (E / ('timing-final-v2.json' if OPEN == 'A' else f'timing-final-v2-{OPEN}.json')).write_text(json.dumps(timing, ensure_ascii=False, indent=1))
     print(json.dumps(timing['shots'], ensure_ascii=False))
     mp4, report, problems = film.make_film(spec)
     print('problems', problems, mp4)
