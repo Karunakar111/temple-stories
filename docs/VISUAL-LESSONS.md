@@ -1,0 +1,28 @@
+# Visual lessons (rules from Karunakar's corrections)
+
+The daily agent reads this before planning any episode. Each line is a rule that came from a correction; the episode in brackets is where it was learned.
+
+## Sacred images
+1. No sacred image without a verified reference. If there is no photo, show it through light, people, hands and objects. (series rule)
+2. Never invent a deity image. Where a deity has no idol (Medaram), the pole, turmeric, vermilion and casket stand for the goddesses. (Medaram)
+3. Labels: భావచిత్రం for illustrations, ప్రతీకాత్మక చిత్రం for symbolic historical scenes; one label per shot, never two. (EP07)
+4. A portrait of one person, or dress from another region, is not proof of what a ritual's priests wear. Use identified references of that ritual. (Medaram)
+
+## Story to picture
+5. Each spoken action gets its own picture, landing on the words that name it; each action plays to completion. (Bonalu, EP07)
+6. When a name is spoken, show that person on the name and leave before the next name; never hold one deity while another is named. (EP07)
+7. Open on the ritual action viewers know (the offering, the scale), not on a wide view of the temple. Identify the place immediately. (Medaram)
+8. The last image returns to the first object. (series rule)
+9. Lock locations before shots: one settlement layout, one path direction, one current layout of the shrine. Spatial repairs cost more than planning. (EP07, Medaram)
+10. Check every frame for duplicates of unique objects (a fourth chariot, a second king). (EP07)
+11. Crowd states must read correctly: a waiting rope is slack, people waiting stand upright and relaxed. (EP07)
+12. A camera push suits a reflective still; it never replaces a narrated physical action. (Medaram draft)
+
+## Text on screen
+13. One readable text element at a time. No title over a caption. (EP07)
+14. Ritual-name cards carry no subtitle beneath them. (EP07)
+15. No AI-generated Telugu text inside images; all Telugu is added in the edit. (series rule)
+
+## Craft
+16. Keep the hero's clothes, props and setting identical across a sequence (same railing, canopy, broom). (EP07)
+17. Every still passes a self-check against its spec and reference before it is animated. One miss falls back to a safe composition; no paid retries. (Medaram pilot)

@@ -1,0 +1,19 @@
+{
+ "G01": {"job": "c379e866-adbc-4396-8796-02b970aae97c", "result": "pass", "reason": "Garlanded hanging scale as in R04; mother (green) on a pan, palms joined; daughter (orange) lowering jaggery; turmeric and vermilion on the ground; no idol, no text."},
+ "G02": {"job": "17cc3afb-cbe3-4818-9a67-3cf65beee69c", "result": "pass", "reason": "Crowd with jaggery baskets on heads on a forest road; no buildings, no text."},
+ "G04": {"job": "1a678648-a462-447d-86ef-dacb5b10b3da", "result": "pass", "reason": "Matches the LEGEND lock: stream far left, huts in the clearing, cracked field in front, hill on the right."},
+ "G06": {"job": "f582f2a5-17e2-4b40-a339-9ab3c9a73741", "result": "pass", "reason": "Sammakka (dark red), Saralamma (mustard), Jampanna (white cloth) beside empty baskets; mortal, no crown. Small lamps on the ground are extra but harmless."},
+ "G07": {"job": "f4ef7f6f-5970-49bb-a285-46b08404f190", "result": "pass", "reason": "Soldiers as silhouettes crossing from the LEFT, no insignia; Koyas with bows on the right bank, as locked."},
+ "G09": {"job": "87fa4539-c178-4b72-a635-ddd47370d953", "result": "pass", "reason": "Silhouetted clash in dust by the stream; nobody struck, no blood."},
+ "G10": {"job": "9f4125db-30ed-422d-8b0c-ad0d5399799b", "result": "pass", "reason": "Saralamma under a white cloth, mustard sari edge, eyes closed, no wounds; Sammakka kneels; same settlement."},
+ "G11": {"job": "95426e65-2e87-4247-ac53-8ca4218fb9ac", "result": "pass", "reason": "Jampanna from behind kneeling at the same stream; no blood."},
+ "G12": {"job": "e4868318-511f-4588-b54b-455b62ce23fc", "result": "pass", "reason": "Empty calm stream at dusk; good start frame for the red clip."},
+ "G13": {"job": "078462e9-13ab-43a3-8af5-d1c80dec4493", "result": "pass", "reason": "Today's stream with bathers; the same mother and daughter pour water; no copied faces."},
+ "G14": {"job": "42035583-4291-43fb-85db-21d7dc8719f9", "result": "pass", "reason": "Sammakka with a plain spear, stepping forward; mortal, no halo; same costume."},
+ "G15": {"job": "0b7fa914-5c5a-4a8f-8283-a54d85b6be8c", "result": "pass", "reason": "Sammakka from behind on the left, hand on a tree; path into mist toward the hill; right half empty for the S16 cut."},
+ "G17": {"job": "66bc324e-e04a-4b93-84b1-67038517e28e", "result": "pass with note", "reason": "Searchers with lamps on the same path, but walking toward camera instead of away. The beat reads (searching); direction differs from the lock. Kept, no retry; flagged for review."},
+ "G18": {"job": "9130bc46-158c-4ac9-b0ac-246a079247ba", "result": "pass", "reason": "Plain wooden box with vermilion on the forest floor, hand reaching; not glowing. Spilled powder is vermilion, not blood."},
+ "G19": {"job": "d2231ff0-3a30-44a6-b52c-262ce6e5d844", "result": "pass", "reason": "Torches and crowd from behind; priests in red headgear small in the distance; casket wrapped in red cloth, no detail."},
+ "G20": {"job": "a5a563ce-21df-4af6-8b5c-16eb44531be0", "result": "pass", "reason": "Cloth-wrapped bamboo pole with turmeric, vermilion and marigolds above raised hands; no idol, no face, no architecture."},
+ "G22": {"job": "a5ed0b33-3ec0-423f-adb5-1c52da4c02b1", "result": "pass", "reason": "Mother and daughter's hands set jaggery on the heap at the foot of the turmeric-vermilion pole; coconuts, bangles; no idol."}
+}
