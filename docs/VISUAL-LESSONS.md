@@ -26,3 +26,5 @@ The daily agent reads this before planning any episode. Each line is a rule that
 ## Craft
 16. Keep the hero's clothes, props and setting identical across a sequence (same railing, canopy, broom). (EP07)
 17. Every still passes a self-check against its spec and reference before it is animated. One miss falls back to a safe composition; no paid retries. (Medaram pilot)
+18. When the narration names an object, that object is visible in the shot carrying those words (the casket on "కుంకుమ భరిణి"), next to whatever already stands for the deity, never turning into it. (Medaram)
+19. Searchers follow the screen direction of the person they search for: from behind, moving away along her route. (Medaram)

@@ -23,3 +23,8 @@ Charges confirmed in Higgsfield transactions (17 x 2 = 34).
 
 ## Review gate
 Contact sheet review/medaram-stills-contact-v1.jpg sent for one review. Animation waits for the reply.
+
+## Review round 1 (Karunakar, 10:57): fix 17 and 20
+| Step | Estimate | Charged | Running total | Notes |
+|---|---|---|---|---|
+| G17 v2 (searchers walk away along her route), G20 v2 (casket arrives beside the pole) | 4 | 4 | 38 | Both passed self-check. Both corrections added to docs/VISUAL-LESSONS.md (rules 18, 19) |
