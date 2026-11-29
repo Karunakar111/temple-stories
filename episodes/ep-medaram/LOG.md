@@ -28,3 +28,9 @@ Contact sheet review/medaram-stills-contact-v1.jpg sent for one review. Animatio
 | Step | Estimate | Charged | Running total | Notes |
 |---|---|---|---|---|
 | G17 v2 (searchers walk away along her route), G20 v2 (casket arrives beside the pole) | 4 | 4 | 38 | Both passed self-check. Both corrections added to docs/VISUAL-LESSONS.md (rules 18, 19) |
+
+## Animation (approved 11:00)
+| Step | Estimate | Charged | Running total | Notes |
+|---|---|---|---|---|
+| Kling 3.0 pro, sound off: S01 scale 5 s, S12 red stream 4 s, S18 casket lift 4 s | 19.5 | 19.5 | 57.5 | All three passed frame-strip check. S18 leaves a red patch where the box sat (reads as spilled vermilion); kept |
+| Virality Predictor | unknown | 0 | 57.5 | Skipped: no price available before running, and only 2.5 credits remain under the cap |

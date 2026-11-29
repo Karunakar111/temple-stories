@@ -28,7 +28,7 @@ def caption_items(phrases, names, total_s):
     out = []
     for i, p in enumerate(phrases):
         nxt = phrases[i + 1]["start"] if i + 1 < len(phrases) else total_s
-        out.append({"kind": "caption", "text": p["text"], "names": names,
+        out.append({"kind": "caption", "text": p["text"], "names": p.get("names", names),  # per-phrase keyword wins
                     "start": max(0.0, p["start"] - 0.05), "end": min(p["end"] + 0.30, nxt - 0.06, total_s)})
     return out
 

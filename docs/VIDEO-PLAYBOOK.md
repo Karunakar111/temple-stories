@@ -1,0 +1,67 @@
+# Gudi Kathalu video playbook (daily agent)
+
+The pipeline as actually run for the Medaram pilot (29 Nov 2026). A cloud agent on Linux can repeat it: no Mac step. Picture, mixing and muxing are FFmpeg; Telugu text layers are rendered as transparent PNGs by the repo's Remotion text composition in headless Chromium (Linux). Run Python from /tmp.
+
+Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid call; keep a running total in the episode LOG.md. No paid retries.
+
+## 0. Inputs
+- An approved script: one line per spoken sentence, a keyword per line, and the layer (legend / today). Hook first (question within 3 s), place named by about 4 s, one retellable sentence, last line returns to the first object, chant last.
+- docs/SERIES_FORMAT.md and docs/VISUAL-LESSONS.md (read both before planning).
+
+## 1. Reference bank (free)
+1. Search Wikimedia Commons through its API in the browser (`/w/api.php?action=query&generator=search&gsrnamespace=6...`), plus government pages (PIB releases carry photos). The workspace shell cannot reach Commons; Higgsfield can.
+2. Import each chosen photo with `media_import_url` (free) using the upload.wikimedia.org path (`/{md5[0]}/{md5[0:2]}/{File_Name}` or a `/thumb/.../1280px-` version); fetch the stored copy from the Higgsfield CDN into `assets/refs/<episode>/`.
+3. Write `CREDITS.md` there: file, what it shows, use, media id, author and licence. List what was not found and the fallback chosen. Never ask the owner for missing photos.
+4. Photos of identifiable people are style or object references only: never a likeness, never shown in frames.
+
+## 2. Iconography sheet
+`assets/refs/<episode>/ICONOGRAPHY.md`: what must and must never appear (deity representation, forbidden imagery, characters' fixed costumes, labels). Every prompt follows it; every self-check tests it.
+
+## 3. Lock locations and characters
+- Draw a top-down plan for each recurring place (screen directions: where armies enter, where paths exit). Keep it in review/.
+- Generate the character anchor still first (all named characters together) and pass its job id as an `image_references` input to every later still of those characters. Same for the modern family.
+
+## 4. Narration (ElevenLabs)
+- Voice JWn8KOVJuYWznmih5YXL (cloned narrator), model eleven_v4, `generations_count` 1, one call per line, all on one flow. Credits = characters. Check `account_get_usage` first.
+- Download with `creative_get_generations` (at most 4 ids per call) → `takes/Lnn.mp3`.
+- Measure speech end and pauses (`gudi.audio_mix.silences`, -35 dB, 0.12 s).
+
+## 5. Stills (Higgsfield nano_banana_2, 2k, 2 credits)
+- Spec file per episode (`stills-v4.json`): id, aspect, which shots it feeds, references, prompt. Every prompt ends with the style line and "No text, letters, numbers or script anywhere in the image."
+- Style reference on every still: STYLE-PATNAM (media 85b1b66a-3daa-4ab7-86e0-68bd5da05c9c).
+- Save credits: make wide scenes 16:9 and cut two 9:16 shots from them; take close shots as crops of a 2k still or as the last frame of a clip.
+- Submit with `generate_image_batch` (independent stills together; dependent ones after their anchor), poll with `jobs_wait`, download, confirm charges in `transactions`.
+- Self-check every still: open it, compare with its spec, its reference and ICONOGRAPHY.md; write pass / fail with a reason to `selfcheck-v4.json`.
+- A still that misses once is not regenerated: fall back to a safe composition (light, worshippers, hands, objects, an identified exterior) or a crop of a passing still, and note it in the log.
+
+## 6. One review moment
+- `scripts/ops/medaram/contact_sheet.py` cuts every shot exactly as it will appear, numbers it, marks clips and self-check results → `review/<episode>-stills-contact-v1.jpg`. Send it once. The owner replies with numbers to fix, or OK.
+- Each correction becomes a rule in docs/VISUAL-LESSONS.md before the fix is generated. Fixes requested by the owner are not "retries"; they are logged as a review round.
+
+## 7. Clips (Kling 3.0 pro, image-to-video, at most 3 to 4)
+- Only for physical actions the narration names; the still is the start frame. Settings: `mode: pro`, `sound: "off"` (the string; `false` prices at 2/s instead of 1.5/s), 9:16, 4 to 5 s.
+- `estimate_video_cost` each, then submit the exact quotes with `generate_video_batch` using `{"ref": "<quote_ref>"}`.
+- Check each clip with a frame strip (`fps=1.5,tile`) before using it. In the edit, a clip may be sped up (≤1.35x) so its action finishes inside its shot.
+
+## 8. Edit (`scripts/ops/<episode>/final_v1.py`, then the two tail scripts)
+1. Narration stem: takes placed back to back with set gaps; pad inside a take where an action needs time (e.g. 1.0 s after "ఆ నీరు ఎర్రబడింది"). Each take loudnorm -20 LUFS.
+2. Timing: `captions.punct_alignment` per line → character times. Each shot starts 0.15 s before its first word; captions are split so none straddles a cut (`captions.from_alignment` with shot ranges).
+3. Captions: one gold keyword per phrase (`phrase["names"] = [keyword]`; matching is "word starts with keyword").
+4. Corner labels: "కోయల గాథ · భావచిత్రం" for legend, "నేటి జాతర · భావచిత్రం" for today; one per stretch.
+5. `gudi.film.make_film(spec)`: picture (stills with a slow push, clips), text layers, sound bed, mix check, mux, SRT.
+6. `scripts/ops/blessing_tail.py FILM BG OUT "<chant>" "<place>" --voice takes/L15.mp3 --voice-gain 7 --seconds 3.6` (the chant in the narrator's voice over the chant frame).
+7. `scripts/ops/follow_card.py IN BG OUT --seconds 2.0` (2.0 s keeps the end silence under 2 s).
+8. SRT: the film's phrases plus a cue for the chant. Cover: `assemble.render_cover` with the background copied into `public/` first (it only reads staged files).
+9. `scripts/ops/release_check.py MP4 SRT COVER` must return ok (decode, -14 LUFS ±1, true peak ≤ -1, no black, no silence over 2 s, cues valid, 1080x1920 cover).
+
+## 9. Independent review
+Launch a separate agent that did not make the video, with the reel, SRT, script, timing file, shot list, iconography sheet and copy. It checks: facts sourced, hook in 3 s, caption sync, chant ending, iconography, shot-to-word. Apply its fixes in the edit only (timing, captions, labels, crops, copy); no new clips.
+
+## 10. Virality Predictor (optional)
+Upload the final MP4 (`media_upload`, PUT, `media_confirm`) and run `virality_predictor` once, only if its price is known and fits under the cap. If the price cannot be confirmed, skip and say so.
+
+## 11. Publish
+Posting time 6 PM IST (Instagram and YouTube). Publishing and scheduling are separate decisions the owner approves.
+
+## Files per episode
+`episodes/<ep>/`: script, shots, stills spec, shot-frames map, selfcheck, LOG.md, takes/, stills/, clips/, timing-final. `publishing/<ep>/`: MP4, SRT, cover, captions, release-check.txt.
