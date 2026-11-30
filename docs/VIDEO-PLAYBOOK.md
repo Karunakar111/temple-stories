@@ -4,11 +4,10 @@ The pipeline as actually run for the Medaram pilot (29 Nov 2026). A cloud agent 
 
 Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid call; keep a running total in the episode LOG.md. No paid retries.
 
-## 0. Topic and first frame (from the 30 Nov 2026 performance review, docs/PERFORMANCE.md)
-- Pick the topic for the season: what devotees are doing this week. Karthika masam (10 Nov to 8 Dec 2026) is Shiva's month; out-of-season festivals (Bonalu, Medaram, Kanipakam) stalled at 2K to 7K views while in-season Shiva temples passed 58K.
-- Frame 1 carries the temple's name as a big title over a moving ritual action, and the question is spoken within 2 s. Every reel without the big title on frame 1 stayed under 7K.
-- Change one thing per episode, so results can be read.
-- Judge a reel on real insights at 24 h and 48 h (non-follower share, likes per viewer, follows, skip rate, average watch time), logged in docs/PERFORMANCE.md.
+## 0. Topic and first frame (current test, see docs/PERFORMANCE.md)
+- Topic: a ritual viewers have done themselves, then the story they don't know. Prefer rituals in season; temple curiosities (a growing Nandi) are reserves, not leads.
+- Held constant during the test: the temple's name as a big title on frame 1, question spoken within 2 s, 6 PM IST, one post a day.
+- These are hypotheses under test, not proven causes. Change one thing at a time and judge on same-age 24 h and 48 h insights.
 
 ## 0b. Inputs
 - An approved script: one line per spoken sentence, a keyword per line, and the layer (legend / today). Hook first (question within 3 s), place named by about 4 s, one retellable sentence, last line returns to the first object, chant last.
