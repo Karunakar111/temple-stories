@@ -4,7 +4,13 @@ The pipeline as actually run for the Medaram pilot (29 Nov 2026). A cloud agent 
 
 Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid call; keep a running total in the episode LOG.md. No paid retries.
 
-## 0. Inputs
+## 0. Topic and first frame (from the 30 Nov 2026 performance review, docs/PERFORMANCE.md)
+- Pick the topic for the season: what devotees are doing this week. Karthika masam (10 Nov to 8 Dec 2026) is Shiva's month; out-of-season festivals (Bonalu, Medaram, Kanipakam) stalled at 2K to 7K views while in-season Shiva temples passed 58K.
+- Frame 1 carries the temple's name as a big title over a moving ritual action, and the question is spoken within 2 s. Every reel without the big title on frame 1 stayed under 7K.
+- Change one thing per episode, so results can be read.
+- Judge a reel on real insights at 24 h and 48 h (non-follower share, likes per viewer, follows, skip rate, average watch time), logged in docs/PERFORMANCE.md.
+
+## 0b. Inputs
 - An approved script: one line per spoken sentence, a keyword per line, and the layer (legend / today). Hook first (question within 3 s), place named by about 4 s, one retellable sentence, last line returns to the first object, chant last.
 - docs/SERIES_FORMAT.md and docs/VISUAL-LESSONS.md (read both before planning).
 
@@ -57,11 +63,12 @@ Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid c
 ## 9. Independent review
 Launch a separate agent that did not make the video, with the reel, SRT, script, timing file, shot list, iconography sheet and copy. It checks: facts sourced, hook in 3 s, caption sync, chant ending, iconography, shot-to-word. Apply its fixes in the edit only (timing, captions, labels, crops, copy); no new clips.
 
-## 10. Virality Predictor (optional)
+## 10. Virality Predictor (optional, never a deciding vote)
+Real result: Medaram's opening C scored best here (hook 30) and the reel stalled at 2K views. Use it only to catch a broken edit, not to choose between openings.
 Accepts videos up to 16 s only, so run it on the first 15.9 s (the hook and opening): `ffmpeg -t 15.9`, then `media_upload`, PUT with `If-None-Match: *`, `media_confirm`, and `virality_predictor` create with the video media id. It cost 0 credits on 29 Nov 2026. Poll the job with `jobs_wait` (it queues for a few minutes); the result is an HTML page whose embedded JSON holds the scores (overall, hook for 0 to 3 s, viral potential, sustain, peak second). It is a predicted brain-response proxy, not retention data; use it to compare openings, not as a verdict. Medaram test: starting the same clip later changed nothing (hook 24 to 25); opening close on the action and widening out (ffmpeg zoompan from 1.7x to 1x over 1.6 s) lifted the hook to 30 and the first second's engagement from 0.32 to 0.40. Default for new episodes: open close on the ritual action, then widen.
 
 ## 11. Publish
-Posting time 6 PM IST (Instagram and YouTube). Publishing and scheduling are separate decisions the owner approves.
+Posting time 6 PM IST (Instagram and YouTube). One post per day, never two (28 Nov had Bonalu at 10 AM and Kanipakam at 6 PM; both stalled). Karthika Mondays get the strongest topic. Publishing and scheduling are separate decisions the owner approves.
 
 ## Files per episode
 `episodes/<ep>/`: script, shots, stills spec, shot-frames map, selfcheck, LOG.md, takes/, stills/, clips/, timing-final. `publishing/<ep>/`: MP4, SRT, cover, captions, release-check.txt.
