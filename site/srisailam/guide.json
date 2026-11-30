@@ -26,12 +26,13 @@
     ],
     "photo": {
       "src": "img/hero.jpg",
-      "alt": "Gudi Kathalu illustration of a walled temple with gopurams on a forested hill, with devotees walking towards it",
+      "alt": "Gopurams of the Srisailam main temple rising above the Nallamala forest, seen from Brahma Konda",
       "caption": [
-        "నల్లమల కొండల్లో గుడి, గుడి కథలు చిత్రం",
-        "A temple in the Nallamala hills, a Gudi Kathalu illustration"
+        "బ్రహ్మ కొండ నుంచి శ్రీశైలం ప్రధాన ఆలయ గోపురాలు",
+        "The Srisailam main temple gopurams, seen from Brahma Konda"
       ],
-      "credit": ""
+      "credit": "రహ్మానుద్దీన్ (Rahmanuddin), CC BY-SA 3.0",
+      "position": "68% 55%"
     }
   },
   "facts": [
@@ -228,7 +229,14 @@
         "ప్రాకార గోడలపై శిల్పాలు చూడండి. చెంచు మల్లయ్య కథ కూడా గోడ మీద ఉందని చెబుతారు.",
         "Look at the carvings on the enclosure walls; the story of Chenchu Mallayya is said to be shown there too."
       ],
-      "art": 4
+      "photo": {
+        "src": "img/walls.jpg",
+        "caption": [
+          "శ్రీశైలం ప్రాకార గోడపై శిల్పాలు",
+          "Carvings on the Srisailam enclosure wall"
+        ],
+        "credit": "Katta Srinivasa Rao, CC BY-SA 4.0"
+      }
     },
     {
       "text": [
@@ -283,7 +291,14 @@
         "మెట్లు నిటారుగా ఉంటాయి. తిరిగి ఎక్కడానికి సమయం, నీళ్ళు పెట్టుకోండి.",
         "The steps are steep; allow time and carry water for the climb back."
       ],
-      "art": 0
+      "photo": {
+        "src": "img/patalaganga.jpg",
+        "caption": [
+          "పాతాళగంగ ఘాట్, కృష్ణా నది ఒడ్డున",
+          "Patala Ganga ghat on the Krishna"
+        ],
+        "credit": "Anand t83, CC BY-SA 3.0"
+      }
     },
     {
       "text": [
@@ -294,7 +309,14 @@
         "గణపతి చేతుల్లో పుస్తకం, కలం చూడండి. గుడి బయటి గోడలపై శిల్పాలు కూడా ఉన్నాయి. లోపల ఫోటోలు తీయవద్దు.",
         "Look for the book and pen in Ganapati's hands, and the carvings on the outer walls. Do not take photos inside."
       ],
-      "art": 7
+      "photo": {
+        "src": "img/sakshi.jpg",
+        "caption": [
+          "సాక్షి గణపతి ఆలయం, శ్రీశైలం",
+          "Sakshi Ganapati temple, Srisailam"
+        ],
+        "credit": "Adbh266, CC BY-SA 4.0"
+      }
     }
   ],
   "miss": [
@@ -324,7 +346,15 @@
       "text": [
         "ఆలయం నుంచి సుమారు 15 కి.మీ., కృష్ణా నదిపై 1981 లో పూర్తయిన పెద్ద ఆనకట్ట. సాయంత్రం సూర్యాస్తమయం చూడటానికి బాగుంటుంది.",
         "About 15 km from the temple, a large dam on the Krishna completed in 1981. Good for the sunset in the evening."
-      ]
+      ],
+      "photo": {
+        "src": "img/dam.jpg",
+        "caption": [
+          "గేట్లు తెరిచిన శ్రీశైలం డ్యామ్",
+          "Srisailam Dam with its gates open"
+        ],
+        "credit": "Chintohere, public domain"
+      }
     },
     {
       "title": [
@@ -399,8 +429,54 @@
     "A suggested plan. In Karthika masam, at Shivaratri and on weekends the queues take much longer. Stay a night if you want Patala Ganga and the dam too."
   ],
   "photo_ask": [
-    "సాక్షి గణపతి గుడి, శ్రీశైలం గోపురాలు, ప్రాకార శిల్పాలు, పాతాళగంగ, శిఖరేశ్వరం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
-    "Have photos of the Sakshi Ganapati temple, the Srisailam gopurams, the wall carvings, Patala Ganga or Shikhareswaram? Send them to @gudikathalu on Instagram and we will add them here with your name."
+    "శ్రీశైలం గోపురాలు దగ్గరగా, నంది మండపం, శిఖరేశ్వరం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.",
+    "Have close-up photos of the Srisailam gopurams, the Nandi mandapam or Shikhareswaram? Send them to @gudikathalu on Instagram and we will add them here with your name."
   ],
-  "credits": []
+  "credits": [
+    {
+      "what": [
+        "బ్రహ్మ కొండ నుంచి ప్రధాన ఆలయం",
+        "Main temple from Brahma Konda"
+      ],
+      "author": "రహ్మానుద్దీన్ (Rahmanuddin)",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Srisailam_main_temple_from_Brahma_konda.jpg"
+    },
+    {
+      "what": [
+        "ప్రాకార గోడ శిల్పాలు",
+        "Enclosure wall carvings"
+      ],
+      "author": "Katta Srinivasa Rao",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B6%E0%B1%88%E0%B0%B2_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%95%E0%B0%BE%E0%B0%B0_%E0%B0%B6%E0%B0%BF%E0%B0%B2%E0%B1%8D%E0%B0%AA%E0%B0%82.jpg"
+    },
+    {
+      "what": [
+        "పాతాళగంగ ఘాట్",
+        "Patala Ganga ghat"
+      ],
+      "author": "Anand t83",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Srisailam_Patalganga_Ghat.JPG"
+    },
+    {
+      "what": [
+        "సాక్షి గణపతి ఆలయం",
+        "Sakshi Ganapati temple"
+      ],
+      "author": "Adbh266",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sakshi_Ganapathi_Temple,_Srisailam,_Andhra_pradesh.jpg"
+    },
+    {
+      "what": [
+        "శ్రీశైలం డ్యామ్",
+        "Srisailam Dam"
+      ],
+      "author": "Chintohere",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Srisailam-dam-with-gates-open-2.jpg"
+    }
+  ]
 }

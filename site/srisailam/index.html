@@ -160,6 +160,11 @@ ol.stops p{color:var(--soft);margin:0}
 .noticebox{background:#5E1620;color:#FBF2E6;border-radius:16px;padding:16px 20px}
 .noticebox b{font-family:"Tiro Telugu",serif;font-weight:400;font-size:20px;display:block;margin-bottom:4px}
 .noticebox p{margin:0}
+.cardph{margin:-18px -20px 14px;border-radius:16px 16px 0 0;overflow:hidden}
+.cardph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.cardph img.whole{object-fit:contain;background:#1E1712}
+.cardph figcaption{font-size:13px;color:var(--soft);padding:6px 20px 0}
+.cols:has(.cardph){align-items:start}
 footer{background:#2A1C15;color:#F2E8DC}
 footer a{color:#E9C77F}
 footer p{max-width:70ch}
@@ -187,8 +192,8 @@ footer p{max-width:70ch}
     <div class="heroact"><a class="btn mapbtn solid" href="https://www.google.com/maps/dir/?api=1&destination=16.07417%2C78.86806"><span class="te">దారి చూపించు</span><span class="en">Get directions</span></a><a class="btn mapbtn" href="#map"><span class="te">మ్యాప్</span><span class="en">Map</span></a></div>
   </div>
   <figure class="scene">
-    <img src="img/hero.jpg" alt="Gudi Kathalu illustration of a walled temple with gopurams on a forested hill, with devotees walking towards it">
-    <figcaption><span class="te">నల్లమల కొండల్లో గుడి, గుడి కథలు చిత్రం</span><span class="en">A temple in the Nallamala hills, a Gudi Kathalu illustration</span></figcaption>
+    <img src="img/hero.jpg" alt="Gopurams of the Srisailam main temple rising above the Nallamala forest, seen from Brahma Konda" style="object-position:68% 55%">
+    <figcaption><span class="te">బ్రహ్మ కొండ నుంచి శ్రీశైలం ప్రధాన ఆలయ గోపురాలు</span><span class="en">The Srisailam main temple gopurams, seen from Brahma Konda</span>. Photo: రహ్మానుద్దీన్ (Rahmanuddin), CC BY-SA 3.0</figcaption>
   </figure>
 </header>
 
@@ -317,7 +322,7 @@ footer p{max-width:70ch}
   <div class="wrap">
     <h2><span class="te">దగ్గర్లో</span><span class="en">Nearby</span></h2>
     <div class="cols" style="margin-top:0">
-      <div class="card"><h3><span class="te">శ్రీశైలం డ్యామ్</span><span class="en">Srisailam Dam</span></h3><p><span class="te">ఆలయం నుంచి సుమారు 15 కి.మీ., కృష్ణా నదిపై 1981 లో పూర్తయిన పెద్ద ఆనకట్ట. సాయంత్రం సూర్యాస్తమయం చూడటానికి బాగుంటుంది.</span><span class="en">About 15 km from the temple, a large dam on the Krishna completed in 1981. Good for the sunset in the evening.</span></p></div>
+      <div class="card"><figure class="cardph"><img src="img/dam.jpg" alt="Srisailam Dam with its gates open" loading="lazy"><figcaption><span class="te">గేట్లు తెరిచిన శ్రీశైలం డ్యామ్</span><span class="en">Srisailam Dam with its gates open</span>. Photo: Chintohere, public domain</figcaption></figure><h3><span class="te">శ్రీశైలం డ్యామ్</span><span class="en">Srisailam Dam</span></h3><p><span class="te">ఆలయం నుంచి సుమారు 15 కి.మీ., కృష్ణా నదిపై 1981 లో పూర్తయిన పెద్ద ఆనకట్ట. సాయంత్రం సూర్యాస్తమయం చూడటానికి బాగుంటుంది.</span><span class="en">About 15 km from the temple, a large dam on the Krishna completed in 1981. Good for the sunset in the evening.</span></p></div>
       <div class="card"><h3><span class="te">మల్లెల తీర్థం</span><span class="en">Mallela Theertham</span></h3><p><span class="te">శ్రీశైలం నుంచి సుమారు 58 కి.మీ., అడవిలో జలపాతం. ఒక యాత్రా గైడ్ ప్రకారం ఉదయం 8 నుంచి సాయంత్రం 5 వరకు. చివరి 8 కి.మీ. దారి గతుకులుగా ఉంటుంది.</span><span class="en">About 58 km from Srisailam, a waterfall in the forest; one travel guide gives 8 AM to 5 PM. The last 8 km of road is rough.</span></p></div>
     </div>
   </div>
@@ -363,9 +368,13 @@ footer p{max-width:70ch}
     <p><span class="te">ఈ వివరాలు నవంబర్ 2026లో పబ్లిక్ సమాచారం నుంచి సేకరించాం. సమయాలు, సేవలు మారవచ్చు. మీరు వెళ్ళి వచ్చాక ఏదైనా మారితే Instagram లో </span><span class="en">Details gathered from public sources in November 2026. Timings and sevas can change. Visited and found something different? Message </span><a href="https://www.instagram.com/gudikathalu/">@gudikathalu</a><span class="te"> కి మెసేజ్ చేయండి.</span><span class="en"> on Instagram.</span></p>
     <h3 style="font-size:18px;margin-top:18px"><span class="te">ఫోటోలు</span><span class="en">Photo credits</span></h3>
     <p style="font-size:14px;margin:0 0 6px"><span class="te">ఫోటోలు తీసి ఉచితంగా పంచుకున్న ఫోటోగ్రాఫర్లకు ధన్యవాదాలు. చిత్రాలను పేజీకి సరిపడేలా కత్తిరించాం; NoDerivatives (ND) చిత్రాలను మార్చలేదు.</span><span class="en">Thank you to the photographers who shared these freely. Images are cropped to fit the page; NoDerivatives (ND) images are shown unchanged.</span></p>
-    <p style="font-size:14px;margin:0 0 10px"><span class="te">సాక్షి గణపతి గుడి, శ్రీశైలం గోపురాలు, ప్రాకార శిల్పాలు, పాతాళగంగ, శిఖరేశ్వరం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.</span><span class="en">Have photos of the Sakshi Ganapati temple, the Srisailam gopurams, the wall carvings, Patala Ganga or Shikhareswaram? Send them to @gudikathalu on Instagram and we will add them here with your name.</span></p>
+    <p style="font-size:14px;margin:0 0 10px"><span class="te">శ్రీశైలం గోపురాలు దగ్గరగా, నంది మండపం, శిఖరేశ్వరం ఫోటోలు మీ దగ్గర ఉన్నాయా? Instagram లో @gudikathalu కి పంపండి, మీ పేరుతో ఇక్కడ పెడతాం.</span><span class="en">Have close-up photos of the Srisailam gopurams, the Nandi mandapam or Shikhareswaram? Send them to @gudikathalu on Instagram and we will add them here with your name.</span></p>
     <ul class="credits">
-
+      <li><span class="te">బ్రహ్మ కొండ నుంచి ప్రధాన ఆలయం</span><span class="en">Main temple from Brahma Konda</span>: రహ్మానుద్దీన్ (Rahmanuddin), <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:View_of_Srisailam_main_temple_from_Brahma_konda.jpg">Wikimedia Commons</a></li>
+      <li><span class="te">ప్రాకార గోడ శిల్పాలు</span><span class="en">Enclosure wall carvings</span>: Katta Srinivasa Rao, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:%E0%B0%B6%E0%B1%8D%E0%B0%B0%E0%B1%80%E0%B0%B6%E0%B1%88%E0%B0%B2_%E0%B0%AA%E0%B1%8D%E0%B0%B0%E0%B0%BE%E0%B0%95%E0%B0%BE%E0%B0%B0_%E0%B0%B6%E0%B0%BF%E0%B0%B2%E0%B1%8D%E0%B0%AA%E0%B0%82.jpg">Wikimedia Commons</a></li>
+      <li><span class="te">పాతాళగంగ ఘాట్</span><span class="en">Patala Ganga ghat</span>: Anand t83, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Srisailam_Patalganga_Ghat.JPG">Wikimedia Commons</a></li>
+      <li><span class="te">సాక్షి గణపతి ఆలయం</span><span class="en">Sakshi Ganapati temple</span>: Adbh266, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Sakshi_Ganapathi_Temple,_Srisailam,_Andhra_pradesh.jpg">Wikimedia Commons</a></li>
+      <li><span class="te">శ్రీశైలం డ్యామ్</span><span class="en">Srisailam Dam</span>: Chintohere, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public domain</a>, <a href="https://commons.wikimedia.org/wiki/File:Srisailam-dam-with-gates-open-2.jpg">Wikimedia Commons</a></li>
       <li><span class="te">మిగతావి గుడి కథలు చిత్రాలు</span><span class="en">Other pictures are Gudi Kathalu illustrations</span></li>
     </ul>
   </div>
@@ -468,9 +477,11 @@ footer p{max-width:70ch}
     ["సాక్షి గణపతి (తిరుగు దారిలో)", "Sakshi Ganapati (on the way back)", "ప్రధాన ఆలయానికి సుమారు 2 నుంచి 3 కి.మీ. దూరంలో, శిఖరేశ్వరం వెళ్ళే దారిలో ఉన్న చిన్న గుడి. మీ శ్రీశైల యాత్రకు గణపతి సాక్షి అని భక్తుల నమ్మకం. యాత్రా గైడ్ల ప్రకారం ఉదయం 6 నుంచి రాత్రి 9 వరకు తెరిచి ఉంటుంది.", "A small temple about 2 to 3 km from the main temple, on the way to Shikhareswaram. Devotees believe Ganapati here is the witness to your Srisailam yatra. Travel guides say it is open from 6 AM to 9 PM.", "గణపతి చేతుల్లో పుస్తకం, కలం చూడండి. గుడి బయటి గోడలపై శిల్పాలు కూడా ఉన్నాయి. లోపల ఫోటోలు తీయవద్దు.", "Look for the book and pen in Ganapati's hands, and the carvings on the outer walls. Do not take photos inside."]
   ];
   const photos = {
-
+    1: ["img/walls.jpg", "శ్రీశైలం ప్రాకార గోడపై శిల్పాలు", "Carvings on the Srisailam enclosure wall", "Katta Srinivasa Rao, CC BY-SA 4.0"],
+    6: ["img/patalaganga.jpg", "పాతాళగంగ ఘాట్, కృష్ణా నది ఒడ్డున", "Patala Ganga ghat on the Krishna", "Anand t83, CC BY-SA 3.0"],
+    7: ["img/sakshi.jpg", "సాక్షి గణపతి ఆలయం, శ్రీశైలం", "Sakshi Ganapati temple, Srisailam", "Adbh266, CC BY-SA 4.0"]
   };
-  const artFor = [9, 4, 1, 3, 4, 5, 0, 7];
+  const artFor = [9, 3, 1, 3, 4, 5, 3, 3];
   const tt = (a, b) => `<span class="te">${a}</span><span class="en">${b}</span>`;
   const rail = document.getElementById('rail');
   rail.innerHTML = stops.map((x, i) => `<article class="stop" id="stop-${i}">

@@ -71,10 +71,16 @@ def body(g):
     if g.get('nearby'):
         cards = []
         for n in g['nearby']:
+            fig = ''
+            if n.get('photo'):
+                p = n['photo']
+                whole = ' class="whole"' if p.get('whole') else ''
+                fig = (f'<figure class="cardph"><img src="{e(p["src"])}" alt="{e(p["caption"][1])}" loading="lazy"'
+                       f'{whole}><figcaption>{t(p["caption"])}. Photo: {e(p["credit"])}</figcaption></figure>')
             if n.get('href'):
-                cards.append(f'      <a class="card" href="{e(n["href"])}" style="text-decoration:none;color:inherit"><h3>{t(n["title"])}</h3><p>{t(n["text"])}</p></a>')
+                cards.append(f'      <a class="card" href="{e(n["href"])}" style="text-decoration:none;color:inherit">{fig}<h3>{t(n["title"])}</h3><p>{t(n["text"])}</p></a>')
             else:
-                cards.append(f'      <div class="card"><h3>{t(n["title"])}</h3><p>{t(n["text"])}</p></div>')
+                cards.append(f'      <div class="card">{fig}<h3>{t(n["title"])}</h3><p>{t(n["text"])}</p></div>')
         nearby = f'''<section class="band" id="nearby" style="padding-bottom:0">
   <div class="wrap">
     <h2>{t(["దగ్గర్లో", "Nearby"])}</h2>
@@ -265,6 +271,12 @@ NOTICE_CSS = '''.notice{padding-block:18px}
 .noticebox b{font-family:"Tiro Telugu",serif;font-weight:400;font-size:20px;display:block;margin-bottom:4px}
 .noticebox p{margin:0}
 '''
+CARDPH_CSS = '''.cardph{margin:-18px -20px 14px;border-radius:16px 16px 0 0;overflow:hidden}
+.cardph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.cardph img.whole{object-fit:contain;background:#1E1712}
+.cardph figcaption{font-size:13px;color:var(--soft);padding:6px 20px 0}
+.cols:has(.cardph){align-items:start}
+'''
 
 
 def build(path):
@@ -279,6 +291,8 @@ def build(path):
     head = re.sub(r'<meta property="og:image"[^>]*>', f'<meta property="og:image" content="https://gudikathalu.vercel.app/{slug}/{g["hero"]["photo"]["src"]}">', head)
     if '.noticebox{' not in head:
         head = head.replace('footer{background', NOTICE_CSS + 'footer{background', 1)
+    if any(n.get('photo') for n in g.get('nearby') or []) and '.cardph{' not in head:
+        head = head.replace('footer{background', CARDPH_CSS + 'footer{background', 1)
     stops = [s['text'] for s in g['stops']]
     photos = {}
     arts = []
