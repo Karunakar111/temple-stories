@@ -1,0 +1,14 @@
+{
+ "K01": "pass (note: open book with pages; R03 shows a flat closed book)",
+ "K02": "fail as full frame: bus reads 'APS RTC' (readable text). Fallback: crop right of the bus (S02, S03)",
+ "K03": "pass with crop: plaque with pseudo-text at left cropped out (S04)",
+ "K04": "fail as full frame: a pale garlanded deity shape in the sanctum contradicts the iconography. Fallback: tight crop on the couple (S05)",
+ "K05": "pass",
+ "K06": "pass (closed flat book held by stone hands)",
+ "K07": "pass",
+ "K08": "pass",
+ "K09": "pass: stylus in lower right on a flat book in the left hand, trunk to his left, vibhuti and dot, no mouse; upper hands visible holding attributes",
+ "K10": "fail as full frame: an invented coloured Ganesha in the roadside niche. Fallback: crop excluding the niche (S11)",
+ "K11": "pass (sanctum figure a dark soft shape)",
+ "K12": "pass"
+}
