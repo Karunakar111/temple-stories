@@ -14,3 +14,8 @@
 
 - Reference chain: R2 from the Commons shrine photo (CC BY-SA 4.0, Adbh266) + style; R3, R4 from R2; R1 from S10 (K09).
 - Self-check: R1, R2, R3 pass (R1 cropped tighter). R4 faces the camera with the sanctum behind; only its girl crop used, flagged. Same-composition clash fixed: L02a now on the queue, L04 stays on the book for the whole line, L03 on the elder.
+| Clip S09, Kling 3.0 pro 5 s, sound off (start frame: R3 crop) | 7.5 | 39.5 |
+
+- Clip check (frame strip): faces and clothes stable, girl turns to the shrine, gentle pan left. Pass.
+- Free edits (Karunakar): S05 now an R1 crop (one book design throughout); S10 reuses the S08 idol, tighter. Hook crop moved so the stylus and book sit below the title.
+- Cut v1: 38.9 s (35.4 s film + 3.6 s chant frame), -14.6 LUFS, true peak -1.3 dBTP, narration correlation 0.98. Sent for review.

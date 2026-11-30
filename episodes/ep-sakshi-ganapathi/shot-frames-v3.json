@@ -1,0 +1,115 @@
+[
+ {
+  "id": "S01",
+  "line": 1,
+  "phrase": "శ్రీశైలం సాక్షి గణపతి చేతుల్లో",
+  "still": "R1",
+  "crop": [
+   200,
+   120,
+   1150
+  ],
+  "layer": "symbol",
+  "push": 0.06
+ },
+ {
+  "id": "S02",
+  "line": 2,
+  "phrase": "శ్రీశైలం వెళ్లే భక్తులు,",
+  "still": "K07",
+  "crop": [
+   1150,
+   300,
+   700
+  ],
+  "layer": "today",
+  "push": 0.04
+ },
+ {
+  "id": "S03",
+  "line": 2,
+  "phrase": "దగ్గర్లోని ఈ చిన్న గుడిలో",
+  "still": "R2",
+  "crop": null,
+  "layer": "today",
+  "push": 0.05
+ },
+ {
+  "id": "S04",
+  "line": 3,
+  "phrase": "గణపతి ముందు చేతులు",
+  "still": "K05",
+  "crop": null,
+  "layer": "today",
+  "push": 0.06
+ },
+ {
+  "id": "S05",
+  "line": 4,
+  "phrase": "ఆ పేర్లన్నీ",
+  "still": "R1",
+  "crop": [
+   280,
+   650,
+   1000
+  ],
+  "layer": "symbol",
+  "push": 0.05
+ },
+ {
+  "id": "S06",
+  "line": 5,
+  "phrase": "మన శ్రీశైల యాత్రకు",
+  "still": "R3",
+  "crop": [
+   700,
+   0,
+   864
+  ],
+  "layer": "today",
+  "push": 0.04
+ },
+ {
+  "id": "S07",
+  "line": 5,
+  "phrase": "కైలాసంలో పరమేశ్వరుడి",
+  "still": "K08",
+  "crop": [
+   944,
+   0,
+   864
+  ],
+  "layer": "symbol",
+  "push": 0.04
+ },
+ {
+  "id": "S08",
+  "line": 5,
+  "phrase": "అందుకే ఆయన సాక్షి గణపతి.",
+  "still": "K09-fix",
+  "crop": null,
+  "layer": "symbol",
+  "push": 0.05
+ },
+ {
+  "id": "S09",
+  "line": 6,
+  "phrase": "ఈసారి శ్రీశైలంలో",
+  "clip": "S09-clip.mp4",
+  "speed": 0.96,
+  "layer": "today"
+ },
+ {
+  "id": "S10",
+  "line": 7,
+  "phrase": "మన యాత్రకు సాక్షిగా",
+  "still": "K09-fix",
+  "crop": [
+   180,
+   560,
+   1180
+  ],
+  "layer": "symbol",
+  "push": 0.05
+ }
+]
