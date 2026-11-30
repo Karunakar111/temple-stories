@@ -10,3 +10,7 @@
 | Narration, 8 takes, eleven_v4, one take per line | 437 ElevenLabs | n/a |
 
 - Review 1 (Karunakar): S01/S13 need the flat book of S10; S02/S04 too grand; family inconsistent across S04, S05, S11, S12; S10 upper-hand objects too prominent. S10 fixed free (upper hands put in shadow, K09-fix). Repair quote v1: 8 credits stills + 7.5 one clip.
+| Repair stills R1 to R4, nano_banana_2 2k (4 x 2) | 8 | 32 |
+
+- Reference chain: R2 from the Commons shrine photo (CC BY-SA 4.0, Adbh266) + style; R3, R4 from R2; R1 from S10 (K09).
+- Self-check: R1, R2, R3 pass (R1 cropped tighter). R4 faces the camera with the sanctum behind; only its girl crop used, flagged. Same-composition clash fixed: L02a now on the queue, L04 stays on the book for the whole line, L03 on the elder.

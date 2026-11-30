@@ -1,0 +1,96 @@
+[
+ {
+  "shot": "S01 L01 hook 4.7s",
+  "still": "R1",
+  "crop": [
+   200,
+   380,
+   1150
+  ],
+  "motion": "still: slow push, lamplight"
+ },
+ {
+  "shot": "S02 L02a 1.4s",
+  "still": "K07",
+  "crop": [
+   1100,
+   0,
+   864
+  ],
+  "motion": "still: lateral pan along the queue"
+ },
+ {
+  "shot": "S03 L02b 2.3s",
+  "still": "R2",
+  "crop": null,
+  "motion": "still: slow push along the approach"
+ },
+ {
+  "shot": "S04 L03 4.1s",
+  "still": "K05",
+  "crop": null,
+  "motion": "still: slow push; carries the whole line"
+ },
+ {
+  "shot": "S05 L04 3.3s",
+  "still": "K06",
+  "crop": null,
+  "motion": "still: lamplight sweep over the book"
+ },
+ {
+  "shot": "S06 L05a 1.5s",
+  "still": "R3",
+  "crop": [
+   700,
+   0,
+   864
+  ],
+  "motion": "still: slow pan along the road"
+ },
+ {
+  "shot": "S07 L05b 3.5s",
+  "still": "K08",
+  "crop": [
+   944,
+   0,
+   864
+  ],
+  "motion": "still: slow rise"
+ },
+ {
+  "shot": "S08 L05c 2.4s",
+  "still": "K09-fix",
+  "crop": null,
+  "motion": "still: slow push, lamplight"
+ },
+ {
+  "shot": "S09 L06 4.8s",
+  "still": "R3",
+  "crop": [
+   1450,
+   0,
+   864
+  ],
+  "motion": "CLIP 5s: father points, girl looks up, camera pans left to the shrine"
+ },
+ {
+  "shot": "S10 L07 2.8s",
+  "still": "R4",
+  "crop": [
+   380,
+   1150,
+   720
+  ],
+  "motion": "still: slow push on the girl (flagged)"
+ },
+ {
+  "shot": "S11 L08 chant",
+  "still": "R1",
+  "crop": [
+   200,
+   708,
+   1150
+  ],
+  "motion": "still: lamp glow, chant frame"
+ }
+]
