@@ -1,0 +1,90 @@
+[
+ {
+  "shot": "S01 L01 hook",
+  "still": "K01",
+  "crop": null
+ },
+ {
+  "shot": "S02 L02 road",
+  "still": "K02-fix",
+  "crop": [
+   1880,
+   0,
+   864
+  ]
+ },
+ {
+  "shot": "S04 L02 steps",
+  "still": "K03",
+  "crop": [
+   470,
+   560,
+   1066
+  ]
+ },
+ {
+  "shot": "S05 L03 family",
+  "still": "K04",
+  "crop": [
+   840,
+   520,
+   696
+  ]
+ },
+ {
+  "shot": "S06 L03 gotra",
+  "still": "K05",
+  "crop": null
+ },
+ {
+  "shot": "S07 L04 book",
+  "still": "K06",
+  "crop": null
+ },
+ {
+  "shot": "S08 L04 queue",
+  "still": "K07",
+  "crop": [
+   900,
+   0,
+   864
+  ]
+ },
+ {
+  "shot": "S09 L05 Kailasa",
+  "still": "K08",
+  "crop": [
+   944,
+   0,
+   864
+  ]
+ },
+ {
+  "shot": "S10 L05 idol",
+  "still": "K09",
+  "crop": null
+ },
+ {
+  "shot": "S11 L06 stop",
+  "still": "K10",
+  "crop": [
+   400,
+   733,
+   1136
+  ]
+ },
+ {
+  "shot": "S12 L07 wonder",
+  "still": "K11",
+  "crop": [
+   0,
+   760,
+   1000
+  ]
+ },
+ {
+  "shot": "S13 L08 chant",
+  "still": "K12",
+  "crop": null
+ }
+]
