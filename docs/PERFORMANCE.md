@@ -38,3 +38,19 @@ Log at 24 h and 48 h: views, early retention (skip rate / 3 s hold), average wat
 
 | Reel | Age | Views | Reach | Skip rate | Avg watch / length | Shares / reach | Follows / reach |
 |---|---|---|---|---|---|---|---|
+
+## Retention (Metricool, read 30 Nov 2026 15:20 IST; cumulative)
+
+| Reel | Length | Avg watch | Avg watch / length | Skip rate (first 3 s) | 3 s view rate | Hook answered at |
+|---|---|---|---|---|---|---|
+| EP01 Komuravelli | 107.8 s | 49.1 s | 45.5% | 29.7% | 70.3% | n/a |
+| EP02 Kolanupaka | 106.8 s | 27.4 s | 25.7% | 51.4% | 48.6% | n/a |
+| EP03 Vemulawada | 91.5 s | 32.2 s | 35.2% | 39.7% | 60.3% | 0:14 to 0:22 (family wellbeing vow), second question at 0:35 |
+| EP04 Srikalahasti | 88.0 s | 25.6 s | 29.1% | 35.4% | 64.6% | n/a |
+| EP05 Yadagirigutta | 96 s | 29.1 s | 30.3% | 44.6% | 55.4% | n/a |
+| Bonalu | 93.8 s | 14.4 s | 15.4% | 56.5% | 43.5% | 1:14 (first 25 s explain what a bonam is) |
+| EP06 Kanipakam | 100.7 s | 18.6 s | 18.5% | 57.7% | 42.3% | 1:02 |
+| Medaram | 80.3 s | 12.9 s | 16.0% | 52.3% | 47.7% | 1:09 (and "why gold" never answered directly) |
+
+Reading: every reel that passed 58K held viewers for 26% or more of its length; the three that stalled held 15 to 19%. EP01 had the best retention but launched on a new account with no audience; YouTube, which does not depend on followers, gave it 127K. YouTube views follow retention: EP01 (45%) 127K, EP03 (35%) 280K, every other reel under 3K.
+Working targets at 24 h: average watch at least 30% of length, skip rate under 45%.

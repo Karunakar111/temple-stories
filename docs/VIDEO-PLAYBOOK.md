@@ -7,6 +7,7 @@ Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid c
 ## 0. Topic and first frame (current test, see docs/PERFORMANCE.md)
 - Topic: a ritual viewers have done themselves, then the story they don't know. Prefer rituals in season; temple curiosities (a growing Nandi) are reserves, not leads.
 - Held constant during the test: the temple's name as a big title on frame 1, question spoken within 2 s, 6 PM IST, one post a day.
+- Script shape from EP03 (the only pattern with both retention and reach): answer the hook question within 20 s in human terms (what the devotee hopes for), then open a second question that carries the viewer into the legend. Never spend the opening explaining what viewers already know (Bonalu spent 25 s describing a bonam and answered at 1:14).
 - These are hypotheses under test, not proven causes. Change one thing at a time and judge on same-age 24 h and 48 h insights.
 
 ## 0b. Inputs
