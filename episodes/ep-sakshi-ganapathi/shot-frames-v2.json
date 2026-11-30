@@ -13,9 +13,9 @@
   "shot": "S02 L02a 1.4s",
   "still": "K07",
   "crop": [
-   1100,
-   0,
-   864
+   1150,
+   300,
+   700
   ],
   "motion": "still: lateral pan along the queue"
  },
