@@ -22,19 +22,19 @@ Test design (docs/PERFORMANCE.md): a ritual viewers have done themselves, then t
 About 560 characters; estimated 45 to 55 s (shorter than the last three, 80 to 100 s: a second variable, noted for the test).
 
 ## Frame 1
-Big title "శ్రీశైలం సాక్షి గణపతి" over the idol's hands with the book and pen (needs a verified reference: Commons has only an exterior shot, CC BY-SA 4.0 by Adbh266, idol not visible). Without a reference, frame 1 is a symbolic book-and-pen still labelled ప్రతీకాత్మక చిత్రం. L01 spoken within 2 s.
+Big title "శ్రీశైలం సాక్షి గణపతి" over the idol's hands with the book and pen illustrated from the iconography sheet (stylus tip on the book, garlands framing), labelled ప్రతీకాత్మక చిత్రం. Photos are verification only. L01 spoken within 2 s.
 
 ## Accuracy notes (what each line rests on)
 - L02: shrine about 2 to 3 km east of the main temple, on the way into town. Sources disagree on order (some say before darshan, trawell says on the return), so the script says neither "first" nor "after".
 - L03: devotees tell their name and gotra (shrilahari, optfind, srisailamguide).
-- L04: black stone idol holding a book in the left hand and a pen in the right (templesinindiainfo, yatradham, hindupad).
+- L01/L04: book and pen verified in Karunakar's reference R03 (news photo, 11 Nov 2026): the lower right hand holds a stylus on a book resting on the lap. Matches templesinindiainfo, yatradham, hindupad. See assets/refs/sakshi-ganapathi/ICONOGRAPHY.md.
 - L05, L06: the belief that he records every pilgrim and shows the record to Shiva (holidify, bhaktikalpa, shrilahari). Told as a belief ("నమ్మకం", "అట").
 - L07 to L10: Srinatha's Kasikhandam says Agastya saw this Ganapathi on his pilgrimage to Srisailam. Many sites repeat this one sentence (likely from the Devasthanam's old text); Wikipedia's plot summary of Kasi Khandamu confirms Agastya leaves Kasi for the south over the Vindhya but does not mention Srisailam. "About 600 years" fits Srinatha (late 14th to 15th century).
 - No claim that the name-telling custom dates to Agastya.
 
 ## Facts to verify before recording (Karunakar)
 1. Kasikhandam passage on Sakshi Ganapathi (canto and verse), or the Srisaila Devasthanam page saying the same.
-2. Idol: book in the left hand, pen in the right (a temple photo or the Devasthanam page).
+2. Idol book and pen: verified (R03).
 3. Telugu reader check: సాక్షి గణపతి, గోత్రం, శ్రీనాథుడు, కాశీఖండం, అగస్త్య.
 
 ## Visual rules

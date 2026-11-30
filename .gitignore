@@ -16,3 +16,7 @@ exports/rehearsal/
 exports/pipeline-test/
 publishing/ep0[3-8]/*.mp4
 _upload/
+
+# Copyrighted idol photos: verification only, never committed
+assets/refs/sakshi-ganapathi/*.jpg
+assets/refs/sakshi-ganapathi/*.png
