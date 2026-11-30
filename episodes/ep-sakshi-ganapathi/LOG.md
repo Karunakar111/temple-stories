@@ -19,3 +19,4 @@
 - Clip check (frame strip): faces and clothes stable, girl turns to the shrine, gentle pan left. Pass.
 - Free edits (Karunakar): S05 now an R1 crop (one book design throughout); S10 reuses the S08 idol, tighter. Hook crop moved so the stylus and book sit below the title.
 - Cut v1: 38.9 s (35.4 s film + 3.6 s chant frame), -14.6 LUFS, true peak -1.3 dBTP, narration correlation 0.98. Sent for review.
+- Scheduled via Metricool for Mon 30 Nov 2026, 6:00 PM IST: Instagram Reel (post 447258654) and YouTube Short (post 447258794). Details: publishing/ep-sakshi-ganapathi/scheduled.txt. Higgsfield total 39.5 of 60.

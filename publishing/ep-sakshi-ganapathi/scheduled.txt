@@ -1,0 +1,7 @@
+EP Sakshi Ganapathi (Srisailam): scheduled in Metricool (brand "Gudi Kathalu", 6873980) on 30 Nov 2026, 12:24 IST (approved by Karunakar: "schedule this for today 6 pm"). First Gudi Kathalu post through Metricool.
+Release: Mon 30 Nov 2026, 6:00 PM IST, autoPublish on.
+1. Instagram @gudikathalu: Reel, showReelOnFeed true, isAiGenerated true, custom cover (cover-1080x1920.jpg, the hook frame). Metricool post 447258654. Caption = instagram-caption.txt (sha 74b8f61cec373703).
+2. YouTube Gudi Kathalu: Short, Public, madeForKids false, isAiGeneratedContent true, category TRAVEL_EVENTS. Metricool post 447258794. Title sha aa2c67a36526c193, description sha edb41908355ff64d (both from youtube-description.txt).
+Video: srisailam-sakshi-ganapathi.mp4, 38.9 s, 27,077,624 bytes, sha256 63e415dfaac57c62; public copy on the Higgsfield CDN matched by content-length before scheduling. Release check ok (release-check.txt).
+Verified with getScheduledPosts: both PENDING for 18:00 IST.
+Karthika test reel 1 of 3: log 24 h and 48 h insights in docs/PERFORMANCE.md (views, skip rate, average watch time vs length, shares per reach, follows per reach).
