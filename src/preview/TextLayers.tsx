@@ -67,6 +67,14 @@ const Block: React.FC<{ it: Item }> = ({ it }) => {
       </div>
     );
   }
+  if (it.kind === "kicker") {
+    // small seasonal line above a title, e.g. కార్తీక మాసం ప్రత్యేకం
+    return (
+      <div style={{ ...base, top: it.top ?? 470 }}>
+        <div style={{ fontSize: 54, fontWeight: 800, color: GOLD, lineHeight: 1.3, letterSpacing: 1 }}>{lines[0]}</div>
+      </div>
+    );
+  }
   if (it.kind === "mark") {
     // small disclosure on an illustrated stand-in for a real object, e.g. ప్రతీకాత్మక చిత్రం
     return (

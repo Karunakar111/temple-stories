@@ -66,3 +66,5 @@ Reading (hypotheses, not causes):
 - First reel posted via Metricool with Instagram's AI label on. Earlier Zoho posts had none. Confounded with the frame change. Label stays on: Meta requires it for realistic AI voiceover.
 - Skip rate was already rising before Sakshi: 35.6, 44.6, then 56.5, 57.6, 53.0 from 28 Nov (double-post day).
 - Rule to test next: frame 1 shows a human doing the ritual, with visible motion in the first second.
+
+Test note (1 Dec): from Pancharama on, frame 1 and the cover carry a small seasonal line "కార్తీక మాసం ప్రత్యేకం" above the temple title. Sakshi did not. Keep it on Kaleshwaram so reels 2 and 3 match; read any Pancharama lift with that difference in mind. Telugu Karthika Masam 2026 ends 8 Dec.

@@ -163,7 +163,8 @@ if __name__ == '__main__':
         if L is None: continue
         if marks and marks[-1]['lines'][0] == L and abs(marks[-1]['end'] - g['start']) < 1e-6: marks[-1]['end'] = g['end']
         else: marks.append({'kind': 'mark', 'lines': [L], 'start': g['start'], 'end': g['end']})
-    overlays = [{'kind': 'date', 'lines': ['పంచారామాలు', 'ఈ ఐదు గుళ్లకీ సంబంధమేంటి?'], 'top': 560, 'start': 0.0, 'end': title_end}] + marks
+    overlays = [{'kind': 'kicker', 'lines': ['కార్తీక మాసం ప్రత్యేకం'], 'top': 468, 'start': 0.0, 'end': title_end},
+                {'kind': 'date', 'lines': ['పంచారామాలు', 'ఈ ఐదు గుళ్లకీ సంబంధమేంటి?'], 'top': 572, 'start': 0.0, 'end': title_end}] + marks
     spec = {'slug': 'pancharama-v3-pre', 'tag': 'gudi:pancharama:v3', 'fps': 30, 'scale': 1.0, 'out_dir': str(W), 'total_s': total,
             'narration': str(nar), 'narration_start': 0.0, 'segments': [{k: v for k, v in g.items() if k != 'id'} for g in segs],
             'phrases': phrases, 'names': [], 'overlays': overlays}
