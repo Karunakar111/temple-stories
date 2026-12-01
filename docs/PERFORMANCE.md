@@ -54,3 +54,15 @@ Log at 24 h and 48 h: views, early retention (skip rate / 3 s hold), average wat
 
 Reading: every reel that passed 58K held viewers for 26% or more of its length; the three that stalled held 15 to 19%. EP01 had the best retention but launched on a new account with no audience; YouTube, which does not depend on followers, gave it 127K. YouTube views follow retention: EP01 (45%) 127K, EP03 (35%) 280K, every other reel under 3K.
 Working targets at 24 h: average watch at least 30% of length, skip rate under 45%.
+
+## Sakshi Ganapathi at ~16 h (checked 1 Dec 2026, 10:30 IST)
+| Views | Reach | Avg watch / length | Skip rate | Shares / reach |
+|---|---|---|---|---|
+| 1,750 | 1,495 | 8.1 s / 38.9 s (21%) | 73.3% (worst yet) | 3.3% (same as EP03) |
+
+Reading (hypotheses, not causes):
+- People who stay, share at the hit's rate. The loss is in the first 3 seconds.
+- Frame 1 was a dark, tight idol crop with no face, fully still for 3 s. EP03 and EP04 (lowest skip) open on a person or animal doing something. Kanipakam also opened still: 57.6%.
+- First reel posted via Metricool with Instagram's AI label on. Earlier Zoho posts had none. Confounded with the frame change. Label stays on: Meta requires it for realistic AI voiceover.
+- Skip rate was already rising before Sakshi: 35.6, 44.6, then 56.5, 57.6, 53.0 from 28 Nov (double-post day).
+- Rule to test next: frame 1 shows a human doing the ritual, with visible motion in the first second.
