@@ -4,10 +4,11 @@ Story: Karunakar. 16:9 for YouTube, folk illustration style of anchor A1 through
 On screen: the title only. "కల్పిత భక్తి కథ" never appears on any video frame; it opens the Instagram caption and the YouTube description.
 Shot IDs in [brackets]. LOCKED = bought and approved.
 
-## 1. Cold open: under the tree, midday (locked, opening-test-v2.mp4)
-[O1 LOCKED] The old man sits hungry under the neem, an empty leaf in front of him, his hooked cane on the ground. Ramayya kneels beside the plain clay pot, its white cover tied. The boy stands by the yoked bulls.
-S: బాపూ… అది వేములాడ రాజన్నకు గదా!  (recorded take, starts at 0.27 s)
-[O2 LOCKED] the boy, pointing. [O3 LOCKED] Ramayya's fingers stop on the loosened string. [O4 LOCKED] his face: concern, hesitation.
+## 1. Cold open: under the tree, midday (opening-test-v3.mp4, 7.9 s)
+[C1, 0.45 to 2.20 s of the clip, gentle push] Ramayya, already kneeling by the plain clay pot, draws the jute string loose; the cover stays on. The old man sits hungry under the neem; the boy stands by the yoked bulls.
+S: బాపూ…  (recorded take, 0.27 s)
+[O2 LOCKED, from 1.76 s] S: అది వేములాడ రాజన్నకు గదా!  (same take, 1.87 to 4.05 s)
+[O3 LOCKED, 0.7 s] his fingers stopped on the loosened string. [O4 LOCKED, 0.8 s] brief hesitation. [O1 LOCKED crop, 0.8 s] the hungry old man, the covered pot beside him.
 Title: రాజన్నకు పెట్టిన అన్నం
 N: కొన్ని నెలల ముందు…
 
@@ -37,7 +38,7 @@ N: మరుసటి తెల్లవారుజామున ఇద్దర
 [O1 reused] N: కొద్దిసేపు ఆలోచించి, దాన్ని కూడా తీసుకొచ్చి ఆయన ముందు పెట్టాడు.
 [O3 reused, then O2 reused] S: బాపూ… అది వేములాడ రాజన్నకు గదా!  (same take as the opening)
 [O4 reused, then T10d: Ramayya turns to the boy] R: అవున్రా… గని ఈ తాతను ఆకలితోని ఇడిసిపెట్టి మనం ఎట్ల పోతం?
-[C1: starts from O1, ends on T10c] Ramayya lifts the cover and serves the new rice onto the leaf.
+[C1, full clip: the string comes off, the cover is lifted, one handful of rice goes onto the leaf; its last frame is T10c] (C1 is the same clip as the opening, not a second one.)
 [T11] N: ముసలాయన కడుపునిండా తిన్నాడు.
 O: ఏడికి పోతున్నరు బిడ్డా?
 R: వేములాడకు తాతా. రాజన్న మొక్కు తీర్చుకునేతందుకు.
@@ -90,15 +91,16 @@ Please confirm by ear before recording; you will hear a wrong word faster than I
 ## Reconciled production quote (Higgsfield credits)
 Rates: still nano_banana_2 2k 16:9 = 2; clip kling3_0 pro 5 s sound off = 7.5.
 
-### A. Already spent: 20.0
+### A. Already spent: 27.5
 | Item | Credits | In the film? |
 |---|---|---|
 | Anchors A1 (characters), A2 (cart, bulls) | 4.0 | No: references only |
 | Opening stills v1, photoreal (rejected) | 8.0 | No: lost |
 | O1 to O4 v2, illustrated (LOCKED) | 8.0 | Yes: cold open, reused in scene 7 |
-| **Total spent** | **20.0** | |
+| C1 untying, uncovering and serving | 7.5 | Yes: early part in the opening, full action in scene 7 |
+| **Total spent** | **27.5** | |
 
-### B. Remaining purchases: 101.5 (none bought, each stage approved separately)
+### B. Remaining purchases: 92.0 (none bought, each stage approved separately)
 | Scene | Stills | Count |
 |---|---|---|
 | 2 village | V1 dry field, V2 sowing | 2 |
@@ -106,29 +108,28 @@ Rates: still nano_banana_2 2k 16:9 = 2; clip kling3_0 pro 5 s sound off = 7.5.
 | 4 rain to harvest | H1 first rain, H2 green paddy, H3 harvest | 3 |
 | 5 home | K1 wife cooking by lamplight, K2 clay pot + two bundles | 2 |
 | 6 departure | D1 cart leaving at dawn, wife at the door | 1 |
-| 7 tree | T4 feeding the boy, T5 old man frail, T6 old man asking, T7 bundle handed over, T8 trembling hands, T9 one mouthful, T9b water, T10 looking back at the pot, T10c rice served on the leaf, T10d Ramayya turns to the boy, T11 old man eating, T12 knowing smile | 12 |
+| 7 tree | T4 feeding the boy, T5 old man frail, T6 old man asking, T7 bundle handed over, T8 trembling hands, T9 one mouthful, T9b water, T10 looking back at the pot, T10d Ramayya turns to the boy, T11 old man eating, T12 knowing smile (T10c is now C1's last frame, free) | 11 |
 | 8 Vemulawada | E1 temple exterior at dusk (EP03 verified reference), E2 empty pot, E3 hands joined in the hall, sanctum light only | 3 |
 | 9 dream | N1 asleep on the verandah, N2 lamp in a dark doorway | 2 |
 | 10 dawn | W1 waking, W2 hands joined toward the tower, W3 empty pot by the sleeping boy, W4 feeding two people | 4 |
 | 11 way home | R1 cart at sunset, boy asking; R2 Ramayya smiling | 2 |
-| **Stills** | 32 x 2 | **64.0** |
+| **Stills** | 31 x 2 | **62.0** |
 
 | Clip | Start frame | Credits |
 |---|---|---|
-| C1 opening the cover and serving rice (Ramayya already kneeling) | O1 (locked), end on T10c | 7.5 |
 | C2 trembling hands with the bundle | T8 | 7.5 |
 | C3 one readable mouthful | T9 | 7.5 |
 | C4 waking at dawn | W1 | 7.5 |
 | C5 cart rolling into the sunset | R1 | 7.5 |
-| **Clips** | | **37.5** |
+| **Clips** | | **30.0** |
 
-### C. Whole film (Higgsfield): 121.5
+### C. Whole film (Higgsfield): budget 121.5, current plan 119.5
 | | Credits |
 |---|---|
-| Spent (A) | 20.0 |
-| Remaining (B) | 101.5 |
-| **Whole-film total** | **121.5** |
-| of which in the film: O1 to O4 8.0 + stills 64.0 + clips 37.5 | 109.5 |
+| Spent (A) | 27.5 |
+| Remaining (B) | 92.0 |
+| **Current plan** | **119.5** (2.0 under the 121.5 budget, because T10c comes free from C1) |
+| of which in the film: O1 to O4 8.0 + C1 7.5 + stills 62.0 + clips 30.0 | 107.5 |
 | of which references and losses: anchors 4.0 + rejected v1 8.0 | 12.0 |
 
 Not in the total: lip sync (deferred, 0); music (licensed first; generating instead would be about 28.3 for 195 s and needs its own quote after the rough cut). No paid retries: a still that misses falls back to a crop or a reused frame, or a new quote.
