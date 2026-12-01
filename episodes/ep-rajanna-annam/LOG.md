@@ -23,3 +23,9 @@
 - Reconciled quote: spent 20.0 (anchors 4, rejected photoreal 8, locked O1 to O4 8); remaining 32 stills 64.0 + 5 clips 37.5 = 101.5; whole film 121.5 before music. Recording about 2,000 ElevenLabs characters.
 - C1 (kling3_0 pro, 5 s, start O1 v2, job f9c38303) = 7.5. Running total 27.5. Check: style held; the knot really loosens (fingers at the knot 0.6 to 1.4 s, string drawn out and dropped 1.5 to 2.4 s), cloth lifted 2.6 s, rice scooped and placed on the leaf by 4.8 s. Minor: the boy turns his back toward the bulls near the end. Last frame saved as stills/T10c-from-C1.png (saves 2).
 - Opening test v3 (scripts/ops/rajanna/opening_v3.py): C1 0.45 to 2.20 s with a 1.2x push, cut before the cover lifts; "బాపూ…" at 0.27 s over the wide, rest of the line from the cut to the boy (1.87 to 4.05 s); O3 0.7 s, O4 0.8 s, old man crop of O1 0.8 s, title 1.2 s. 7.9 s.
+
+## 2 Dec 2026
+- Opening visuals passed. Style (folk illustration, A1) and existing assets LOCKED: A1, A2, O1 to O4 v2, C1. No further opening generation.
+- Opening v3 re-cut: C1 segment 0.45 to 1.65 s of the clip (0 to 1.20 s on screen), cut while his fingers are still at the knot; the boy's take plays whole at its natural pace ("అది" at 1.24 s, right after the cut). 7.2 s.
+- Dream line LOCKED: "రామయ్యా… అన్నం పెట్టినవ్. నీళ్లు తాగించినవ్. పక్కన కూసోని తినిపించినవ్. ఇంకా మొక్కు తీరలేదంటవేంది?" Open pronunciation point removed from the script.
+- Dream-voice test: one take, DMBCRnlWy85W8kQndryY, eleven_v4, [softly] = 107 ElevenLabs credits (15,929 left before it). voice-test/dream-v2-dry.mp3 (8.6 s, five phrases) and dream-v2-echo.mp3 (temporary echo). Not ear-checked by Claude; Karunakar listens before the remaining recording.

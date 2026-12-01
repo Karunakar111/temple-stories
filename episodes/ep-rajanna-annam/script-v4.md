@@ -4,11 +4,10 @@ Story: Karunakar. 16:9 for YouTube, folk illustration style of anchor A1 through
 On screen: the title only. "కల్పిత భక్తి కథ" never appears on any video frame; it opens the Instagram caption and the YouTube description.
 Shot IDs in [brackets]. LOCKED = bought and approved.
 
-## 1. Cold open: under the tree, midday (opening-test-v3.mp4, 7.9 s)
-[C1, 0.45 to 2.20 s of the clip, gentle push] Ramayya, already kneeling by the plain clay pot, draws the jute string loose; the cover stays on. The old man sits hungry under the neem; the boy stands by the yoked bulls.
-S: బాపూ…  (recorded take, 0.27 s)
-[O2 LOCKED, from 1.76 s] S: అది వేములాడ రాజన్నకు గదా!  (same take, 1.87 to 4.05 s)
-[O3 LOCKED, 0.7 s] his fingers stopped on the loosened string. [O4 LOCKED, 0.8 s] brief hesitation. [O1 LOCKED crop, 0.8 s] the hungry old man, the covered pot beside him.
+## 1. Cold open: under the tree, midday (opening-test-v3.mp4, 7.2 s, visuals passed; style and assets LOCKED)
+[C1, 0.45 to 1.65 s of the clip, gentle push, 0 to 1.20 s] Ramayya, already kneeling by the plain clay pot, works the jute knot; it starts to give, the cover stays on. The old man sits hungry under the neem; the boy stands by the yoked bulls.
+S: బాపూ… అది వేములాడ రాజన్నకు గదా!  (recorded take at its natural pace: "బాపూ…" from 0.27 s on the wide, "అది…" from 1.24 s on the boy, ends 3.42 s)
+[O2 LOCKED, 1.20 to 3.64 s] the boy objecting. [O3 LOCKED, 0.7 s] his fingers stopped on the knot. [O4 LOCKED, 0.8 s] brief hesitation. [O1 LOCKED crop, 0.8 s] the hungry old man, the covered pot beside him.
 Title: రాజన్నకు పెట్టిన అన్నం
 N: కొన్ని నెలల ముందు…
 
@@ -52,7 +51,7 @@ R: రాజన్నా… నీకు తెచ్చిన అన్నం �
 ## 9. Night, near the temple: the dream [N1, N2]
 N: ఆ రాత్రి గుడి దగ్గరే కొడుకును పక్కన పడుకోబెట్టుకుని నిద్రపోయాడు. కలలో ఒక గొంతు వినిపించింది.
 O (dream, soft echo; a temple lamp flares in the dark, no figure):
-రామయ్యా… అన్నం పెట్టినవ్. నీళ్లు తాగిపించినవ్. పక్కన కూసోని తినిపిచ్చినవ్. ఇంకా మొక్కు తీరలేదంటవేంది?
+రామయ్యా… అన్నం పెట్టినవ్. నీళ్లు తాగించినవ్. పక్కన కూసోని తినిపించినవ్. ఇంకా మొక్కు తీరలేదంటవేంది?  (LOCKED wording)
 
 ## 10. Waking, dawn [C4 from W1, W2, W3, W4]
 N: రామయ్య ఉలిక్కిపడి లేచాడు.
@@ -82,9 +81,8 @@ Character lines only; narration stays standard Telugu by design. Changes from v3
 | Ramayya, sc. 10 | రా… ఇంటికి పోయేముందు | లే బిడ్డా… ఇంటికి పోయేముందు | he is waking the boy; "రా" alone read as "come" |
 | Boy, sc. 11 | అన్నం తెద్దామా? | అన్నం తీస్కపోదామా? | they take it to Vemulawada; తెచ్చు means bring here |
 | Ramayya, sc. 11 | తెద్దాం రా | తీస్కపోదాం రా | matches the boy |
-Unchanged, read as natural: the boy's opening line (recorded), తిననీకి ఏమన్న ఉన్నదా, ఇడిసిపెట్టి, ఎట్ల పోతం, సల్లగ పోయి రాండ్రి బిడ్డా, తీర్చలేకపోయిన, the dream line, ఇంకెవలన్న, ఉంటరేమో.
-One open point, your call: the dream line mixes తాగిపించినవ్ (your wording) and తినిపిచ్చినవ్. Both are heard in Telangana. Keep as is, or match them (తాగిపిచ్చినవ్ / తినిపిచ్చినవ్).
-Please confirm by ear before recording; you will hear a wrong word faster than I can.
+| Dream voice, sc. 9 | తాగిపించినవ్ … తినిపిచ్చినవ్ | తాగించినవ్ … తినిపించినవ్ | locked by Karunakar |
+Unchanged, read as natural: the boy's opening line (recorded), తిననీకి ఏమన్న ఉన్నదా, ఇడిసిపెట్టి, ఎట్ల పోతం, సల్లగ పోయి రాండ్రి బిడ్డా, తీర్చలేకపోయిన, ఇంకెవలన్న, ఉంటరేమో.
 
 ---
 
@@ -138,7 +136,7 @@ Not in the total: lip sync (deferred, 0); music (licensed first; generating inst
 About 2,000 characters of new lines (1,966 counted) (all narration and dialogue except the boy's recorded opening take). The account had about 15,700 characters left at the last check, reset around 9 Dec.
 
 ## Order of work
-1. You confirm the dialogue by ear (and the one open point).
+1. Karunakar hears the dream-voice test; then the remaining lines are recorded.
 2. Record all lines; measure; fix scene lengths.
 3. Stills in scene batches with a style check against A1 and O1 first; clips after their start frames pass.
 4. Rough cut; licensed music check; then the music quote if needed.
