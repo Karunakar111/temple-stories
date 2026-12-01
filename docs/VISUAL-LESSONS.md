@@ -30,3 +30,5 @@ The daily agent reads this before planning any episode. Each line is a rule that
 19. Searchers follow the screen direction of the person they search for: from behind, moving away along her route. (Medaram)
 20. Background shrines grow their own gods (Sakshi Ganapathi, 30 Nov 2026): any sanctum, niche or doorway in a crowd or road scene came back with an invented, wrongly coloured deity (K02, K04, K10, K11). Prompt "empty dark niche with a lamp" and crop or paint it dark before review; only the iconography-sheet idol may appear.
 21. Vehicles and plaques get readable or fake text (K02 bus "APS RTC", K03 plaque). Check every vehicle and sign at full size; crop them out.
+22. A symbolic count must match the line exactly: "five pieces" shows five detached pieces, never four around an intact object. (Pancharama)
+23. When the narration names real places, show where they are (a simple accurate map, each lit as spoken) before any symbol. Lamps or lights do not tell viewers which temple is which. (Pancharama)

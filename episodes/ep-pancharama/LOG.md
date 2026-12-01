@@ -14,3 +14,11 @@
 - P05 bus: no readable text. P07 small generic gopuram far right, acceptable.
 - P09 linga hangs at chest, not throat; reads fine for "మెడలో".
 - P14 reads as a broken linga plus four pieces (five total).
+
+## 1 Dec 2026
+- Approved: option A (L03, L05 dropped) and the P01 opening clip.
+- Clip P01: kling3_0 pro, 5 s, sound off: 7.5. Running total: 33.5 of 60.
+- Cut v1: 61.2 s film + 3.2 s chant tail = 64.4 s. -14.3 LUFS, TP -1.4. Hook answered at L04, 11.9 s.
+- Added S02b (P05 bus, fit) on L02 so P02 doesn't hold for 8 s.
+- Review 1 (1 Dec): v2, all free. Order L01 -> L04 -> L02 -> L06 (answer starts 6.5 s). Map of the five towns on L02 (Natural Earth 10m; coordinates from Wikipedia infoboxes and the East Godavari district site), each name lit as spoken, no caption over it. F5-wide / F5-close: exactly five detached fragments edited from P14 (scripts/ops/pancharama/fragments.py), replace P14. Opener starts at the lamp lift (P01-clip from 2.8 s, 0.85x, last frame held), title + question on screen through L01. Caption breaks fixed (దండం పెట్టినప్పుడు, మళ్లీ కలవబోయాయట). Full SRT includes every spoken line + chant.
+- v2: 64.3 s, -14.3 LUFS, TP -1.2. Higgsfield total unchanged: 33.5.
