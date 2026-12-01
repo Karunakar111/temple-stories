@@ -101,7 +101,7 @@ if __name__ == '__main__':
                 b['text'] = word + ' ' + b['text']; b['start'] = st[pos]
     full = [dict(p) for p in merged]
     # opener: "పంచారామాలు" + the question stay on screen through all of L01 (sound-off viewers get the hook); no captions under it
-    title_end = round(ends[1] + 0.25, 3)
+    title_end = round(st[lo_of[1] + TXT[1].index('ఈ ఐదు')] - 0.15, 3)   # title block on the first shot only; the question then runs as a caption over the lamps
     # map: the five names are drawn on the map as they are spoken; no caption over it
     map_lo = st[lo_of[2] + TXT[2].index('అమరావతి')] - 0.15
     map_hi = st[lo_of[6] + TXT[6].index('మరి')] - 0.15
