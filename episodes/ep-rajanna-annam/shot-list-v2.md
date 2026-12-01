@@ -6,11 +6,11 @@ Changes from v1:
 2. Feeding is split: one clip of a single readable action (offering one mouthful); water is a separate still.
 3. No bulls bowing: they behave naturally. No supernatural clue before the dream.
 4. No lip sync and no generated music for now. The old man's "సల్లగ పోయి రాండ్రి బిడ్డా" plays as voice-over on his reaction shot. Music is quoted only after the rough cut, after checking licensed music we can already use.
-5. Label: "కల్పిత భక్తి కథ" as a card right after the title, in the end card and in the description.
+5. Label: "కల్పిత భక్తి కథ" at the start of the caption and the YouTube description only. Never on any video frame.
 6. Next stage after anchor approval: only the opening test (below). Then lock the recording and the full quote.
 
 ## Opening test v1 (made 1 Dec, 8 credits; revised beats per review)
-Rules: the boy's line starts within the first second; the reserved pot and the hungry old man share the first frame; Ramayya stops before the cover comes off, so the choice is unresolved at the title; about 9.6 s including title and label; no long silent holds.
+Rules: the boy's line starts within the first second; the reserved pot and the hungry old man share the first frame; Ramayya stops before the cover comes off, so the choice is unresolved at the title; about 8.4 s including the title; no long silent holds.
 | Time | Picture | Audio (temporary) |
 |---|---|---|
 | 0.00 to 1.15 | O1 wide: old man hungry under the neem with an empty leaf, Ramayya kneeling, hand on the clay pot (cover tied), boy at the cart; slow push | "బాపూ…" from 0.27 s, faint breeze |
@@ -18,7 +18,6 @@ Rules: the boy's line starts within the first second; the reserved pot and the h
 | 3.60 to 5.20 | O3 insert: his fingers stopped on the half-loosened knot; push in | breeze only |
 | 5.20 to 7.00 | O4 Ramayya's face, eyes on the old man, undecided | breeze, fades |
 | 7.00 to 8.40 | title card రాజన్నకు పెట్టిన అన్నం | silence |
-| 8.40 to 9.60 | label card కల్పిత భక్తి కథ | silence |
 
 Reuse in the full film: O1 = tree-scene master wide and the start frame of clip C1; O2 = the boy's objection in scene 7 (same take); O3 = the pause insert; O4 = the hesitation close-up.
 Clip C1 (not bought): starts from O1, Ramayya already kneeling with the pot beside him; animate only untying and lifting the cover and serving rice onto the leaf. No lifting, walking or kneeling in the clip.

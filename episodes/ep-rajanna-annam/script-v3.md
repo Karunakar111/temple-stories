@@ -1,6 +1,6 @@
 # రాజన్నకు పెట్టిన అన్నం (short film) script v3.1
 
-Story: Karunakar (story-v2-karunakar.md). Decisions 1 Dec: full film, no compromise; 16:9 for YouTube; all text-to-speech; narration in standard Telugu (Karunakar's voice, JWn8KOVJuYWznmih5YXL); characters speak Telangana dialect; the old man's voice is also the dream voice; God is never shown (voice, lamp light only). Label "కల్పిత భక్తి కథ" on screen right after the title and in the description (not "ఇది ఒక కథ", which does not separate our invention from a traditional Rajanna legend).
+Story: Karunakar (story-v2-karunakar.md). Decisions 1 Dec: full film, no compromise; 16:9 for YouTube; all text-to-speech; narration in standard Telugu (Karunakar's voice, JWn8KOVJuYWznmih5YXL); characters speak Telangana dialect; the old man's voice is also the dream voice; God is never shown (voice, lamp light only). Label "కల్పిత భక్తి కథ" never on screen: only at the start of the Instagram caption and the YouTube description (not "ఇది ఒక కథ", which does not separate our invention from a traditional Rajanna legend).
 Voices: N = narrator, R = Ramayya (farmer, about 40), S = son (about 8), O = old man / dream voice.
 
 ## 1. Cold open: under the tree, midday
@@ -8,7 +8,6 @@ Voices: N = narrator, R = Ramayya (farmer, about 40), S = son (about 8), O = old
 S: బాపూ… అది వేములాడ రాజన్నకు గదా!
 (Ramayya stops, the cover half open. He looks at the pot, then at the old man. Hold on his hesitation. Cut to black.)
 Title: రాజన్నకు పెట్టిన అన్నం
-Card: కల్పిత భక్తి కథ
 N: కొన్ని నెలల ముందు…
 
 ## 2. The village, a late monsoon
@@ -64,4 +63,4 @@ N: తిరుగు ప్రయాణంలో కొడుకు అడి�
 S: బాపూ… వచ్చే పంటకు గూడ రాజన్నకు అన్నం తెద్దామా?
 N: రామయ్య నవ్వాడు.
 R: తెద్దాం రా. ఈసారి దారిల ఇంకెవలన్న ఆకలితోటి ఉంటరేమో… రెండు మూటలు ఎక్కువ కట్టుకుందాం.
-End card: కల్పిత భక్తి కథ.
+End card: title only (no label on screen).

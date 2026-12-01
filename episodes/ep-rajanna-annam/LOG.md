@@ -10,3 +10,6 @@
 - Higgsfield: O1 to O4 (nano_banana_2, 16:9, 2k, refs A1 + A2): fca6ccaf, 2d3ca8e8, add4c459, 9c66e559 = 8.0. Running total 12.0.
 - Self-check: O1 passes (old man, pot, Ramayya and boy in one frame). O2 passes; the bull lies unyoked while O1 shows yoked bulls (minor, 2.4 s shot). O3: the pot came back painted with a zigzag band; painted out in the edit (O3-plainpot.png), slightly soft on close look; round-neck shirt cropped by the push-in. O4 passes; the look reads stern more than torn.
 - Opening test v1: opening-test/opening-test-v1.mp4, 9.6 s, boy's take at 0.27 s, cut to the boy in the pause after "బాపూ". Script: scripts/ops/rajanna/opening_test.py.
+- Review (Karunakar): O1 to O4 are photoreal; the approved anchors are folk illustration. Generation on hold. Cause: my prompts opened "Cinematic realistic film still" and asked for shallow depth of field, which overrode the illustrated references; my self-check compared faces and props but not style. O1 to O4 v1 are not reusable (8 credits lost).
+- Label removed from every frame: "కల్పిత భక్తి కథ" goes only at the start of the caption and the YouTube description. Opening test re-rendered without the label card (8.4 s).
+- Correction quoted, not bought: O1 to O4 v2 in the anchor style, O1 first as a style check (2), then O2 to O4 (6) = 8.

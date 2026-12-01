@@ -1,7 +1,7 @@
-"""Opening test v1 for the short film (16:9, about 9.6 s, temporary audio).
+"""Opening test v1 for the short film (16:9, about 8.4 s, temporary audio).
 
 Beats: O1 wide (boy's line starts at 0.25 s), O2 boy, O3 hands stopped on the knot,
-O4 Ramayya's face, title card, label card. Stills are reused in the full film.
+O4 Ramayya's face, title card (no label on screen). Stills are reused in the full film.
 """
 import subprocess, pathlib
 from PIL import Image, ImageDraw, ImageFont
@@ -27,7 +27,7 @@ SHOTS = [
     ("O4.png", 1.80, (1460, 640, 2200), (1440, 560, 1700)),   # face, slow push
 ]
 TITLE = ("రాజన్నకు పెట్టిన అన్నం", 1.40, 92, FONT)
-LABEL = ("కల్పిత భక్తి కథ", 1.20, 60, FONT_M)
+# The label "కల్పిత భక్తి కథ" is never drawn on video: caption and YouTube description only.
 LINE_AT = 0.25
 
 
@@ -67,7 +67,6 @@ def main():
     for k, (src, secs, a, b) in enumerate(SHOTS):
         parts.append(frames(src, secs, a, b, f"s{k}"))
     parts.append(card(TITLE[0], TITLE[1], TITLE[2], TITLE[3], "title"))
-    parts.append(card(LABEL[0], LABEL[1], LABEL[2], LABEL[3], "label"))
     seq = TMP / "seq"
     seq.mkdir(exist_ok=True)
     for p in seq.glob("*.jpg"):
