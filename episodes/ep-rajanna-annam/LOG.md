@@ -6,3 +6,7 @@
 - Higgsfield: anchors A1 (character line-up, job 35e5b975) and A2 (bullock cart, job b4d61349): 2 x 2 = 4.0. Running total 4.0.
 - A2 self-check: decorative orange border (crop it off), the covered pot came out as clay not brass, and the yard is cluttered with colour powders and spice baskets. Use A2 for the cart and bulls only; no paid retry.
 - On hold until approved: recording, opening test (8 or 15.5), everything else. Music: licensed options first, after the rough cut.
+- Review: A1 and A2 approved; clay pot. Opening test approved at 8 credits.
+- Higgsfield: O1 to O4 (nano_banana_2, 16:9, 2k, refs A1 + A2): fca6ccaf, 2d3ca8e8, add4c459, 9c66e559 = 8.0. Running total 12.0.
+- Self-check: O1 passes (old man, pot, Ramayya and boy in one frame). O2 passes; the bull lies unyoked while O1 shows yoked bulls (minor, 2.4 s shot). O3: the pot came back painted with a zigzag band; painted out in the edit (O3-plainpot.png), slightly soft on close look; round-neck shirt cropped by the push-in. O4 passes; the look reads stern more than torn.
+- Opening test v1: opening-test/opening-test-v1.mp4, 9.6 s, boy's take at 0.27 s, cut to the boy in the pause after "బాపూ". Script: scripts/ops/rajanna/opening_test.py.

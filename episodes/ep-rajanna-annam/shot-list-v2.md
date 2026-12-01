@@ -9,16 +9,19 @@ Changes from v1:
 5. Label: "కల్పిత భక్తి కథ" as a card right after the title, in the end card and in the description.
 6. Next stage after anchor approval: only the opening test (below). Then lock the recording and the full quote.
 
-## Next stage: opening test (8 to 12 s rough sequence, temporary audio)
-| Beat | Picture | Audio (temporary) |
+## Opening test v1 (made 1 Dec, 8 credits; revised beats per review)
+Rules: the boy's line starts within the first second; the reserved pot and the hungry old man share the first frame; Ramayya stops before the cover comes off, so the choice is unresolved at the title; about 9.6 s including title and label; no long silent holds.
+| Time | Picture | Audio (temporary) |
 |---|---|---|
-| 1 (about 3 s) | O1: Ramayya kneeling before the old man, the reserved brass pot in his hands, untying the white cover | ambience only (birds, wind in the tree) |
-| 2 (about 3 s) | O2: the boy standing up by the cart, alarmed | boy's voice-test take: "బాపూ… అది వేములాడ రాజన్నకు గదా!" |
-| 3 (about 3 s) | O3: Ramayya's hands stop, the cover half open, rice visible; push in | silence |
-| 4 (about 2 s) | O4: Ramayya's face, looking from the pot to the old man: hesitation | silence, then cut to black |
-| End | title card, then "కల్పిత భక్తి కథ" | |
+| 0.00 to 1.15 | O1 wide: old man hungry under the neem with an empty leaf, Ramayya kneeling, hand on the clay pot (cover tied), boy at the cart; slow push | "బాపూ…" from 0.27 s, faint breeze |
+| 1.15 to 3.60 | O2 boy at the cart wheel, pointing at his father | "…అది వేములాడ రాజన్నకు గదా!" ends 3.42 s |
+| 3.60 to 5.20 | O3 insert: his fingers stopped on the half-loosened knot; push in | breeze only |
+| 5.20 to 7.00 | O4 Ramayya's face, eyes on the old man, undecided | breeze, fades |
+| 7.00 to 8.40 | title card రాజన్నకు పెట్టిన అన్నం | silence |
+| 8.40 to 9.60 | label card కల్పిత భక్తి కథ | silence |
 
-Quote for the opening test (to approve separately after the anchors pass): 4 stills x 2 = 8 credits, plus one optional clip for beat 1 or 3 (kling3_0 pro, 5 s, 16:9, sound off) = 7.5. Total 8 or 15.5.
+Reuse in the full film: O1 = tree-scene master wide and the start frame of clip C1; O2 = the boy's objection in scene 7 (same take); O3 = the pause insert; O4 = the hesitation close-up.
+Clip C1 (not bought): starts from O1, Ramayya already kneeling with the pot beside him; animate only untying and lifting the cover and serving rice onto the leaf. No lifting, walking or kneeling in the clip.
 
 ## Full film (indicative, re-quoted after the opening test)
 | Item | v1 | v2 |
@@ -27,6 +30,6 @@ Quote for the opening test (to approve separately after the anchors pass): 4 sti
 | Clips | 5 x 7.5 = 37.5 | 5 x 7.5 = 37.5: serving the offering, trembling hands, one mouthful, waking at dawn, cart into sunset |
 | Lip sync | 12.5 | deferred |
 | Music | 28.3 | deferred; licensed music first |
-| Total | about 148 | about 110 before music |
+| Total | about 148 | about 110 before music, including the 8 already spent on O1 to O4; about 102 still to buy |
 
 Scene changes in the tree scene (7): T8 trembling hands (C2); T9 offering one mouthful (C3); T9b new still, Ramayya holding a cup of water to the old man's lips; T10 Ramayya looks back at the reserved pot on the cart; T10b he lifts it, kneels, unties the cover and serves the rice onto a leaf (C1, the main action, also used in the opening); T12 old man's reaction, knowing smile (still, push in) with the line as voice-over; T13 the bulls behave naturally in the background (no separate shot).
