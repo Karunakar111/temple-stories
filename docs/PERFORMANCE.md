@@ -68,3 +68,8 @@ Reading (hypotheses, not causes):
 - Rule to test next: frame 1 shows a human doing the ritual, with visible motion in the first second.
 
 Test note (1 Dec): from Pancharama on, frame 1 and the cover carry a small seasonal line "కార్తీక మాసం ప్రత్యేకం" above the temple title. Sakshi did not. Keep it on Kaleshwaram so reels 2 and 3 match; read any Pancharama lift with that difference in mind. Telugu Karthika Masam 2026 ends 8 Dec.
+
+## Opening A/B (set up 1 Dec, 20:45 IST)
+First 3 s of all ten reels compared: low-skip reels open on a strange action that is itself the question (Komuravelli 29.8%, Srikalahasti 35.6%, Vemulawada 39.7%); high-skip reels open on generic worship (Bonalu 56.5%, Kanipakam 57.6%, Medaram 53.0%, Sakshi 73.3%, Pancharama: opening reported bad by Karunakar, numbers not yet in Metricool).
+Test: the same Pancharama reel with a 3.7 s cold open (arrow strikes the linga, it splits; big text "ఒకే లింగం / ఐదు ముక్కలు ఎలా?"; L06 voiced), posted as an Instagram Trial Reel (non-followers only, not shared to followers automatically) on 2 Dec 6 PM, Metricool post 449578183. Compare 24 h skip rate and average watch with the original Pancharama at the same age. Same story, caption and AI label; the only change is the opening (plus 3.7 s length).
+If the trial also skips above 55%, look at account reach and the AI label before changing openings again.

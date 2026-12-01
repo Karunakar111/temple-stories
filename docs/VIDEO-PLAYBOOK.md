@@ -6,7 +6,8 @@ Budget: Higgsfield hard cap 60 credits per episode. Estimate before every paid c
 
 ## 0. Topic and first frame (current test, see docs/PERFORMANCE.md)
 - Topic: a ritual viewers have done themselves, then the story they don't know. Prefer rituals in season; temple curiosities (a growing Nandi) are reserves, not leads.
-- Held constant during the test: the temple's name as a big title on frame 1, question spoken within 2 s, 6 PM IST, one post a day.
+- First frame (revised 1 Dec, from comparing the first 3 s of all ten reels with their skip rates): frame 1 shows the strange thing the question is about, already moving (a man tying a bull to a post, an elephant pouring water under a spider web, a crowd throwing turmeric). Not generic worship (praying, lighting a lamp, holding a pot, a still idol): those reels lost 53-73% in 3 s. The big text is the question; the temple name sits smaller. Under test: Pancharama Trial Reel with a cold open, 2 Dec.
+- Held constant: question spoken within 2 s, 6 PM IST, one main post a day (a Trial Reel does not count; it goes to non-followers only).
 - Script shape from EP03 (the only pattern with both retention and reach): answer the hook question within 20 s in human terms (what the devotee hopes for), then open a second question that carries the viewer into the legend. Never spend the opening explaining what viewers already know (Bonalu spent 25 s describing a bonam and answered at 1:14).
 - These are hypotheses under test, not proven causes. Change one thing at a time and judge on same-age 24 h and 48 h insights.
 
