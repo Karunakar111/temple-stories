@@ -1,5 +1,7 @@
 # రాజన్నకు పెట్టిన అన్నం: shot list v2 (1 Dec 2026, after review)
 
+**Superseded by script-v4.md for the quote and shot IDs. O1 to O4 v2 LOCKED (1 Dec 2026).**
+
 Approved so far: anchors A1, A2 only (4 credits). Recording, music and every other purchase are on hold.
 Changes from v1:
 1. The main action is the offering: Ramayya lifts the reserved నైవేద్యం pot, unties its cover and serves the new rice to the old man. Walking with a covered pot is gone.

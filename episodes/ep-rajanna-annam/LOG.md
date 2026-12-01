@@ -18,3 +18,6 @@
 - O2 to O4 v2 (refs A1 + O1 v2; jobs 9b30aaf7, 76f993d6, c9470347) = 6.0. Running total 20.0.
 - Check: style matches A1 and O1 on all three. O2: boy turned to screen left toward father and pot, pointing, no bulls. O3: fingers paused on the partly loosened string, cloth still covering the pot, hooked cane and empty leaf at left as in O1. O4: softened brows, eyes to screen left toward the old man, no glare; pot rim bottom left. Minor: O2's curled fingers have an odd nail on one knuckle (invisible at video size); O4 face slightly fuller than A1.
 - Opening test v2: opening-test/opening-test-v2.mp4, 8.4 s, title only, boy's line at 0.27 s, cut to the boy in the pause after "బాపూ", line ends 3.43 s.
+- Karunakar locked O1 to O4 v2. Spend stays 20.0.
+- Script v4 (final): Telangana dialogue check (ఏడికి, తీర్చుకునేతందుకు, అవున్రా, -తోని throughout, address-first prayer line, లే బిడ్డా, తీస్కపోదామా / తీస్కపోదాం); scene 7 order now matches the opening (pot placed, untying, boy objects, hesitation, reply, then C1 serving). Open point for Karunakar: dream line తాగిపించినవ్ vs తినిపిచ్చినవ్.
+- Reconciled quote: spent 20.0 (anchors 4, rejected photoreal 8, locked O1 to O4 8); remaining 32 stills 64.0 + 5 clips 37.5 = 101.5; whole film 121.5 before music. Recording about 2,000 ElevenLabs characters.

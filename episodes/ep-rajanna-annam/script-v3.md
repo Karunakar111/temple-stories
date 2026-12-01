@@ -1,5 +1,7 @@
 # రాజన్నకు పెట్టిన అన్నం (short film) script v3.1
 
+**Superseded by script-v4.md (1 Dec 2026).**
+
 Story: Karunakar (story-v2-karunakar.md). Decisions 1 Dec: full film, no compromise; 16:9 for YouTube; all text-to-speech; narration in standard Telugu (Karunakar's voice, JWn8KOVJuYWznmih5YXL); characters speak Telangana dialect; the old man's voice is also the dream voice; God is never shown (voice, lamp light only). Label "కల్పిత భక్తి కథ" never on screen: only at the start of the Instagram caption and the YouTube description (not "ఇది ఒక కథ", which does not separate our invention from a traditional Rajanna legend).
 Voices: N = narrator, R = Ramayya (farmer, about 40), S = son (about 8), O = old man / dream voice.
 
