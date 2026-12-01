@@ -1,4 +1,4 @@
-"""Opening test v1 for the short film (16:9, about 8.4 s, temporary audio).
+"""Opening test v2 for the short film (16:9, about 8.4 s, temporary audio).
 
 Beats: O1 wide (boy's line starts at 0.25 s), O2 boy, O3 hands stopped on the knot,
 O4 Ramayya's face, title card (no label on screen). Stills are reused in the full film.
@@ -21,10 +21,10 @@ SW, SH = 2752, 1536
 
 # (file, seconds, start box, end box) boxes are (cx, cy, width) in source pixels, 16:9
 SHOTS = [
-    ("O1.png", 1.15, (1376, 768, 2752), (1500, 820, 2500)),   # wide, gentle push toward pot and old man
-    ("O2.png", 2.45, (1700, 760, 2000), (1820, 700, 1800)),   # boy, slight push
-    ("O3-plainpot.png", 1.60, (1350, 900, 1900), (1420, 960, 1450)),  # push in on the stopped knot, below the collar
-    ("O4.png", 1.80, (1460, 640, 2200), (1440, 560, 1700)),   # face, slow push
+    ("O1-v2.png", 1.15, (1376, 768, 2752), (1500, 820, 2500)),  # wide: old man, pot, Ramayya, boy at the yoked bulls
+    ("O2-v2.png", 2.45, (1376, 768, 2752), (1750, 760, 2000)),  # boy objecting, push toward him and his pointing hand
+    ("O3-v2.png", 1.60, (1376, 768, 2752), (1500, 700, 1900)),  # fingers paused on the loosened string
+    ("O4-v2.png", 1.80, (1376, 768, 2752), (1550, 740, 2300)),  # concern and hesitation, pot rim kept in frame
 ]
 TITLE = ("రాజన్నకు పెట్టిన అన్నం", 1.40, 92, FONT)
 # The label "కల్పిత భక్తి కథ" is never drawn on video: caption and YouTube description only.
@@ -80,7 +80,7 @@ def main():
     pic_end = sum(s[1] for s in SHOTS)
     # temporary audio: faint brown-noise breeze under the pictures, boy's take at LINE_AT, silence on the cards
     son = EP / "voice-test/son.mp3"
-    out = OUT / "opening-test-v1.mp4"
+    out = OUT / "opening-test-v2.mp4"
     subprocess.run([
         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
         "-framerate", str(FPS), "-i", str(seq / "%05d.jpg"),
