@@ -1,0 +1,9 @@
+Audio check, Pancharama v3 (1 Dec 2026). Method: final mix transcribed with ElevenLabs Scribe (Telugu, 0.9999 language confidence), compared word by word with the script, word times compared with every caption.
+
+Words: all 85 spoken words present, in order; nothing missing or extra.
+Differences (spelling or sandhi only, same sound): చాలామంది/చాలా మంది, సంబంధమేంటి/సంబంధం ఏంటి, అయ్యింది/అయింది, ముక్కలైంది/ముక్కలయింది, ప్రతిష్ఠించారని/ప్రతిష్టించారని, ఎవరూ/ఎవ్వరూ (stressed).
+Ear check needed (possible slips):
+- 8.8 s "శివలింగాలూ" transcribed with a short final u (శివలింగాలు).
+- 39.0 s "కలవబోయాయట" transcribed as "కలవపోయాయట" (బ heard as ప).
+Sync: burned captions appear 0.03 to 0.32 s before their first word (median 0.10 s); SRT cues 0.03 to 0.38 s before (median 0.10 s). No caption starts after its word.
+Chant: "ఓం నమః శివాయ" at 55.6 to 57.1 s; SRT cue 55.95 to 58.75 s.
