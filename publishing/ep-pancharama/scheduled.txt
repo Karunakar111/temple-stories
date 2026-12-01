@@ -1,0 +1,8 @@
+EP Pancharama: scheduled in Metricool (brand "Gudi Kathalu", 6873980) on 1 Dec 2026, 12:48 IST (approved by Karunakar: "Lets schedule it.").
+Release: Tue 1 Dec 2026, 6:00 PM IST, autoPublish on.
+1. Instagram @gudikathalu: Reel, showReelOnFeed true, isAiGenerated true, custom cover (cover-1080x1920.jpg, hook frame with the Karthika line). Metricool post 448951857. Caption = instagram-caption.txt.
+2. YouTube Gudi Kathalu: Short, Public, madeForKids false, isAiGeneratedContent true, category TRAVEL_EVENTS. Metricool post 448951875. Title, description and tags from youtube-description.txt.
+Video: pancharama-yatra.mp4, 58.8 s, 26,912,375 bytes, sha256 1245949f72462ec5; public copy matched by content-length before scheduling. Release check ok. Audio check: audio-check.txt (two words flagged for an ear check; scheduled on Karunakar's go).
+Verified with getScheduledPosts: both PENDING for 18:00 IST.
+Karthika test reel 2 of 3 (first with the "కార్తీక మాసం ప్రత్యేకం" line): log 24 h (2 Dec, 6 PM) and 48 h insights in docs/PERFORMANCE.md.
+Higgsfield total for the episode: 41.0 credits.
