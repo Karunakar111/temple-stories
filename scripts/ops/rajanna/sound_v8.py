@@ -178,6 +178,13 @@ flute(THEME, c1 + 0.6, 0.05)
 # recalled in the dream
 drone(d0 - 0.5, d0 + 10.0, 0.93, 1.0); level(d0 - 0.5, d0 + 1, 0, 0.45); level(d0 + 1, d0 + 9.2, 0.45, 0.45); level(d0 + 9.2, d0 + 10.0, 0.45, 0)
 flute(THEME, d0 + 1.1, 0.035)
+# recognition: a gentle lift that starts after the first "రాజన్నా" (never over it), the feeding theme recalled softly
+r5a, r5b = T["R05"]
+drone(T["recog"][0], r5b + 3.5, 0.93, 1.0)
+level(T["recog"][0], r5a + 0.95, 0.0, 0.15)        # barely there under his reaction
+level(r5a + 0.95, r5b + 0.4, 0.15, 0.45)           # lifts between the two calls and after
+level(r5b + 0.4, r5b + 3.5, 0.45, 0.0)             # gone as the morning narration settles
+flute(THEME, r5b + 0.15, 0.03)
 # gentle under the feeding of the two
 drone(T["feed2"][0] - 0.5, T["feed2"][1] + 0.5, 0.93, 1.0); level(T["feed2"][0] - 0.5, T["feed2"][0] + 0.5, 0, 0.4); level(T["feed2"][0] + 0.5, T["feed2"][1], 0.4, 0.4); level(T["feed2"][1], T["feed2"][1] + 0.5, 0.4, 0)
 # resolved on the way home

@@ -96,7 +96,7 @@ SEQ = [
  ("hold", "wake", 0.0),
  ("say", "NI", "NI", 0, None, 0.00),
  ("hold", "recog", 1.40),                        # brief pause 2: the revelation
- ("say", "R05", "R05-joyful-trim", 0, 3.06, 0.00),
+ ("say", "R05", "R05", 0, None, 0.00),
  ("hold", "tears", 0.20),
  ("say", "NJ", "NJ", 0, None, 0.20),
  ("say", "R06", "R06", 0, None, 0.30),
