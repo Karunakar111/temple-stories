@@ -108,3 +108,4 @@
 - Not published or scheduled. Pending Karunakar: Instagram music and format. Higgsfield 213.5.
 - Instagram 9:16 version (release/rajanna-annam-instagram-9x16.mp4): film over blurred fill, Telugu captions burned below (PIL/RAQM; libass mis-shaped Telugu, lesson 29), captions held off during the opening title, in-house music for boost safety. Cover from the thumbnail.
 - Scheduled in Metricool for today 7:30 PM IST: YouTube 450929983, Instagram Reel 450930377 (details publishing/ep-rajanna-annam/scheduled.txt). Thumbnail and .srt need uploading in YouTube Studio after it goes live.
+- Instagram switched to a full-bleed vertical version (Karunakar: the 16:9 picture looks small). vertical_v9.py reframes each of the 60 shots to 9:16 (centre or slow pan chosen from a contact sheet; the recognition pans from the old man's remembered face to Ramayya), rebuilds both titles for the tall frame, captions in the lower third. Metricool post 450960297, still 7:30 PM IST.
