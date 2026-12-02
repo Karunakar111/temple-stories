@@ -136,7 +136,7 @@ Not in the total: lip sync (deferred, 0); music (licensed first; generating inst
 About 2,000 characters of new lines (1,966 counted) (all narration and dialogue except the boy's recorded opening take). The account had about 15,700 characters left at the last check, reset around 9 Dec.
 
 ## Order of work
-1. Karunakar hears the dream-voice test; then the remaining lines are recorded.
+1. Done 2 Dec: dream take approved; remaining lines recorded once each (recording/); scene lengths set from the measured audio (timing-v1.md).
 2. Record all lines; measure; fix scene lengths.
 3. Stills in scene batches with a style check against A1 and O1 first; clips after their start frames pass.
 4. Rough cut; licensed music check; then the music quote if needed.
