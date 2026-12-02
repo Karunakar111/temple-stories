@@ -83,3 +83,9 @@
 - E3c rejected. E3-palms-detail (crop of E3, joined palms, doorway and carved door frame excluded) after E3b; E3b returns for the prayer.
 - R05 joyful take: true silence only at 0.00-0.01 and from 3.06 s (the 0.01-0.15 sound is an in-breath, kept). Complete speech 3.06 s, so its lip sync needs 4 billed seconds = 10. Not bought.
 - v7 2:58.
+
+## 2 Dec, v8 (v7 story and visuals locked; Higgsfield 213.5)
+- Opening title now over the approved EP03 S06 temple-tank illustration (16:9 crop) for its 2.8 s, then V1-fix as before; no added time.
+- Recognition uses the joyful take (R05-joyful-trim, 3.06 s, true silence only removed); the cut grows 0.4 s to 2:59. Call sits about 2 dB above the narration in the mix, -16.6 LUFS overall.
+- Section for listening: rough-cut/section-prayer-dream-recognition-v8.mp4 (32.9 s, in-house placeholder music).
+- Music comparison blocked: the shortlisted Audio Library files are not in the workspace. The desktop bridge is offline, so files downloaded in Chrome land on Karunakar's computer where I cannot read them. Needs the three MP3s attached (or the desktop app connected with the Downloads folder). One Download click on "Lotus Pond" in Studio may have saved a copy to his Downloads.
