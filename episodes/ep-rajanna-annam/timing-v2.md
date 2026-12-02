@@ -76,7 +76,10 @@ The machine transcript matches the script word for word. Film time = NE start 67
 |   77.05 |  9.20 | 3.52 | రామయ్య దగ్గర కూర్చున్నాడు | C3  from T9: sits close; the mouthful lands on కొద్దికొద్దిగా 11.00 |
 |   80.57 | 12.72 | 1.57 | నీళ్లు తాగించాడు | T9b water |
 |   82.14 | 14.29 | 4.11 | అన్నం అయిపోయినా | T5  reused: still hungry |
-|   86.25 | 18.40 | 7.24 | రామయ్య బండివైపు చూశాడు | T10 looks toward the reserved pot on the cart; push in on మిగిలింది… పాత్ర 20.56; he thinks on ఆలోచించి |
+|   86.25 | 18.40 | 4.36 | రామయ్య బండివైపు చూశాడు | T10p insert (crop of T4): the reserved pot alone on the cart, his shoulder in the corner, held through మిగిలింది… పాత్ర |
+|   90.61 | 22.76 | 2.88 | కొద్దిసేపు ఆలోచించి | T10 he turns back to the hungry old man and decides |
 |   93.49 | 25.64 | 0.85 | ఆయన ముందు పెట్టాడు | O1  reused (locked): the pot set before the old man |
 
 C2 starts on ముసలాయన at 3.12 so its trembling falls on వణికాయి (about 2.6 s into the clip); C3 starts on రామయ్య దగ్గర at 9.20 so the mouthful lands on కొద్దికొద్దిగా (about 1.8 s in). These timings go into the C2 and C3 clip prompts.
+
+Change after the stills: T10 came back with Ramayya looking at the old man, not the cart, so the look toward the pot is carried by a point-of-view insert of the pot on the cart (cropped from T4), and T10 moves to ఆలోచించి where looking at the old man is right.
