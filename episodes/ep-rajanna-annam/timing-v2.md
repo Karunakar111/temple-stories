@@ -83,3 +83,9 @@ The machine transcript matches the script word for word. Film time = NE start 67
 C2 starts on ముసలాయన at 3.12 so its trembling falls on వణికాయి (about 2.6 s into the clip); C3 starts on రామయ్య దగ్గర at 9.20 so the mouthful lands on కొద్దికొద్దిగా (about 1.8 s in). These timings go into the C2 and C3 clip prompts.
 
 Change after the stills: T10 came back with Ramayya looking at the old man, not the cart, so the look toward the pot is carried by a point-of-view insert of the pot on the cart (cropped from T4), and T10 moves to ఆలోచించి where looking at the old man is right.
+
+## Clip and fix decisions (2 Dec, after the clips)
+- Scene 8 order: E1-fix (arrival, travellers and the lit entrance, no tower) / E2-fix (the empty pot) / E1-push on గుడిలో (heading into the lit entrance: direction toward the sanctum) / E3 slot: BLOCKED, see LOG.
+- Scene 10: W2-fix (praying, tower cropped off). C4 from N1-dawn, used from 2.8 s of the clip so his head lifts on ఉలిక్కిపడి; then W1 (sitting up awake) for 1.0 s.
+- Scene 7: C2 0 to 5.0 s from NE 3.12, last frame held to 9.20; C3 0 to 3.52 s from NE 9.20 (mouthful at about 1.8 s, on కొద్దికొద్దిగా).
+- Scene 11: C5 0 to 3.5 s only, played at 0.7x to fill the 5 s hold (after 3.5 s the bulls walk out of frame).
