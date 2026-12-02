@@ -116,7 +116,9 @@ CUES = [
  (at("S00", 1.18), "still", "O2-v2", {}),
  (T["pause"][0], "still", "O4-v2", {"zoom": 1.05}),
  (T["oldman"][0], "still", "O1-v2", {"crop": (860, 880, 1350), "zoom": 1.04}),
- (at("R02"), "clip", "ACT-B-reply.mp4", {"in": 0.0, "out": 6.0}),          # acting shot B2 (Ramayya alone), lip-synced
+ (at("R02"), "clip", "ACT-B-reply.mp4", {"in": 0.0, "out": 2.8}),          # acting shot B2 (locked), lip-synced
+ (at("R02", 2.8), "still", "T10d", {"crop": (2200, 600, 720), "zoom": 1.03}),  # cutaway: the boy listening (covers B2's camera-facing moment)
+ (at("R02", 3.8), "clip", "ACT-B-reply.mp4", {"in": 3.8, "out": 6.0}),      # back to B2 in sync
  (T["serve"][0], "clip", "C1.mp4", {"in": 0.0, "out": 5.04}),
  (T["boy"][0], "still", "T10d", {"crop": (2190, 700, 950), "zoom": 1.04}),
  (at("NF") - 0.3, "still", "T11", {}),
@@ -183,18 +185,19 @@ YY, XX = np.mgrid[0:H, 0:W]
 def window_mask(cx, cy, rx, ry, feather):
     r = np.sqrt(((XX - cx) / rx) ** 2 + ((YY - cy) / ry) ** 2)
     return np.clip((1 - r) / feather, 0, 1)
-WINS = {"dream": (0.60, 0.36), "recog": (0.27, 0.34)}   # window centres: above the sleeper; empty wall left of the waking man
-MASKS = {k: window_mask(W * x, H * y, W * 0.30, H * 0.33, 0.35) for k, (x, y) in WINS.items()}   # soft ovals, no border
+WINS = {"dream": (0.61, 0.36), "recog": (0.27, 0.34)}   # window centres: above the sleeper; empty wall left of the waking man
+SIZE = {"dream": (0.34, 0.37, 0.30), "recog": (0.30, 0.33, 0.35)}         # rx, ry, feather: dream window enlarged
+MASKS = {k: window_mask(W * x, H * y, W * SIZE[k][0], H * SIZE[k][1], SIZE[k][2]) for k, (x, y) in WINS.items()}   # soft ovals, no border
 def memory_look(im):
     im = ImageEnhance.Color(im).enhance(0.75); im = ImageEnhance.Brightness(im).enhance(1.06)
     warm = Image.new("RGB", im.size, (255, 214, 160)); return Image.blend(im, warm, 0.12)
 def composite(base, mem, alpha, where="dream"):
     if mem is None or alpha <= 0: return base
-    rx, ry = int(W * 0.62), int(H * 0.68)
+    rx, ry = (int(W * 0.70), int(H * 0.76)) if where == "dream" else (int(W * 0.62), int(H * 0.68))
     m = memory_look(mem.resize((rx, ry), Image.BILINEAR))
     cx, cy = WINS[where]
     canvas = Image.new("RGB", (W, H)); canvas.paste(m, (int(W * cx - rx / 2), int(H * cy - ry / 2)))
-    a = (MASKS[where] * alpha * 0.92)[..., None]
+    a = (MASKS[where] * alpha * (0.97 if where == "dream" else 0.92))[..., None]   # dream memories more opaque
     out = np.asarray(base, np.float32) * (1 - a) + np.asarray(canvas, np.float32) * a
     return Image.fromarray(out.astype(np.uint8))
 
