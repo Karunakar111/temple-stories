@@ -99,3 +99,10 @@
 ## 2 Dec, v9 music (Karunakar: "you decide")
 - Chosen: "In Eternity We'll Meet" (Aakash Gandhi, YouTube Audio Library licence, no attribution). Basis, not by ear: library tags (ambient, bright, bansuri, not "dramatic"); warmest tone of the three (spectral centroid 1476 Hz vs 1833 Lotus Pond, 2092 River Ganga); slowest pulse (about 41 bpm vs a 136 bpm pulse in River Ganga); bright rather than sad fits the luminous dream and gratitude brief. Lotus Pond is tagged "dramatic"; River Ganga's faster pulse suits a journey more than the prayer.
 - sound_v9.py: the in-house placeholder is replaced by the track on the same v8 level plan; the track only advances while music plays, so each passage continues it (132.7 s of its 140.6 s used; its natural close falls on the way home). Level-ridden; overall music level matched to v8. Recognition: soft under his reaction, lift after the first whispered "రాజన్నా", dip relaxes under the morning line. Picture, narration, dialogue and timing identical to v8 (same frames). -16.7 LUFS, peak -1.4 dBFS. 2:58. Higgsfield 213.5.
+
+## 2 Dec, v9 approved; release files (episodes/ep-rajanna-annam/release/)
+- rajanna-annam-master-1080p.mp4: 1920x1080 25 fps, H.264 CRF 16, AAC 256k stereo, 2:58, -16.7 LUFS (from the v9 frames and mix).
+- rajanna-annam-telugu.srt: 58 cues from the locked script, timed to the takes (scripts/ops/rajanna/make_srt.py); voice directions dropped; the tree-scene repeat shows only "అది వేములాడ రాజన్నకు గదా!".
+- rajanna-annam-thumbnail.jpg: 1280x720 from T9 (the offered mouthful), one text element (the title), clear of faces.
+- METADATA.md: YouTube title, description (opens with కల్పిత భక్తి కథ; notes the title temple is a symbolic illustration; optional music credit), tags, Instagram caption.
+- Not published or scheduled. Pending Karunakar: Instagram music and format. Higgsfield 213.5.
