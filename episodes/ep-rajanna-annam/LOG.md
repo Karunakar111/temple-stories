@@ -112,3 +112,4 @@
 - Karunakar rejected the full-bleed vertical reframe (loses the important parts). Instagram reverted to plain 16:9 (rajanna-annam-instagram-16x9.mp4, in-house music, no burned captions, thumbnail as cover). Metricool post 450970306, 7:30 PM IST. Lesson: for this film, the 16:9 composition is the film; do not reframe to 9:16.
 - Instagram final: the 9:16 blurred-fill version with subtitles below the picture (rajanna-annam-instagram-9x16.mp4) and the 9:16 title cover. Metricool post 450978325, 7:30 PM IST.
 - Instagram final: rotated layout (16:9 film turned 90 degrees to fill the 9:16 frame, subtitles in frame), chosen by Karunakar from 35 s previews (rotated vs black bars). scripts/ops/rajanna/rotated_preview.py. Metricool post 450989157, 7:30 PM IST.
+- PUBLISHED 2 Dec: YouTube KXODDK65q6c, Instagram reel DgcubnJxalc. YouTube thumbnail and subtitles pending (Chrome extension not reachable).
