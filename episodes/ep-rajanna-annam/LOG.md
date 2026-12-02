@@ -113,3 +113,4 @@
 - Instagram final: the 9:16 blurred-fill version with subtitles below the picture (rajanna-annam-instagram-9x16.mp4) and the 9:16 title cover. Metricool post 450978325, 7:30 PM IST.
 - Instagram final: rotated layout (16:9 film turned 90 degrees to fill the 9:16 frame, subtitles in frame), chosen by Karunakar from 35 s previews (rotated vs black bars). scripts/ops/rajanna/rotated_preview.py. Metricool post 450989157, 7:30 PM IST.
 - PUBLISHED 2 Dec: YouTube KXODDK65q6c, Instagram reel DgcubnJxalc. YouTube thumbnail and subtitles pending (Chrome extension not reachable).
+- YouTube: Telugu subtitles published from our .srt; custom thumbnail still to upload by hand (Studio ignored the automated file input).
