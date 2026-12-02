@@ -38,3 +38,4 @@ The daily agent reads this before planning any episode. Each line is a rule that
 
 27. "Seen from behind, palms joined" makes the image model draw the joined hands on the person's back (Rajanna E3c). Joined palms can't show from directly behind: ask for a three-quarter rear or profile view so the hands are visible in front of the chest.
 28. Naming an off-screen character in a lip-sync prompt ("answers the old man off-screen left") makes the video model draw that character into the frame edge, with a moving mouth (Rajanna R03). Describe only the speaker and his eyeline direction; never name who is off-screen.
+29. This workspace's ffmpeg/libass draws Telugu without conjunct shaping (ప్ర came out as వ్ర with a visible virama; Rajanna Instagram captions). Never burn Telugu text with the subtitles/ass filter: render each caption with PIL using layout_engine=RAQM and overlay the PNGs. Check one conjunct-heavy caption by eye before export.

@@ -106,3 +106,5 @@
 - rajanna-annam-thumbnail.jpg: 1280x720 from T9 (the offered mouthful), one text element (the title), clear of faces.
 - METADATA.md: YouTube title, description (opens with కల్పిత భక్తి కథ; notes the title temple is a symbolic illustration; optional music credit), tags, Instagram caption.
 - Not published or scheduled. Pending Karunakar: Instagram music and format. Higgsfield 213.5.
+- Instagram 9:16 version (release/rajanna-annam-instagram-9x16.mp4): film over blurred fill, Telugu captions burned below (PIL/RAQM; libass mis-shaped Telugu, lesson 29), captions held off during the opening title, in-house music for boost safety. Cover from the thumbnail.
+- Scheduled in Metricool for today 7:30 PM IST: YouTube 450929983, Instagram Reel 450930377 (details publishing/ep-rajanna-annam/scheduled.txt). Thumbnail and .srt need uploading in YouTube Studio after it goes live.

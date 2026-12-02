@@ -27,11 +27,8 @@ rajanna-annam-telugu.srt: Telugu (upload in YouTube Studio > Subtitles; burned-i
 
 రాజన్నకు తెచ్చిన నైవేద్యం దారిలో ఆకలితో ఉన్న ఓ ముసలాయనకు పెట్టేశాడు రామయ్య. మొక్కు తీరినట్టేనా? 🙏
 
-పూర్తి కథ YouTube లో: గుడి కథలు
-
 #గుడికథలు #వేములవాడ #రాజన్న #భక్తికథ #తెలుగుకథలు #GudiKathalu
 
-## Before posting (Karunakar's decisions)
-- Instagram music: the Audio Library licence names no restriction to YouTube but does not mention Instagram either. Unconfirmed.
-- Instagram format: the film is 16:9; post as is, or make a 9:16 cut.
-- Publishing and scheduling: separate approvals; nothing published or scheduled.
+## Posting
+- Scheduled in Metricool for 2 Dec 2026, 7:30 PM IST (see publishing/ep-rajanna-annam/scheduled.txt).
+- Instagram uses the 9:16 version with our own in-house music (safe to boost); YouTube uses the master with the Audio Library track.
