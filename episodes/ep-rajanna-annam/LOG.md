@@ -54,3 +54,11 @@
 - B2 and C locked. Review cut v3 (rough-cut/rajanna-rough-cut-v3.mp4): full R02 line kept; cutaway to the boy listening (T10d crop) from 2.8 to 3.8 s of the line covers B2's camera-facing moment, then B2 resumes in sync; dream window enlarged (rx 0.34W, ry 0.37H, memory image 0.70W x 0.76H) and more opaque (0.97). No paid generation. Higgsfield total 144.0. Notes: rough-cut/REVIEW-v3.md.
 - Tighter comparison cut v4 (scripts/ops/rajanna/rough_cut_v4.py, sound_v4.py): redundant narration dropped, actions under the words, no default scene gaps, dissolves only for time passing and the dream, three deliberate pauses, shortened repeat objection, shorter ending. 2:25 (from 3:39), -16.9 LUFS. Notes: rough-cut/REVIEW-v4.md. v3 kept for comparison.
 - Rough cut v5 (scripts/ops/rajanna/rough_cut_v5.py, sound_v5.py): v4's narration removals undone; full v3 story and narration; continuous pacing (gaps 0 to 0.35 s, holds removed, 0.3 s dissolves for time only); narration pauses over 0.32 s tightened to 0.30 s in recording/tight/ (dialogue untouched); title over V1 instead of a black card (EP03 has no verified exterior; its S03 is a 9:16 courtyard); two pauses only (objection 1.6 s, revelation 1.4 s). 2:58, -17 LUFS. Speed comparison: rough-cut/narration-speed-compare.mp3 (1.00x vs 1.08x). Notes: rough-cut/REVIEW-v5.md.
+
+## v6 (2026-12-02)
+- Feeding sentence stays on W4 to its end; R1 enters at the return line.
+- T11-empty (rice painted off the leaf) before and during ఏడికి పోతున్నరు.
+- End title over moving C5 cart, in the sky; picture fades in the last 0.4 s. No black card.
+- EP03 S06 tank crop saved as title candidate; not used.
+- No joined-palms frame exists (E3 joined but backs to sanctum; E3b hands raised). E3c quoted.
+- Quote: rough-cut/QUOTE-v6-paid-fixes.md. Music: rough-cut/MUSIC-SHORTLIST-v6.md.
