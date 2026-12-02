@@ -73,3 +73,13 @@
 - ACT-R03 Ramayya (5 s, crop of T11-empty; job dc22a2d4) = 12.5. Fault: an invented old man's head enters the left edge from 0.7 s with a moving mouth; his head touches Ramayya's, so no clean crop. Not used, no retry. Lesson 28.
 - Ending crops from R1 (boy alone, Ramayya alone) sent for approval; S01 and R07 held.
 - Higgsfield total 178.5 (144 + 10 + 2 + 10 + 12.5). Cut v7 2:58.
+
+## 2 Dec, remaining 35-credit batch (one shot at a time; prompts name only the visible speaker)
+- ACT-S01 boy (5 s, start S01-boy-R1crop, audio S01; job 0c23b17b) = 12.5. Passes: style, face, lips; the background slides as the cart moves (hut drifts out, sun appears). In v7.
+- ACT-R07 Ramayya (7 s, start R07-ramayya-R1crop, audio R07; job 28a102b7) = 17.5. Passes: only him in frame, looks down-right toward the boy, smiles. In v7 (last 0.9 s of the line runs over C5).
+- ACT-O02 old man (2 s, crop of T11-empty, audio padded to 2.1 s with trailing silence; job 614afb53) = 5. Passes; ends on a smile. In v7.
+- Batch total 67.5 exactly (10 + 10 + 12.5 + 12.5 + 17.5 + 5; failed O02 refunded; R03 12.5 counted separately). Higgsfield total 213.5.
+- R03 answer audio uninterrupted over the old man listening (O02 clip's last frame) then T11-empty-leaf (empty leaf and pot, his rice-flecked hand cropped out).
+- E3c rejected. E3-palms-detail (crop of E3, joined palms, doorway and carved door frame excluded) after E3b; E3b returns for the prayer.
+- R05 joyful take: true silence only at 0.00-0.01 and from 3.06 s (the 0.01-0.15 sound is an in-breath, kept). Complete speech 3.06 s, so its lip sync needs 4 billed seconds = 10. Not bought.
+- v7 2:58.

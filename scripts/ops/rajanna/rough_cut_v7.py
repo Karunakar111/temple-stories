@@ -158,13 +158,18 @@ CUES = [
  (sa("R02") + 4.90, "clip", "C1.mp4", {"in": 1.2, "out": 5.04}),           # starts under his last word
  (st("boy"), "still", "T10d", {"crop": (2190, 700, 950), "zoom": 1.04}),
  (sa("NF") - 0.05, "still", "T11", {}),                                     # he eats (rice in his hand)
- (sa("O02") - 0.35, "still", "T11-empty", {"zoom": 1.04}),                  # finished: empty leaf before ఏడికి పోతున్నరు
+ (sa("O02") - 1.10, "still", "T11-empty", {"zoom": 1.04}),                  # finished: empty leaf before ఏడికి పోతున్నరు
+ (sa("O02"), "clip", "ACT-O02-oldman.mp4", {"in": 0.0, "out": 2.0}),         # his question, lip sync (crop of T11-empty)
+ (sa("R03"), "clip", "ACT-O02-oldman.mp4", {"in": 1.92, "out": 2.0}),        # R03 audio runs on: the old man listening (held last frame, smiling)
+ (sa("R03") + 2.10, "still", "T11-empty-leaf", {"zoom": 1.05}),             # then the empty leaf and empty pot
  (st("smile"), "still", "T12", {"zoom": 1.0001}),
  (sa("O03"), "clip", "ACT-C-blessing.mp4", {"in": 0.0, "out": 3.0}),
  (sa("NG") - 0.05, "still", "E1-fix", {"dis": 0.3}),
  (at("NG", 3.85), "still", "E2-fix", {}),
  (at("NG", 8.10), "still", "E1-push", {"zoom": 1.15}),
- (at("NG", 8.75), "still", "E3b", {}),
+ (at("NG", 8.60), "still", "E3b", {}),                                       # facing the lit sanctum (established first)
+ (at("NG", 9.50), "still", "E3-palms-detail", {"zoom": 1.04}),               # tight: palms joined (from E3, doorway and door frame excluded)
+(sa("R04") + 1.20, "still", "E3b", {"zoom": 1.08}),                        # back to the wide for the rest of the prayer
  (sa("NH") - 0.05, "still", "N1", {"dis": 0.3}),
  (at("NH", 6.54), "still", "N2", {"zoom": 1.10}),
  (sa("DREAM") - 0.10, "dream", "N1", {"dis": 0.3}),
@@ -174,7 +179,9 @@ CUES = [
  (sa("NJ") - 0.05, "still", "W3", {}),
  (sa("NK1") - 0.05, "still", "W4", {"zoom": 1.10}),
  (at("NK2", 4.96) - 0.05, "still", "R1", {"dis": 0.3}),
- (sa("NL") - 0.05, "still", "R2-fix", {}),
+ (sa("S01"), "clip", "ACT-S01-boy.mp4", {"in": 0.0, "out": 5.0}),             # boy's question, lip sync (R1 crop)
+ (sa("NL") - 0.05, "still", "R07-ramayya-R1crop", {"zoom": 1.0}),          # same light; holds into his reply
+ (sa("R07"), "clip", "ACT-R07-ramayya.mp4", {"in": 0.0, "out": 7.0}),         # his reply, lip sync (R1 crop)
  (st("home") - 0.60, "clip", "C5.mp4", {"in": 0.0, "out": 2.6}),
  (st("title"), "endtitle", "C5.mp4", {}),                                   # title over the cart at sunset, no black
 ]
