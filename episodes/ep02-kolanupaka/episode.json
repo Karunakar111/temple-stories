@@ -12,5 +12,6 @@
     "imported_from": "source-docs/Gudi_Kathalu_EP02-06_Production_Book.md",
     "book_sha256": "f36e18877a9d44061260b481cb9492de60f67a3c0cedbdd20b785db9bae1a828"
   },
-  "status": "draft: awaiting editorial approval"
+  "status": "draft: awaiting editorial approval",
+  "brief_gate": "pre-gate"
 }

@@ -31,7 +31,7 @@ Hypotheses, not causes (several changed together, so none is isolated): topic ou
 
 ## Test from 1 Dec 2026
 
-Keep constant: big temple-name title on frame 1, 6 PM IST (a test slot, not a proven best time), one post a day.
+Keep constant (superseded 2 Dec: on frame 1 the question is big and the place small, see SERIES_FORMAT): big temple-name title on frame 1, 6 PM IST (a test slot, not a proven best time), one post a day.
 Vary: the topic, always a ritual viewers have done themselves, then the story they don't know.
 Order: 1 Srisailam Sakshi Ganapathi, 2 Pancharama yatra, 3 Kaleshwaram. Reserves: Keesaragutta, Yaganti. Decide further productions after these three.
 Log at 24 h and 48 h: views, early retention (skip rate / 3 s hold), average watch time as a share of length, shares per reach, follows per reach.
@@ -73,3 +73,9 @@ Test note (1 Dec): from Pancharama on, frame 1 and the cover carry a small seaso
 First 3 s of all ten reels compared: low-skip reels open on a strange action that is itself the question (Komuravelli 29.8%, Srikalahasti 35.6%, Vemulawada 39.7%); high-skip reels open on generic worship (Bonalu 56.5%, Kanipakam 57.6%, Medaram 53.0%, Sakshi 73.3%, Pancharama: opening reported bad by Karunakar, numbers not yet in Metricool).
 Test: the same Pancharama reel with a 3.7 s cold open (arrow strikes the linga, it splits; big text "ఒకే లింగం / ఐదు ముక్కలు ఎలా?"; L06 voiced), posted as an Instagram Trial Reel (non-followers only, not shared to followers automatically) on 2 Dec 6 PM, Metricool post 449578183. Compare 24 h skip rate and average watch with the original Pancharama at the same age. Same story, caption and AI label; the only change is the opening (plus 3.7 s length).
 If the trial also skips above 55%, look at account reach and the AI label before changing openings again.
+
+## Read schedule from 2 Dec 2026 (pipeline stage 12)
+Every reel is read at 24 h, 48 h and 7 days. Each read goes into the episode's learning card (`episodes/<ep>/RESULTS.md`, template in docs/AUDIENCE-LESSONS.md) and a row here. Added columns: saves per reach, 7 day read, YouTube views, average view %, subscribers gained (YouTube Studio in Chrome when Metricool lacks them). First reads due: Rajanna (posted 2 Dec 7:30 PM) on 3 Dec 7:30 PM, and the Pancharama Trial Reel against the original at the same age.
+
+| Reel | Age | Views | Reach | Skip 3 s | Avg watch / length | Shares / reach | Saves / reach | Follows / reach | YT views | YT avg view % | YT subs |
+|---|---|---|---|---|---|---|---|---|---|---|---|

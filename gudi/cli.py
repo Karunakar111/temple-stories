@@ -205,6 +205,11 @@ def cmd_approve(a):
     if not a.i_have_reviewed:
         raise SystemExit("approval needs --i-have-reviewed (script text, reference board and shot list)")
     ep = Episode(a.episode)
+    from .brief import problems as brief_problems
+
+    gate = brief_problems(ep.dir)
+    if gate:
+        raise SystemExit("Gate A first: " + "; ".join(gate))
     caps = {}
     for c in a.cap or []:
         k, v = c.split("=", 1)
@@ -222,6 +227,32 @@ def cmd_approve(a):
     (ep.dir / "approval.json").write_text(json.dumps(rec, indent=2) + "\n", encoding="utf-8")
     print(f"approved {ep.slug}: script {rec['script_sha256'][:12]}, look {rec['look_sha256'][:12]}, caps {caps}")
     return 0
+
+
+def cmd_brief(a):
+    from . import brief
+
+    d = paths.EPISODES / a.episode
+    if a.action == "new":
+        print(f"wrote {brief.new(d, a.title)}; put the muted opening mock-up in {d / 'opening-mockup'}/")
+        return 0
+    if a.action == "check":
+        block, warn = brief.check(d)
+        for w in warn:
+            print(f"warn   {w}")
+        for b in block:
+            print(f"block  {b}")
+        gate = brief.problems(d)
+        print("Gate A: " + ("current" if not gate else "; ".join(gate)))
+        return 1 if block else 0
+    if a.action == "approve":
+        if not a.i_have_reviewed:
+            raise SystemExit("Gate A needs --i-have-reviewed (topic, hook, opening mock-up watched muted, direction)")
+        if not a.by or not a.hook:
+            raise SystemExit("Gate A needs --by NAME and --hook A|B|C")
+        rec = brief.approve(d, a.by, a.hook, a.note)
+        print(f"Gate A approved for {a.episode}: hook {rec['hook']}, topic {rec['topic_total']}/20, brief {rec['brief_sha256'][:12]}")
+        return 0
 
 
 def cmd_balance(a):
@@ -419,6 +450,15 @@ def main(argv=None):
     ap.add_argument("--cap", action="append")
     ap.add_argument("--i-have-reviewed", action="store_true")
     ap.set_defaults(f=cmd_approve)
+    br = sub.add_parser("brief", help="creative brief, Gate A (docs/CREATIVE-BRIEF.md)")
+    br.add_argument("action", choices=["new", "check", "approve"])
+    br.add_argument("episode")
+    br.add_argument("--title")
+    br.add_argument("--by")
+    br.add_argument("--hook", choices=["A", "B", "C"])
+    br.add_argument("--note")
+    br.add_argument("--i-have-reviewed", action="store_true")
+    br.set_defaults(f=cmd_brief)
     b = sub.add_parser("balance")
     b.add_argument("action", choices=["record", "show"])
     b.add_argument("provider", nargs="?")

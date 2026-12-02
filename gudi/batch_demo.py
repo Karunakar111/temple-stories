@@ -40,6 +40,11 @@ def _sandbox():
     (t / "config" / "pipeline.json").write_text(json.dumps(cfg, indent=1))
     shutil.copy2(ROOT / "config" / "production.json", t / "config" / "production.json")
     shutil.copytree(EPISODES, t / "episodes", ignore=shutil.ignore_patterns("assets", "timing.json", "approval.json", "*.approval.json"))
+    # Rehearsal of the paid machinery only: Gate A (creative brief) is exercised in tests.test_gudi.
+    for meta in (t / "episodes").glob("*/episode.json"):
+        m = json.loads(meta.read_text(encoding="utf-8"))
+        m["brief_gate"] = "pre-gate"
+        meta.write_text(json.dumps(m, ensure_ascii=False, indent=1), encoding="utf-8")
     for board in (t / "episodes").glob("*/reference-board.json"):
         doc = json.loads(board.read_text(encoding="utf-8"))
         for r in doc.get("references", []):

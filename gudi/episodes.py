@@ -85,6 +85,11 @@ class Episode:
 
     # ------------------------------------------------------------ approval
     def approval_problems(self):
+        from .brief import problems as brief_problems
+
+        gate = brief_problems(self.dir)
+        if gate:
+            return gate  # Gate A comes before script, look and caps
         if not self.has_script():
             return [self.meta.get("status") or "script not received"]
         if self.approval is None:

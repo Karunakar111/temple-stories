@@ -18,6 +18,13 @@ In the order they want it, not the order that's easy to make:
 | 4 | **"What can I tell someone else?"** | The whole point — see the retell test |
 | 5 | **"Is this *my* story too?"** | The closing question |
 
+### Three audiences (added 2 Dec 2026)
+Every brief names who the opening is for: **Core** (followers and the temple's devotees, who
+know it), **Casual** (Telugu viewers who do the ritual but don't know why; most of our
+Instagram reach, which is mostly non-followers) and **New** (who know neither). The default
+opening is for Casual; the story still gives Core a detail they didn't know. See
+`docs/CREATIVE-BRIEF.md`.
+
 ### The retell test
 **Every episode must hand the viewer one sentence they can say to another person.**
 Not a fact — a sentence. For Komuravelli: *"The turmeric people throw at Mallanna's
@@ -79,9 +86,10 @@ channel's format, and it is repeatable at any temple.
 
 ## 4. The five recurring devices
 
-1. **The chant.** Every episode opens on the temple's own cry, over black, before any
-   picture — and closes on it, alone on screen, so it is the easiest thing in the video to
-   copy into a comment. For Komuravelli: **"కొమురవెల్లి మల్లన్నకు — కోటి దండాలు!"** Use what
+1. **The chant.** Every episode closes on the temple's own cry, alone on screen, so it is the
+   easiest thing in the video to copy into a comment. (Changed 2 Dec 2026: it no longer opens
+   over black. Frame 1 shows the strange act already moving; black or still openings lost
+   53 to 73% of viewers in 3 s. The chant ending has been the practice since 25 Nov.) For Komuravelli: **"కొమురవెల్లి మల్లన్నకు — కోటి దండాలు!"** Use what
    devotees actually shout at *that* temple, not a generic *జై*. A real chant names the
    deity and often the place, which means the audio hook and the location land together.
 2. **The location pin — and say it out loud.** Spoken in the narration *and* shown as a
@@ -128,8 +136,10 @@ pay off inside the episode too.
 
 ## 7. Rules
 
-- **Chant first, location next — both inside the first 16 seconds, every time.** Never
-  save the location for the end, and never let it be a card alone.
+- **Frame 1 moves and asks; the place follows fast.** On frame 1 the question is the big
+  text and the place sits small; the place is also spoken within the first few seconds.
+  Never save the location for the end, and never let it be a card alone. The chant closes
+  the episode (2 Dec 2026).
 - **One complete story per episode.** Never a catalogue of facts. If it can't be told
   whole, it's two episodes.
 - **No dates, budgets, or administration.** Nobody cares.
