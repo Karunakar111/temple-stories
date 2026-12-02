@@ -116,7 +116,7 @@ CUES = [
  (at("S00", 1.18), "still", "O2-v2", {}),
  (T["pause"][0], "still", "O4-v2", {"zoom": 1.05}),
  (T["oldman"][0], "still", "O1-v2", {"crop": (860, 880, 1350), "zoom": 1.04}),
- (at("R02"), "still", "T10d", {}),                                         # acting shot B blocked (safety flag, refunded)
+ (at("R02"), "clip", "ACT-B-reply.mp4", {"in": 0.0, "out": 6.0}),          # acting shot B2 (Ramayya alone), lip-synced
  (T["serve"][0], "clip", "C1.mp4", {"in": 0.0, "out": 5.04}),
  (T["boy"][0], "still", "T10d", {"crop": (2190, 700, 950), "zoom": 1.04}),
  (at("NF") - 0.3, "still", "T11", {}),

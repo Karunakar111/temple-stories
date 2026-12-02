@@ -201,7 +201,7 @@ subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-
 for name, sig in (("stem-dialogue", dia), ("stem-ambience", amb * duck_a * 0.9), ("stem-music", mus * duck_m * 0.4)):
     p = OUT / f"{name}.f32"; sig[: int(END * SR)].astype(np.float32).tofile(p)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(p), str(OUT / f"{name}.wav")], check=True); p.unlink()
-out = OUT / "rajanna-rough-cut-v2.1.mp4"
+out = OUT / "rajanna-rough-cut-v2.2.mp4"
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", "25", "-i", str(OUT / "tmp2/seq/%06d.jpg"), "-i", str(wav),
                 "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "192k", "-t", f"{END}", str(out)], check=True)
