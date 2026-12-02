@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 EP = ROOT / "episodes/ep-rajanna-annam"
 ST, CL, REC = EP / "stills", EP / "clips", EP / "recording"
-OUT = EP / "rough-cut"; OUT.mkdir(exist_ok=True)
+OUT = EP / "rough-cut"; OUT.mkdir(exist_ok=True)  # writes edl-v2.json; sound_v2.py muxes
 TMP = OUT / "tmp2"; shutil.rmtree(TMP, ignore_errors=True); TMP.mkdir()
 FPS, W, H = 25, 1920, 1080
 M = json.load(open(REC / "measure.json"))
@@ -110,16 +110,18 @@ CUES = [
  (at("NE", 14.29), "still", "T5", {"zoom": 1.12}),
  (at("NE", 18.40), "still", "T10p-from-T4", {"zoom": 1.08}),
  (at("NE", 22.76), "still", "T10", {}),
+ (at("NE", 24.28), "still", "T5", {"crop": (680, 560, 1000), "zoom": 1.05}),   # on దాన్ని: the face he is deciding for
  (at("NE", 25.64), "still", "O1-v2", {}),
  (T["pot"][0], "still", "O3-v2", {"zoom": 1.10}),
  (at("S00", 1.18), "still", "O2-v2", {}),
  (T["pause"][0], "still", "O4-v2", {"zoom": 1.05}),
  (T["oldman"][0], "still", "O1-v2", {"crop": (860, 880, 1350), "zoom": 1.04}),
- (at("R02"), "still", "T10d", {}),
+ (at("R02"), "still", "T10d", {}),                                         # acting shot B blocked (safety flag, refunded)
  (T["serve"][0], "clip", "C1.mp4", {"in": 0.0, "out": 5.04}),
- (T["boy"][0], "still", "T9b", {"crop": (2080, 700, 880), "zoom": 1.04}),
+ (T["boy"][0], "still", "T10d", {"crop": (2190, 700, 950), "zoom": 1.04}),
  (at("NF") - 0.3, "still", "T11", {}),
- (T["smile"][0], "still", "T12", {"zoom": 1.10}),
+ (T["smile"][0], "still", "T12", {"zoom": 1.0001}),                          # held still so the cut into C is seamless
+ (at("O03"), "clip", "ACT-C-blessing.mp4", {"in": 0.0, "out": 3.0}),       # acting shot C, lip-synced
  (at("NG"), "still", "E1-fix", {}),
  (at("NG", 3.85), "still", "E2-fix", {}),
  (at("NG", 8.10), "still", "E1-push", {"zoom": 1.15}),
