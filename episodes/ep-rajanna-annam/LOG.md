@@ -62,3 +62,14 @@
 - EP03 S06 tank crop saved as title candidate; not used.
 - No joined-palms frame exists (E3 joined but backs to sanctum; E3b hands raised). E3c quoted.
 - Quote: rough-cut/QUOTE-v6-paid-fixes.md. Music: rough-cut/MUSIC-SHORTLIST-v6.md.
+
+## 2 Dec, paid dialogue fixes (approved: boy first, then priority batch within 67.5; E3c; R05 take)
+- ACT-A boy (Wan 2.7 1080p 4 s, start O2-v2, audio S00; job 6960b455) = 10. Style and face hold; lips in sync incl. the pause; pointing hand drops at about 2.9 s, so both uses cut at 2.80-2.85 (గదా over the next shot). In the opening (opening_v4.py: boy 1.88 s, O3 and O4 +0.35 each, length unchanged) and the tree scene. Passes.
+- E3c (nano_banana_2 edit of E3b) = 2. Fault: the father's joined palms are drawn on his back. Not used, no retry. Lesson 27.
+- R05 joyful take "రాజన్నా… జై రాజన్నా!" (eleven_v4, one take, 38 EL credits): 3.28 s, +11 dB RMS over the whisper, peak -3 dBFS. Trimmed to 3.0 s (speech ends 2.9 s) so its lip sync fits 3 s = 7.5. Not bought.
+- A1 anchor upload was rejected by Higgsfield moderation (not used as a reference).
+- ACT-O01 old man (4 s, start T6, audio O01; job 76195446) = 10. Passes; in v7.
+- ACT-O02 (2 s, crop of T11-empty; job c613a19f) failed "something went wrong"; 5 refunded. No retry.
+- ACT-R03 Ramayya (5 s, crop of T11-empty; job dc22a2d4) = 12.5. Fault: an invented old man's head enters the left edge from 0.7 s with a moving mouth; his head touches Ramayya's, so no clean crop. Not used, no retry. Lesson 28.
+- Ending crops from R1 (boy alone, Ramayya alone) sent for approval; S01 and R07 held.
+- Higgsfield total 178.5 (144 + 10 + 2 + 10 + 12.5). Cut v7 2:58.
