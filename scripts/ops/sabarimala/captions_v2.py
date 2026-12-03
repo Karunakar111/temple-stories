@@ -33,7 +33,7 @@ TOP, MID, LOW = 250, 1180, 1540
 CAPS = [
     ("A", 39, 40, "దీక్ష", TOP), ("A", 41, 42, "ఇరుముడి", TOP), ("A", 43, 45, "వాళ్లకే", TOP),
     ("A", 8, 12, "మూట", LOW),
-    ("A", 13, 16, "కొబ్బరికాయ", 60), ("A", 17, 19, "నెయ్యి", 60),
+    ("A", 13, 16, "కొబ్బరికాయ", 14), ("A", 17, 19, "నెయ్యి", 14),
     ("A", 20, 22, "అభిషేకం", TOP), ("A", 23, 25, "ఇంటి", TOP), ("A", 26, 28, "నెయ్యి", TOP),
     ("A", 29, 31, "కట్టాలంటే", LOW), ("A", 32, 37, "దీక్ష", LOW),
     ("A", 46, 50, "18", LOW),
@@ -55,7 +55,8 @@ CAPS = [
 ]
 # hard stops: a caption never runs into these (cuts into battle, on-screen labels, chant)
 STOPS = [8.18, 10.50, 22.62, 25.68, 54.79, 81.33, 99.30]
-HOLD = {("C", 6): 81.33}  # "ఒక నమ్మకం ప్రకారం" stays up until the first step group appears
+HOLD = {("C", 6): 81.33}
+SPAN = {("A", 13): (30, 1050), ("A", 17): (30, 1050)}  # ghee shot (cropped): top band above the pouring hand  # "ఒక నమ్మకం ప్రకారం" stays up until the first step group appears
 NUM = {"పద్దెనిమిది": "18"}
 
 
@@ -72,7 +73,7 @@ def timeline():
     out = []
     for p, i0, i1, key, y in CAPS:
         out.append(dict(p=p, i0=i0, start=round(film(p, i0, "start") - 0.05, 3), last=film(p, i1, "end"),
-                        text=text_of(p, i0, i1), key=key, y=y))
+                        text=text_of(p, i0, i1), key=key, y=y, span=SPAN.get((p, i0), (55, None))))
     for k, c in enumerate(out):
         nxt = out[k + 1]["start"] if k + 1 < len(out) else 999
         end = min(c["last"] + 0.30, nxt - 0.02)
@@ -94,13 +95,15 @@ INK = (22, 12, 4)
 
 def draw(im, c, font_fn, fb, W):
     d = ImageDraw.Draw(im)
+    left, right = c.get("span", (55, None))
+    right = right or W - 55
     size = 70
-    while d.textlength(c["text"], font=font_fn(fb, size)) > W - 110 and size > 48:
+    while d.textlength(c["text"], font=font_fn(fb, size)) > right - left and size > 44:
         size -= 2
     f = font_fn(fb, size)
     pre, _, post = c["text"].partition(c["key"])
     total = d.textlength(c["text"], font=f)
-    x = (W - total) / 2
+    x = left + (right - left - total) / 2
     for part, col in ((pre, WHITE), (c["key"], GOLD), (post, WHITE)):
         if part:
             d.text((x, c["y"]), part, font=f, fill=col, stroke_width=7, stroke_fill=INK)

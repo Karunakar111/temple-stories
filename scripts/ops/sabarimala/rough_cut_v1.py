@@ -312,6 +312,8 @@ def frame(t, clips, end_img):
     elif kind == "clip":
         ct = a["ss"] + (a["se"] - a["ss"]) * u
         im = clips[a["c"]].at(ct)
+        if a.get("box"):     # crop (x0, y0, x1, y1) in film pixels, 9:16, scaled back to the frame
+            im = im.crop(a["box"]).resize((W, H), Image.LANCZOS)
         if a.get("zoom"):
             z = a["zoom"]
             w, h = W / z, H / z
