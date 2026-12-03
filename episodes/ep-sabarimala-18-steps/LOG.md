@@ -86,3 +86,12 @@
 ## 2026-12-03 Bundle-detail review closed (Karunakar)
 - Decision: keep the original v5 tying clip (K2) and the v5 ghee-shot framing; the simplified irumudi depiction is accepted. S03v2 not used, no further tying clip bought. The ghee crop (rough_cut_v6.py) is withdrawn; captions_v2.py is back to the v5 placement. Approved chant unchanged.
 - Current cut stays rough-cut/sabarimala-rough-v5.mp4. Higgsfield total 72.00 (S03v2 2.00 spent, unused). King clips on hold. v5 awaits Karunakar's whole-film review; not picture-approved.
+
+## 2026-12-03 King clips, picture lock v6, release package (Higgsfield total 83.25)
+- K3 infant (kling3_0 std, sound off, 5 s, start S08's own generation e0387848, job 520f1a5c) 6.25. Running total 78.25. Pass: the king draws the already-held baby smoothly to his chest and cradles him; crown, face, jewellery and the bell carry; style holds (crown detail shifts slightly mid-move). Whole clip over L09 (28.97-33.84, 1.03x).
+- K4 bow (4 s, start S14's own generation caa26157, job a975cdce) 5.00. Running total 83.25 = approved. Pass: palms joined throughout, the bow deepens over about 2 s and is held; boy and tiger still; crown, face, jewellery hold. 0-3.40 s over L17 (62.82-66.15), natural speed.
+- Flagged, not changed (v5 kept as instructed): the L10 bell close-up (33.84 s, S08 crop) still shows the baby held up, right after K3 ends with him at the king's chest.
+- Renderer: clips now decode lazily, at most two in memory (the seven clips at full size ran the 8 GB box out of memory; output unchanged).
+- Picture lock: rough-cut/sabarimala-rough-v6.mp4, 103.7 s, 1080x1920, 30 fps, -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions, approved chant unchanged.
+- Release package (release/): master mp4 (same file for Reels and Shorts), cover and grid check, Telugu SRT, METADATA.md (titles, descriptions with Kerala Tourism sources and the illustration note, tags, Instagram caption with a ritual share line, posting notes). Not published or scheduled: waits for Karunakar's full phone watch and yes.
+- Totals: Higgsfield 83.25 credits (32 stills + 6 corrections/new stills incl. unused S03v2 = 38... see entries above), ElevenLabs 1,382 characters (Scribe transcriptions 0).

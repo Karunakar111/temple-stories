@@ -78,15 +78,26 @@ def ease(u):
 class Clip:
     """Frames of a generated clip, decoded once at 30 fps and scaled to fill 1080x1920."""
 
+    _loaded = []      # decoded lazily; at most two clips held at once (each is about 1 GB at full size)
+
     def __init__(self, path):
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vf",
-                              f"fps={FPS},scale={W}:-2:flags=lanczos,crop={W}:{H}",
-                              "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
-        self.frames = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+        self.path, self.frames = path, None
+
+    def _load(self):
+        if self.frames is None:
+            while len(Clip._loaded) >= 2:
+                Clip._loaded.pop(0).frames = None
+            raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(self.path), "-vf",
+                                  f"fps={FPS},scale={W}:-2:flags=lanczos,crop={W}:{H}",
+                                  "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+            self.frames = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
+            Clip._loaded.append(self)
+        return self.frames
 
     def at(self, t):
-        i = min(len(self.frames) - 1, max(0, int(round(t * FPS))))
-        return Image.fromarray(self.frames[i])
+        frames = self._load()
+        i = min(len(frames) - 1, max(0, int(round(t * FPS))))
+        return Image.fromarray(frames[i])
 
 
 # ---------------------------------------------------------------- text helpers
