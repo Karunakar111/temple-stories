@@ -33,7 +33,7 @@ TOP, MID, LOW = 250, 1180, 1540
 CAPS = [
     ("A", 39, 40, "దీక్ష", TOP), ("A", 41, 42, "ఇరుముడి", TOP), ("A", 43, 45, "వాళ్లకే", TOP),
     ("A", 8, 12, "మూట", LOW),
-    ("A", 13, 16, "కొబ్బరికాయ", 14), ("A", 17, 19, "నెయ్యి", 14),
+    ("A", 13, 16, "కొబ్బరికాయ", 60), ("A", 17, 19, "నెయ్యి", 60),
     ("A", 20, 22, "అభిషేకం", TOP), ("A", 23, 25, "ఇంటి", TOP), ("A", 26, 28, "నెయ్యి", TOP),
     ("A", 29, 31, "కట్టాలంటే", LOW), ("A", 32, 37, "దీక్ష", LOW),
     ("A", 46, 50, "18", LOW),
@@ -56,7 +56,7 @@ CAPS = [
 # hard stops: a caption never runs into these (cuts into battle, on-screen labels, chant)
 STOPS = [8.18, 10.50, 22.62, 25.68, 54.79, 81.33, 99.30]
 HOLD = {("C", 6): 81.33}
-SPAN = {("A", 13): (30, 1050), ("A", 17): (30, 1050)}  # ghee shot (cropped): top band above the pouring hand  # "ఒక నమ్మకం ప్రకారం" stays up until the first step group appears
+SPAN = {}  # per-caption (left, right) limits; none in use (v5 framing kept)  # "ఒక నమ్మకం ప్రకారం" stays up until the first step group appears
 NUM = {"పద్దెనిమిది": "18"}
 
 
