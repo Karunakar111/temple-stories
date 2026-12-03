@@ -20,7 +20,7 @@ RAQM = ImageFont.Layout.RAQM
 W, H, NOTE = 1080, 1920, 300
 GOLD = (214, 168, 74)
 HOOKS = {
-    "A": ("ఇరుముడి ఉన్నవాళ్లే", "ఆ 18 మెట్లు ఎందుకు ఎక్కుతారు?",
+    "A": ("ఇరుముడి లేకుండా", "ఆ 18 మెట్లు ఎందుకు ఎక్కనివ్వరు?",
           "Frame 1 (0.0 s): bare feet land on step 1, irumudi on the head; camera rises with the climb.",
           "Spoken within 2 s: the same question. Answer by about 20 s: the 41-day vow and the ghee coconut."),
     "B": ("శబరిమలలో సరిగ్గా", "18 మెట్లే ఎందుకు?",

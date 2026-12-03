@@ -1,0 +1,29 @@
+# Sabarimala iconography sheet (draft, 3 Dec 2026)
+
+Every prompt for this episode follows this sheet. A still that breaks a MUST NEVER line fails the self-check. Draft: each MUST line is checked against the reference bank (CREDITS.md) before the first still. Reference photos and paintings are for verification only: never copied, never shown in frames.
+
+## MUST appear
+- Pathinettampadi: 18 gold-covered steps leading up to the sannidhanam; pilgrims climb barefoot with the irumudi on the head.
+- Irumudi: a two-compartment cloth bundle carried on the head (front pouch munmudi with the ghee-filled coconut, back pouch pinmudi).
+- Pilgrims: black (or blue) dhoti and upper cloth, a tulsi or rudraksha mala at the neck, bare feet. Ordinary Telugu and Kerala devotees of mixed ages.
+- Manikandan (Karunakar's choice, Gate A): traditional iconography, face shown. A boy prince with a bell (mani) at the neck; bow and arrow; Kerala royal dress and ornaments; seated on a tiger on his return. To verify against references: crown or not, colours, ornaments.
+- Pandalam: a Kerala palace (sloping tiled roofs, wooden pillars, oil lamps), King Rajasekhara in Kerala royal dress, the queen, a minister, a physician. Pamba river bank in forest.
+- Mahishi: buffalo-headed demoness, as traditionally depicted. To verify.
+- Sabari hill: dense Western Ghats forest, hills at dusk.
+
+## MUST NEVER appear
+- The sanctum idol of Ayyappa (Dharma Sastha) at Sabarimala: the sanctum is shown only as light at the top of the steps.
+- Blood, wounds or a weapon striking a body: Mahishi falls; the fight is shown in silhouette or as a fall.
+- Women aged 10 to 50 climbing the steps, or any reference to the entry dispute.
+- Pilgrims climbing without an irumudi; shoes on the steps.
+- A temple tower (gopuram) on the Sabarimala shrine (Kerala temples have sloping roofs).
+- Any text, letters, numbers or script in the image (captions and counts are added in the edit).
+- Likeness of real people from reference photos.
+
+## Characters
+- The pilgrim (today): Telugu man in his thirties, black dhoti and upper cloth, mala, beard of the vow, irumudi on the head. Same man at the start (L01) and the end (L26).
+- Manikandan: boy of about twelve (legend). Fixed costume once the anchor still is approved.
+- King Rajasekhara: middle-aged, Kerala royal dress.
+
+## Labels in the edit
+- Legend frames: "అయ్యప్ప కథ · భావచిత్రం". Belief frames: one count at a time.

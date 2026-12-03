@@ -1,0 +1,22 @@
+{
+  "episode": "ep-sabarimala-18-steps",
+  "brief_sha256": "97fd1a6118c8d0f3b64f40dcf4262f7bf5f780b80dd7b9789b1731437eb35805",
+  "approved": [
+    "topic",
+    "hook",
+    "opening visual",
+    "storytelling direction"
+  ],
+  "hook": "A",
+  "topic_scores": {
+    "Audience interest": 5,
+    "Cultural familiarity": 4,
+    "Curiosity": 4,
+    "Shareability": 4
+  },
+  "topic_total": 17,
+  "warnings_seen": [],
+  "note": "Original hook wording; Manikandan in traditional iconography from references",
+  "approved_by": "Karunakar",
+  "approved_at": "2026-12-03T05:48:04+00:00"
+}

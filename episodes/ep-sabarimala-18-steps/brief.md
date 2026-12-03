@@ -1,6 +1,6 @@
 # Brief: శబరిమల 18 మెట్లు (Sabarimala, the 18 steps)
 
-Episode: ep-sabarimala-18-steps · Date: 2026-12-03 · Status: draft (Gate A not approved)
+Episode: ep-sabarimala-18-steps · Date: 2026-12-03 · Status: Gate A approved by Karunakar, 3 Dec 2026
 Research: Karunakar (Kerala Tourism pages), checked by Claude on 3 Dec 2026.
 
 ## 1. Topic scorecard
@@ -31,7 +31,7 @@ Opening is for: Casual
 
 ## 3. Central question and payoff
 
-- Central question: ఇరుముడి ఉన్నవాళ్లే ఆ 18 మెట్లు ఎందుకు ఎక్కుతారు?
+- Central question: శబరిమలలో ఇరుముడి లేకుండా ఆ 18 మెట్లు ఎందుకు ఎక్కనివ్వరు?
 - Payoff: each step is something the pilgrim leaves behind; he arrives with only the ghee he carried for Ayyappa. Last image returns to the irumudi on the head, on the last step (light from the sanctum, no idol).
 - First answer at about: 15 to 20 s (the bundle holds the ghee coconut for Ayyappa and stands for the 41-day vow; only those who kept it climb) · Second question: మరి సరిగ్గా 18 మెట్లే ఎందుకు? (into the Manikandan legend and Ayyappa's request for 18 steps).
 
@@ -39,8 +39,8 @@ Opening is for: Casual
 
 ### Hook A (the strange act: who may climb)
 - First frame: bare feet land on the first gold step, irumudi on the head; the camera rises with the climb.
-- Narration: ఇరుముడి ఉన్నవాళ్లే ఆ 18 మెట్లు ఎందుకు ఎక్కుతారు?
-- On-screen text: ఇరుముడి ఉన్నవాళ్లే / ఆ 18 మెట్లు ఎందుకు ఎక్కుతారు? (place small: శబరిమల)
+- Narration: శబరిమలలో ఇరుముడి లేకుండా ఆ 18 మెట్లు ఎందుకు ఎక్కనివ్వరు?
+- On-screen text: ఇరుముడి లేకుండా / ఆ 18 మెట్లు ఎందుకు ఎక్కనివ్వరు? (place small: శబరిమల)
 
 ### Hook B (the number)
 - First frame: tilt up the gold steps from the bottom, pilgrims climbing.
@@ -102,3 +102,9 @@ Posting window: 15 to 18 Dec 2026 (before Mandala Pooja on 27 Dec, and before Mu
 ## Series note (your idea)
 
 Irumudi, the 41-day deeksha, Vavar Swamy and Makara Jyothi as separate episodes this season. I'd agree, with two conditions: decide after this episode's 24 h read (skip rate under 45%, average watch at least 30%), and each gets its own brief. Two topics need extra care: Vavar Swamy (a Muslim saint venerated at Sabarimala; tell it respectfully, from temple sources) and Makara Jyothi (how the flame at Ponnambalamedu is lit is publicly disputed; the brief must source it from the Travancore Devaswom Board and not claim more than they say).
+
+## Gate A decisions (Karunakar, 3 Dec 2026)
+
+- Approved as written: topic, opening, story direction.
+- Hook: his original wording, శబరిమలలో ఇరుముడి లేకుండా ఆ 18 మెట్లు ఎందుకు ఎక్కనివ్వరు?
+- Manikandan: traditional iconography, face shown, drawn from widely available references (used for verification only, never copied or shown), recorded in assets/refs/sabarimala/ICONOGRAPHY.md. The sanctum idol is still never shown.
