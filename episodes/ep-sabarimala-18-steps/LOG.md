@@ -46,3 +46,9 @@
 - Chant: one continuous call (scripts/ops/sabarimala/narration_v3.py, takes/narration-v3.wav). The take's 0.37 s pause between శరణం and అయ్యప్ప removed: శరణం kept through its nasal tail (1.40 s), resumed at 1.58 s before the అయ్యప్ప onset, 40 ms crossfade, no added pause. Chant 99.45-101.67 s; text up at 99.40, held through the call, picture fades to dark 101.95-103.0.
 - rough-cut/sabarimala-rough-v3.mp4 (103.0 s, -14.4 LUFS, 0 clipped, no black frames) and sabarimala-v3.te.srt (captions unchanged).
 - Quote, not bought (kling3_0 std, sound off, 1.25 credits/s): K1 ghee pour from S02 4 s = 5.00; K2 irumudi tying from S03 5 s = 6.25; K3 king lifts the infant from S08 5 s = 6.25; K4 king joins palms and bows from S14 4 s = 5.00. All four 22.50 (total 81.25); K1 + K2 only 11.25 (total 70.00).
+
+## 2026-12-03 Chant v4 for approval (film not rebuilt; paid action clips on hold)
+- Checked the exported v3 audio (pitch, level, zero-crossing every 10 ms): after "శరణం" the voice decayed, then the ducked tanpura bed swelled back for about 0.26 s (the held drone heard in the gap), then an in-breath before "అయ్యప్ప". The first join (స్వామియే -> శరణం) has no pause: it is the "శ" hiss.
+- narration_v4.py: 30 ms trimmed from the middle of the "శ" hiss; "శరణం" kept to the end of its voiced nasal (1.305 s, fade on its own decay), the click and breath skipped, "అయ్యప్ప" from 1.645 s just before its onset; no overlap, no syllable cut. Chant 2.03 s (take 2.43).
+- gudi/audio_mix.mix gains hold=[(start, end)]: an inaudible key keeps the bed ducked through a continuous call. In the export the second join is now a 40 ms dip with no drone and no breath.
+- review/chant/chant-v4-in-film.wav (as it will sound in the film) and chant-v4-dry.wav. Fallback if it still reads as two phrases: one fresh continuous take, 22 characters on ElevenLabs (about 22 credits).

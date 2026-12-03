@@ -172,12 +172,21 @@ def make_bed(path, seconds, seed=0):
 
 
 # ---------------------------------------------------------------------------------- 3. mix
-def mix(narration, bed, out, seconds, narration_start=0.0):
-    """Two-pass: build the ducked pre-mix, measure it, then normalise linearly to -14 LUFS / -1.5 dBTP."""
+def mix(narration, bed, out, seconds, narration_start=0.0, hold=()):
+    """Two-pass: build the ducked pre-mix, measure it, then normalise linearly to -14 LUFS / -1.5 dBTP.
+    hold: [(start, end)] film spans where the bed stays ducked even through the voice's tiny gaps
+    (a continuous call such as the closing chant), via an inaudible key tone; nothing else changes."""
     out = Path(out)
     pre = out.with_suffix(".premix.wav")
-    fc = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,adelay={int(narration_start * 1000)}|{int(narration_start * 1000)},"
-          f"apad=whole_dur={seconds:.3f},asplit=2[nar][key];"
+    d = int(narration_start * 1000)
+    if hold:
+        on = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in hold)
+        keyf = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d},apad=whole_dur={seconds:.3f},asplit=2[nar][k0];"
+                f"aevalsrc='0.2*({on})*sin(2*PI*220*t)':s=48000:d={seconds:.3f},aformat=channel_layouts=stereo[tone];"
+                "[k0][tone]amix=inputs=2:normalize=0[key];")
+    else:
+        keyf = f"[0:a]aresample=48000,aformat=channel_layouts=stereo,adelay={d}|{d},apad=whole_dur={seconds:.3f},asplit=2[nar][key];"
+    fc = (keyf +
           "[1:a]volume=0.42[bed];"
           "[bed][key]sidechaincompress=threshold=0.02:ratio=9:attack=8:release=300[duck];"
           f"[nar][duck]amix=inputs=2:normalize=0:duration=first,atrim=duration={seconds:.3f}[out]")
