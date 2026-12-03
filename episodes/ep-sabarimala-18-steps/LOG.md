@@ -100,3 +100,6 @@
 - Karunakar: picture stays approved; no more visual changes or purchases. Final Higgsfield spend 83.25 credits.
 - release/sabarimala-18-steps-telugu.srt now carries every spoken word (58 cues): the 51 burned-caption phrases plus subtitle-only cues for the opening question (L01), the step groups (L21-L24) and the approved chant "స్వామియే శరణమయ్యప్ప" (99.49-102.50). Checked word by word against the Scribe word lists; nothing missing. Burned captions unchanged (captions_v2.full_srt_cues, subtitle file only).
 - METADATA.md: the "upload unpublished, for search only" instruction removed.
+
+## 2026-12-03 Scheduled
+- Karunakar (17:08): schedule for 6 PM today. Metricool: Instagram Reel 452411018 and YouTube Short 452411097, both PENDING for 18:00 IST (publishing/ep-sabarimala-18-steps/scheduled.txt).
