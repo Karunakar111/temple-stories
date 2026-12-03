@@ -289,6 +289,9 @@ COUNT = [  # (word start in film s, steps lit, text)
     (89.28, range(17, 19), "విద్య, అవిద్య"),
 ]
 CHANT_AT = 99.30
+# overridable by later cuts (v3): hook title style, ending fade
+TITLE = dict(path=FM, size=56, y=46, fill=(245, 205, 110), stroke=5, shade=0)
+END_FADE = None   # (start, end): picture and chant text fade to dark
 
 
 def render_still(a, u):
@@ -341,7 +344,12 @@ def frame(t, clips, end_img):
             text_c(ImageDraw.Draw(im), 1320, "స్వామియే శరణం అయ్యప్ప", font(FB, 92), (255, 255, 255), stroke=7)
     if t < 4.71:  # the hook: place small above the bundle, question low, clear of head and hands
         d = ImageDraw.Draw(im)
-        text_c(d, 46, "శబరిమల", font(FM, 56), (245, 205, 110), stroke=5)
+        if TITLE["shade"]:
+            sh = Image.new("L", (1, 260))
+            sh.putdata([int(TITLE["shade"] * (1 - y / 259) ** 1.5) for y in range(260)])
+            im.paste(Image.new("RGB", (W, 260), (10, 6, 2)), (0, 0), sh.resize((W, 260)))
+            d = ImageDraw.Draw(im)
+        text_c(d, TITLE["y"], "శబరిమల", font(TITLE["path"], TITLE["size"]), TITLE["fill"], stroke=TITLE["stroke"])
         text_c(d, 1190, "ఇరుముడి లేకుండా", font(FB, 92), (255, 255, 255), stroke=7)
         q2 = "ఆ 18 మెట్లు ఎందుకు ఎక్కనివ్వరు?"
         size = 76
@@ -350,6 +358,9 @@ def frame(t, clips, end_img):
         text_c(d, 1318, q2, font(FB, size), (255, 255, 255), stroke=7)
     if label and not (kind == "end" and t >= CHANT_AT):
         tag(im, label)
+    if END_FADE and t > END_FADE[0]:
+        k = min(1.0, (t - END_FADE[0]) / (END_FADE[1] - END_FADE[0]))
+        im = Image.blend(im, Image.new("RGB", (W, H), (8, 5, 2)), k * k)
     return im
 
 

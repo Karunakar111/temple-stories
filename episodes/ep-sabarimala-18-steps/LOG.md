@@ -39,3 +39,10 @@
 - 51 captions (scripts/ops/sabarimala/captions_v2.py, rough_cut_v2.py): one short phrase at a time, one gold keyword (script keyword where the phrase holds it). None under the opening question (0-4.71 s), the step-group labels (81.33-90.45 s) or the chant text (99.30 s on). "ఒక నమ్మకం ప్రకారం" held 79.77-81.33 s, until "5 ఇంద్రియాలు" appears.
 - Placement checked frame by frame: top on S05, coconut (raised to y 110 to clear the pouring hand), S03, legend palace and riverbank shots, the battle, the tiger return, king bows, the arrow sky and the faces crop; low elsewhere, mid on the climb callback. Clear of the irumudi, coconut preparation and battle action.
 - rough-cut/sabarimala-rough-v2.mp4 (103.0 s, same picture and mix as v1, -14.4 LUFS, no black frames) and sabarimala-v2.te.srt. Spend unchanged: Higgsfield 58.75, ElevenLabs 1,324 chars.
+
+## 2026-12-03 Rough cut v3 (no new spend)
+- L06 (4.71-8.18 s): the camera-facing pilgrims (S05) replaced by the rear-view pilgrim on the verified 18-step staircase (S17-open-composite), slow push toward him and the light.
+- "శబరిమల": Noto Sans Telugu Bold 96 px (was Medium 56), gold with an 8 px ink stroke over a soft top shade, clear of the irumudi through the whole hook (knot top measured at 120 px or lower).
+- Chant: one continuous call (scripts/ops/sabarimala/narration_v3.py, takes/narration-v3.wav). The take's 0.37 s pause between శరణం and అయ్యప్ప removed: శరణం kept through its nasal tail (1.40 s), resumed at 1.58 s before the అయ్యప్ప onset, 40 ms crossfade, no added pause. Chant 99.45-101.67 s; text up at 99.40, held through the call, picture fades to dark 101.95-103.0.
+- rough-cut/sabarimala-rough-v3.mp4 (103.0 s, -14.4 LUFS, 0 clipped, no black frames) and sabarimala-v3.te.srt (captions unchanged).
+- Quote, not bought (kling3_0 std, sound off, 1.25 credits/s): K1 ghee pour from S02 4 s = 5.00; K2 irumudi tying from S03 5 s = 6.25; K3 king lifts the infant from S08 5 s = 6.25; K4 king joins palms and bows from S14 4 s = 5.00. All four 22.50 (total 81.25); K1 + K2 only 11.25 (total 70.00).
