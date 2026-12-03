@@ -15,3 +15,10 @@ Not imported:
 - "(4) (76227).jpg" (king and queen with the infant wearing a golden bell): rejected by Higgsfield moderation twice. Used as a text reference only: golden bell at the infant's neck.
 - "Ayyappa Swamy bazaar art, c.1950's.jpg" (public domain): rejected by moderation. Not needed.
 - No free photo of the Kettunira ceremony or the irumudi close up: drawn from description (Kerala Tourism rituals page); hinduismtoday photos are copyrighted and used for reading only.
+
+## Checked by eye before drawing (3 Dec 2026, Claude in Chrome)
+- R-steps-sannidhanam: the steps are steep and narrow, gold-covered with gold side rails, rising between dark grey stone walls; red sloping-roof shrines either side; lamps and flagstaff above. A modern steel canopy and crowd barricades are present: leave both out of the drawings (legend-neutral look).
+- R-pandalam-palace: Kerala two-storey building, terracotta-tiled sloping roofs, wooden upper balcony, pale walls, big tree. The legend palace is a grander version of this style (oil lamps, wooden pillars, courtyard).
+- R-manikandan-tigress: Kerala mural style (not our style). Composition used: Manikandan seated on a tigress, tigers around and behind, people in awe at left. Costume: small gold crown, gold ornaments, blue silk lower cloth.
+- R-manikandan-bow: same costume; bow held upright in the left hand, arrow in the right; calm young face, earrings, crown.
+- Rule for prompts: these murals set costume and pose only; every still is painted in the style of STYLE-PATNAM (85b1b66a), never in mural style (lesson 25).
