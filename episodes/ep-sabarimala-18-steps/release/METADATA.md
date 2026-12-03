@@ -6,7 +6,7 @@ Picture locked 3 Dec 2026 (cut v6). Publishing and scheduling wait for Karunakar
 - sabarimala-18-steps-master-1080p.mp4: the film. 1080x1920, 30 fps, H.264 + AAC, 103.7 s, -14 LUFS, Telugu captions burned in. Same file for Instagram Reels and YouTube Shorts.
 - sabarimala-18-steps-cover.jpg: Reel/Short cover. The hook frame (pilgrim from behind on the steps, the question), with శబరిమల placed just above the question so the title survives the profile-grid crop.
 - sabarimala-18-steps-cover-grid-check.jpg: the cover full, in the Instagram profile grid (3:4) and as a square. Title and question stay readable in all three; the irumudi drops out of the square.
-- sabarimala-18-steps-telugu.srt: the caption text with timings. Captions are already burned in, so don't switch it on as subtitles (it would double). Optional upload in YouTube Studio for search only, left unpublished.
+- sabarimala-18-steps-telugu.srt: Telugu subtitles with every spoken word and its timing: the opening question, the full story, the step groups and the closing chant (58 cues). The burned-in captions in the film are unchanged.
 
 ## YouTube title
 ఇరుముడి లేకుండా శబరిమల 18 మెట్లు ఎందుకు ఎక్కనివ్వరు? | Sabarimala 18 Steps | గుడి కథలు

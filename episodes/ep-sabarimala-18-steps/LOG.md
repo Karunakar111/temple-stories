@@ -95,3 +95,8 @@
 - Picture lock: rough-cut/sabarimala-rough-v6.mp4, 103.7 s, 1080x1920, 30 fps, -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions, approved chant unchanged.
 - Release package (release/): master mp4 (same file for Reels and Shorts), cover and grid check, Telugu SRT, METADATA.md (titles, descriptions with Kerala Tourism sources and the illustration note, tags, Instagram caption with a ritual share line, posting notes). Not published or scheduled: waits for Karunakar's full phone watch and yes.
 - Totals: Higgsfield 83.25 credits (stills 38.00 incl. the unused S03v2; clips C1 C2 C3 22.75; action clips K1 K2 K3 K4 22.50), ElevenLabs 1,382 characters (Scribe transcriptions 0).
+
+## 2026-12-03 Final: picture approved, subtitles completed
+- Karunakar: picture stays approved; no more visual changes or purchases. Final Higgsfield spend 83.25 credits.
+- release/sabarimala-18-steps-telugu.srt now carries every spoken word (58 cues): the 51 burned-caption phrases plus subtitle-only cues for the opening question (L01), the step groups (L21-L24) and the approved chant "స్వామియే శరణమయ్యప్ప" (99.49-102.50). Checked word by word against the Scribe word lists; nothing missing. Burned captions unchanged (captions_v2.full_srt_cues, subtitle file only).
+- METADATA.md: the "upload unpublished, for search only" instruction removed.

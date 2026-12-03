@@ -123,3 +123,24 @@ def srt(caps, path):
         return f"{ms // 3600000:02}:{ms // 60000 % 60:02}:{ms // 1000 % 60:02},{ms % 1000:03}"
     rows = [f"{k}\n{ts(c['start'])} --> {ts(c['end'])}\n{c['text']}\n" for k, c in enumerate(caps, 1)]
     Path(path).write_text("\n".join(rows), encoding="utf-8")
+
+
+# ---------------------------------------------------------------- full subtitle file (not burned)
+# The burned captions skip lines whose words are already on screen (opening question, step groups,
+# chant). The SRT carries every spoken word, so those lines are added here as subtitle-only cues.
+SRT_ONLY = [("A", 0, 2), ("A", 3, 7),                 # L01 opening question
+            ("C", 9, 10), ("C", 11, 15), ("C", 16, 21), ("C", 22, 23)]   # L21-L24 step groups
+CHANT_CUE = (99.49, 102.50, "స్వామియే శరణమయ్యప్ప")    # approved continuous take: voice 99.51-102.31, exhale to 102.55
+
+
+def full_srt_cues():
+    caps = [dict(start=c["start"], end=c["end"], text=c["text"]) for c in timeline()]
+    for p, i0, i1 in SRT_ONLY:
+        caps.append(dict(start=max(0.0, round(film(p, i0, "start") - 0.05, 3)), end=round(film(p, i1, "end") + 0.1, 3),
+                         text=text_of(p, i0, i1)))
+    caps.append(dict(start=CHANT_CUE[0], end=CHANT_CUE[1], text=CHANT_CUE[2]))
+    caps.sort(key=lambda c: c["start"])
+    for a, b in zip(caps, caps[1:]):       # no overlaps
+        if a["end"] > b["start"] - 0.02:
+            a["end"] = round(b["start"] - 0.02, 3)
+    return caps
