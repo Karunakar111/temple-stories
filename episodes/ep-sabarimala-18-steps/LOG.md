@@ -33,3 +33,9 @@
 - Layout fixes: hook "శబరిమల" above the bundle, question line auto-fitted and clear of head and hands; step groups 5 / 8 / 3 / 2 light fully within 0.25 s of each word (tread plus riser); ending is an upper-body crop toward the light (S19), bg crop above the step edges; L25 callback zoom 1.12 top-anchored, head and bundle in frame; arrow trail stronger.
 - C1 used 0 to 4.0 s only (clean count). No retries. Spend unchanged: Higgsfield 58.75, ElevenLabs 1,324 chars.
 - Known for v2: captions not burned (after picture lock); ending pilgrim is a 2.1x upscale, slightly soft.
+
+## 2026-12-03 Rough cut v2: burned captions (no new spend)
+- Word timings: ElevenLabs Scribe v1 on the recorded takes A, B, C (0 credits, quoted first), saved as takes/*.words.json; mapped onto the film through the narration v2 reorder.
+- 51 captions (scripts/ops/sabarimala/captions_v2.py, rough_cut_v2.py): one short phrase at a time, one gold keyword (script keyword where the phrase holds it). None under the opening question (0-4.71 s), the step-group labels (81.33-90.45 s) or the chant text (99.30 s on). "ఒక నమ్మకం ప్రకారం" held 79.77-81.33 s, until "5 ఇంద్రియాలు" appears.
+- Placement checked frame by frame: top on S05, coconut (raised to y 110 to clear the pouring hand), S03, legend palace and riverbank shots, the battle, the tiger return, king bows, the arrow sky and the faces crop; low elsewhere, mid on the climb callback. Clear of the irumudi, coconut preparation and battle action.
+- rough-cut/sabarimala-rough-v2.mp4 (103.0 s, same picture and mix as v1, -14.4 LUFS, no black frames) and sabarimala-v2.te.srt. Spend unchanged: Higgsfield 58.75, ElevenLabs 1,324 chars.
