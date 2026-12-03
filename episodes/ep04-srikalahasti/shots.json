@@ -45,7 +45,7 @@
       "S-ANIMALS",
       "STYLE-PATNAM"
      ],
-     "prompt": "Design sheet in the attached illustrated folk style: an Indian elephant, a cobra, and a small natural garden spider with its web, each drawn naturally, plain warm paper. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+     "prompt": "Design sheet in the attached illustrated folk style: an Indian elephant, a cobra, and a small natural garden spider with its web, each drawn naturally, plain warm paper. Real animals in their natural form: no clothing, no human hands, arms, faces or poses; the elephant wears only a plain cloth caparison and anklets like a temple elephant; the cobra and spider wear nothing. No text, letters or script anywhere in the image."
     }
    ],
    "local": [],
@@ -248,7 +248,7 @@
       "S-ANIMALS",
       "STYLE-PATNAM"
      ],
-     "prompt": "The same clearing as reference image 1 under its web; a cobra (reference image 2) emerging from a hole in the ground with a glowing red gem, the stone in the clearing kept as a small dark shape in shadow, its form not detailed, attached style. No text.",
+     "prompt": "The same clearing as reference image 1 under its web; a real cobra (reference image 2) emerging from a hole in the ground, pushing a glowing red gem with its snout, no clothing or hands, the stone in the clearing kept as a small dark shape in shadow, its form not detailed, attached style. No text.",
      "after": [
       "S04:still",
       "CS-ANIMALS:still"
@@ -314,7 +314,7 @@
       "S-ANIMALS",
       "STYLE-PATNAM"
      ],
-     "prompt": "The elephant (reference image 1) in the clearing with its trunk raised, water about to pour, web and gem visible, the stone in the clearing kept as a small dark shape in shadow, its form not detailed, attached style. No text.",
+     "prompt": "The elephant (reference image 1), a real animal with only a plain caparison and anklets, no clothing, in the clearing with its trunk raised, water about to pour, web and gem visible, the stone in the clearing kept as a small dark shape in shadow, its form not detailed, attached style. No text.",
      "after": [
       "CS-ANIMALS:still"
      ]

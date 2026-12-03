@@ -1,0 +1,12 @@
+{
+  "episode": "ep08-bhadrachalam",
+  "script_sha256": "7f74bc7f86f1f147a190f3292d2f2a223532120f8fde240235065238df7ab1fd",
+  "look_sha256": "2c5b1505a91898782f8e391cbfdcd1aec77667b2aa92c1aaed5e976e8b20a69b",
+  "voice": "JWn8KOVJuYWznmih5YXL",
+  "caps": {
+    "higgsfield": "57",
+    "elevenlabs": "1125"
+  },
+  "approved_by": "Karunakar (chat, 24 Nov 2026 19:55 IST: EP03-08 under 299.5 Higgsfield / 6,668 ElevenLabs, one take each)",
+  "approved_at": "2026-11-24T14:29:58+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "source": "take (character timestamps)",
+  "audio_s": 87.640816,
+  "scale": 1.079,
+  "derived_at": "2026-11-24T15:06:25+00:00",
+  "clips": {
+    "S03": {
+      "duration": 5,
+      "quote": "7.5",
+      "spoken_s": 5.76
+    },
+    "S04": {
+      "duration": 3,
+      "quote": "4.5",
+      "spoken_s": 2.37
+    },
+    "S06b": {
+      "duration": 4,
+      "quote": "6",
+      "spoken_s": 3.97
+    },
+    "S07": {
+      "duration": 5,
+      "quote": "7.5",
+      "spoken_s": 12.27
+    }
+  }
+}
