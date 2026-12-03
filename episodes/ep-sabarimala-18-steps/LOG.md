@@ -94,4 +94,4 @@
 - Renderer: clips now decode lazily, at most two in memory (the seven clips at full size ran the 8 GB box out of memory; output unchanged).
 - Picture lock: rough-cut/sabarimala-rough-v6.mp4, 103.7 s, 1080x1920, 30 fps, -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions, approved chant unchanged.
 - Release package (release/): master mp4 (same file for Reels and Shorts), cover and grid check, Telugu SRT, METADATA.md (titles, descriptions with Kerala Tourism sources and the illustration note, tags, Instagram caption with a ritual share line, posting notes). Not published or scheduled: waits for Karunakar's full phone watch and yes.
-- Totals: Higgsfield 83.25 credits (32 stills + 6 corrections/new stills incl. unused S03v2 = 38... see entries above), ElevenLabs 1,382 characters (Scribe transcriptions 0).
+- Totals: Higgsfield 83.25 credits (stills 38.00 incl. the unused S03v2; clips C1 C2 C3 22.75; action clips K1 K2 K3 K4 22.50), ElevenLabs 1,382 characters (Scribe transcriptions 0).
