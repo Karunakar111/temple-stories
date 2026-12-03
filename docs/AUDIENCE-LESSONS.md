@@ -8,6 +8,8 @@ Read before scoring a topic (CREATIVE-BRIEF stage 1). Each rule comes from a lea
 2. Viewers who get past 3 s still share: Sakshi Ganapathi's shares per reach (3.3%) matched EP03. Fix the opening before blaming the topic.
 3. Post a festival topic in its season. Bonalu (Ashadam topic, posted in November) and Medaram (jatara years away) both stalled. Confounded with the 28 Nov drop, so not proven alone.
 4. One main post a day (28 Nov double post, both stalled).
+5. The strongest moment plus the question in the first 2 seconds, before any title, logo or setup (VISUAL-LESSONS 30; Rajanna lost 70% in the first 10 to 15 s behind a title card, then held). Accepted 3 Dec 2026.
+6. For shares, prefer ritual hooks (a ritual people do, then the story they don't know) over original moral stories. Rajanna, an original moral story, beat our typical reel on skip rate (36.2%) and likes (4.5%) but shared at 1.9% and saved at 0.3%, both below typical; EP03's ritual story shared at 3.3%. Accepted 3 Dec 2026; check against the next ritual episode at the same age.
 
 ## Scorecard calibration (2 Dec 2026)
 

@@ -23,7 +23,7 @@ Unchanged by this: the illustrated style and locked designs, ICONOGRAPHY sheets,
    | Audience interest | Will people want this now? | Season and festival dates, results of similar past reels, comments asking for it |
    | Cultural familiarity | How many Telugu viewers have seen or done this? | Done at many temples or one; part of everyday speech or not |
    | Curiosity | Is there a "why" most of them can't answer? | The question fits in one short line |
-   | Shareability | Is there one sentence they will repeat? | The retell sentence, written out |
+   | Shareability | Is there one sentence they will repeat? | The retell sentence, written out. Ritual hooks share more than original moral stories (AUDIENCE-LESSONS 6) |
 
    Pass mark: see "Calibration" below. A topic below the pass mark can still go ahead if Karunakar chooses it; the brief says so plainly.
    Two hard checks block a topic whatever its score: every claim the story rests on is sourced [A] or [B] (PRODUCTION_CHECKLIST tags), and every sacred image shown has a verified reference, or the plan shows it through light, people and objects.
@@ -43,7 +43,7 @@ Unchanged by this: the illustrated style and locked designs, ICONOGRAPHY sheets,
    - Payoff: the emotional or informational answer at the end, returning to the first object.
    - First answer by about 20 s in human terms, then a second question into the legend (EP03 shape).
 
-4. **Three hooks.** Different angles so the choice is real: A the strange act, B the stakes (what devotees hope for or fear), C the viewer's own memory of doing it. Each gives: first frame (what moves in second 1), Telugu narration (question spoken within 2 s), on-screen text (one element: the question big, the place small). Recommend one, with the reason.
+4. **Three hooks.** Standing rule (VISUAL-LESSONS 30): the strongest moment plus the question in the first 2 seconds, before any title, logo or setup. Different angles so the choice is real: A the strange act, B the stakes (what devotees hope for or fear), C the viewer's own memory of doing it. Each gives: first frame (what moves in second 1), Telugu narration (question spoken within 2 s), on-screen text (one element: the question big, the place small). Recommend one, with the reason.
 
 5. **Opening mock-up, watched muted.** The first 3 to 5 s of the recommended hook, from our own approved stills and free-licence photos (never copyrighted reference photos), Telugu text rendered with PIL/RAQM exactly as it will appear (not libass: lesson 29). Karunakar watches it on his phone with the sound off. Pass: in 3 s a stranger can tell what is happening and what is being asked. If nothing we own fits, a labelled layout sketch, plus a separate quote for one still that he approves or declines.
 
@@ -61,6 +61,7 @@ Unchanged by this: the illustrated style and locked designs, ICONOGRAPHY sheets,
 | Transition | A move or hold exists only to bridge two shots | Hard cut |
 | Visual strength | A still under a line that names an action; generic worship | Action, hands, an object, or a crop of the named detail |
 | Hook answered | First answer after about 20 s | Move it up |
+| First 2 seconds (rough cut) | A title card, logo or setup comes before the strongest moment and the question (VISUAL-LESSONS 30) | Move the moment and question to 0.0 s; title after, or cut |
 | Sound-off (rough cut) | Muted, the first 3 s don't show what is happening and what is asked | Fix frame or text before anything else |
 
 Each beat gets keep, cut or merge with its reason. The rough cut states its measured length and what was cut.
