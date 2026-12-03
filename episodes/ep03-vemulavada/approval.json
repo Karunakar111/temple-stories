@@ -1,0 +1,12 @@
+{
+  "episode": "ep03-vemulavada",
+  "script_sha256": "949200ba5e859530b65232bf172bf0b605d8c8b9b454b14e9677f126b94363e2",
+  "look_sha256": "ab7d5b2fa5ffc39f94a5312640d0dc16f1b2f205c3eed810fa036bff86a6c756",
+  "voice": "JWn8KOVJuYWznmih5YXL",
+  "caps": {
+    "higgsfield": "48",
+    "elevenlabs": "1249"
+  },
+  "approved_by": "Karunakar (chat, 24 Nov 2026 19:55 IST: EP03-08 under 299.5 Higgsfield / 6,668 ElevenLabs, one take each)",
+  "approved_at": "2026-11-24T14:29:58+00:00"
+}

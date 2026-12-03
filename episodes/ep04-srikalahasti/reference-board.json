@@ -1,0 +1,52 @@
+{
+ "episode": "ep04-srikalahasti",
+ "revision": 3,
+ "prepared": "2026-11-24",
+ "status_meanings": {
+  "approved-style": "EP01 art, style only",
+  "verified": "identity confirmed from a named source",
+  "needs photo": "identified place; a rights-cleared photo must be imported to Higgsfield before use",
+  "not depicted": "sacred imagery not drawn: light, lamps and reactions instead"
+ },
+ "references": [
+  {
+   "id": "STYLE-PATNAM",
+   "subject": "EP01 patnam close (accepted B-derived frame)",
+   "status": "approved-style",
+   "path": "assets/pilot/shot3-patnam-v3-final.png",
+   "use": "style input only",
+   "rights": "own artwork",
+   "media_id": "85b1b66a-3daa-4ab7-86e0-68bd5da05c9c",
+   "media_check": "2026-11-24: Higgsfield media 85b1b66a matches the repo file pixel for pixel (mean abs diff 0.0)"
+  },
+  {
+   "id": "S-ANIMALS",
+   "subject": "Spider, snake, elephant (natural, no giant fantasy spider)",
+   "status": "verified",
+   "basis": "Production book S1"
+  },
+  {
+   "id": "S-FOREST-STONE",
+   "subject": "The worshipped stone in the forest (legend)",
+   "status": "not depicted",
+   "basis": "Your rule: kept as a dark shape in shadow; the animals' actions and light carry it"
+  },
+  {
+   "id": "S-TEMPLE-LINGA",
+   "subject": "Present Srikalahasti linga",
+   "status": "not depicted",
+   "basis": "Sanctum photography prohibited; not drawn"
+  },
+  {
+   "status": "needs photo",
+   "media_id": "5e3aa08e-a783-4107-b012-bb46dbaa39b0",
+   "note": "Identified exterior. Needs one rights-cleared photo (e.g. Wikimedia Commons, CC licence) imported to Higgsfield; until then the stills that use it are held.",
+   "id": "S-EXTERIOR",
+   "subject": "Srikalahasti temple gopurams and the Swarnamukhi",
+   "photo": "Srikalahasti temple and Hill.jpg",
+   "licence": "CC BY-SA 4.0",
+   "credit": "Reference photo: iMahesh, Wikimedia Commons, CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Srikalahasti_temple_and_Hill.jpg"
+  }
+ ]
+}

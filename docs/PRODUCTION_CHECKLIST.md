@@ -9,13 +9,17 @@ Times are estimates for episode 1 and should fall sharply by episode 3.
 
 ## Stage 0 — Decide the episode (30 min)
 
-- [ ] Pick the temple and write one sentence: **what is the one thing a viewer will
-      remember?** If that sentence is dull, the episode will be dull. Change the angle,
-      not the production value.
+- [ ] Write the **creative brief** (`docs/CREATIVE-BRIEF.md`): topic scorecard, audiences,
+      central question and payoff, three hooks, muted opening mock-up, story direction with
+      the scene audit, platform plan and cost. Zero credits.
+- [ ] The retell sentence (the one thing a viewer will remember) goes in the scorecard.
+      If it is dull, change the angle, not the production value.
 - [ ] Check the **festival calendar**. Publishing two to four weeks before a temple's
       jatara is worth more than any amount of polish.
-- [ ] Decide the runtime and ratio before writing. Changing it later invalidates the
-      storyboard, the asset list and the render.
+- [ ] Decide the ratio before writing. Not the runtime: the story decides it.
+
+**Gate A:** Karunakar approves topic, hook, opening visual and storytelling direction.
+Nothing paid (narration, stills, clips, paid tests) before this.
 
 ## Stage 1 — Research (2–4 h for episode 1)
 

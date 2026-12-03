@@ -1,0 +1,58 @@
+{
+ "episode": "ep05-yadagirigutta",
+ "revision": 3,
+ "prepared": "2026-11-24",
+ "status_meanings": {
+  "approved-style": "EP01 art, style only",
+  "verified": "identity confirmed from a named source",
+  "needs photo": "identified place; a rights-cleared photo must be imported to Higgsfield before use",
+  "not depicted": "sacred imagery not drawn: light, lamps and reactions instead"
+ },
+ "references": [
+  {
+   "id": "STYLE-PATNAM",
+   "subject": "EP01 patnam close (accepted B-derived frame)",
+   "status": "approved-style",
+   "path": "assets/pilot/shot3-patnam-v3-final.png",
+   "use": "style input only",
+   "rights": "own artwork",
+   "media_id": "85b1b66a-3daa-4ab7-86e0-68bd5da05c9c",
+   "media_check": "2026-11-24: Higgsfield media 85b1b66a matches the repo file pixel for pixel (mean abs diff 0.0)"
+  },
+  {
+   "status": "needs photo",
+   "media_id": "d4aec73d-7b2c-4140-ac83-f995a060c8ee",
+   "note": "Identified exterior. Needs one rights-cleared photo (e.g. Wikimedia Commons, CC licence) imported to Higgsfield; until then the stills that use it are held.",
+   "id": "Y-HILL",
+   "subject": "Yadagirigutta hill and the present black-stone temple (rebuilt 2016-2022)",
+   "photo": "Sri Lakshminarasimha Swamy Temple Yadagirigutta Yadadri Telangana 07.jpg",
+   "licence": "CC BY 4.0",
+   "credit": "Reference photo: Ravindraoudeptling, Wikimedia Commons, CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sri_Lakshminarasimha_Swamy_Temple_Yadagirigutta_Yadadri_Telangana_07.jpg"
+  },
+  {
+   "id": "Y-FIGURES",
+   "subject": "Yada rishi and the woman devotee",
+   "status": "verified",
+   "basis": "literary illustration"
+  },
+  {
+   "id": "Y-GUIDE",
+   "subject": "Anjaneya as the guide",
+   "status": "not depicted",
+   "basis": "Your rule: light on the path and the rishi's reaction"
+  },
+  {
+   "id": "Y-DARSHAN",
+   "subject": "Lakshmi Narasimha at the first darshan",
+   "status": "not depicted",
+   "basis": "Light and the rishi's reaction"
+  },
+  {
+   "id": "Y-FORMS",
+   "subject": "The five forms, named on screen",
+   "status": "verified",
+   "basis": "Y1-Y2; names only, no statues"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "reviewed_by": "Claude",
+ "reviewed_at": "2026-11-24",
+ "basis": "shots.json revision 3, before generation",
+ "notes": [
+  {
+   "shot": "S04",
+   "phrase": "సేవకులు ముగ్గురినీ",
+   "severity": "resolved",
+   "note": "Resolved at no cost: the S04 prompt now shows the servitors from behind carrying on ropes; the deities are still never drawn. Same still, same price.",
+   "quote": 0
+  }
+ ]
+}

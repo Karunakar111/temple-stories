@@ -1,0 +1,10 @@
+EP05 Yadagirigutta: scheduled in Zoho Social on 26 Nov 2026, 20:2x IST (verified under Posts > Scheduled Posts)
+
+1. Instagram only (@gudikathalu): Fri 27 Nov 2026, 6:00 PM IST
+   Video: full film 96 s, publish file sha256 83963cd2ae8054c5 (46.4 MB, from yadagirigutta-ep05.mp4)
+   Caption: instagram-caption.txt (in-page match exact). Thumbnail: cover-1080x1920.jpg. Add to Feed on, not a trial reel.
+2. YouTube only (Gudi Kathalu | గుడి కథలు): Fri 27 Nov 2026, 6:00 PM IST
+   Video: 67.5 s cut, publish file sha256 37cba10a39b372a0 (32.4 MB, from yadagirigutta-ep05-youtube.mp4)
+   Post as Shorts, Public. Title sha 5e1273cdad165c2d, description sha cb077a940b802acf (both match youtube-description.txt).
+
+Edit 26 Nov 22:0x IST: Instagram caption updated in the scheduled post with the bio-link line (🛕) and the blessing (🙏 ఓం నమో నారసింహాయ); in-page match exact, schedule unchanged.

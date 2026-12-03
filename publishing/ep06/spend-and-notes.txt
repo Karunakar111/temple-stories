@@ -1,0 +1,16 @@
+EP06 Kanipakam release files (27 Nov 2026). Visual edit accepted (v3) with borders removed (v4 build). Not scheduled.
+
+Files
+- kanipakam-ep06.mp4: 100.78 s, 1080x1920 30 fps, -14.4 LUFS, -1.5 dBTP, 0 decode errors, no black or >2 s silence. sha 59d405b6b28e0894
+- kanipakam-ep06.te.srt: 49 cues, text matches the narration word for word (incl. the closing chant), no overlaps, max 37 chars, max 19 chars/s. sha e483b28ea65dda41
+- cover-1080x1920.jpg: temple (niche shows a lamp, no drawn deity), "వినాయకుడు బావిలో ఎందుకున్నాడు?". sha 918a73ca64038752
+- instagram-caption.txt (841 chars, 9 hashtags), youtube-description.txt (title sha 2bb7221b336ab5fc, description sha fcccc95cdedcfcd2)
+- Both platforms use the same full film (YouTube Shorts allows up to 3 min).
+
+Checks
+- Mute check: every narration run has a burned caption or a title/card on screen (3 edge samples under 0.1 s between captions).
+- Borders: drawn paper frame cropped off S04 clip and still, V1, V3; frame scan finds no edge strips.
+- Reveal labelled భావచిత్రం on screen and described in both texts as an illustration of the legend.
+
+Spend (EP06 v2-v4): Higgsfield 54, ElevenLabs 285. v1 files kept in archive-v1/.
+Build: scripts/ops/ep06/full_v4.py, then blessing_tail.py (chant, gain 7) and the -0.81 limiter.

@@ -1,0 +1,605 @@
+{
+ "episode": "ep05-yadagirigutta",
+ "revision": 3,
+ "timing_basis": "PROVISIONAL until the take: EP01's 14.68 chars/s, +0.5 s per paragraph, + planned breaths.",
+ "est_total_s": 81.2,
+ "narration": [
+  {
+   "beat": "VO",
+   "provider": "elevenlabs",
+   "asset_type": "narration",
+   "model": "eleven_v4",
+   "quote": "1152",
+   "settings": {
+    "voice": "JWn8KOVJuYWznmih5YXL",
+    "takes": 1
+   },
+   "text_path": "episodes/ep05-yadagirigutta/voice.te.txt",
+   "prompt": "voice.te.txt",
+   "references": [],
+   "needs": []
+  }
+ ],
+ "shots": [
+  {
+   "id": "CS-YADA",
+   "media_from": null,
+   "text": null,
+   "picture": "Character sheet: Yada rishi. Not on screen.",
+   "what_changes": "n/a",
+   "class": "paid still (character sheet)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Character sheet: an elderly rishi in simple saffron cloth with matted hair and a water pot, seated in penance and standing; front and three-quarter views, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": false,
+   "cut_to": null,
+   "est_start_s": null,
+   "est_dur_s": 0
+  },
+  {
+   "id": "CS-DEVOTEE",
+   "media_from": null,
+   "text": null,
+   "picture": "Character sheet: the woman devotee. Not on screen.",
+   "what_changes": "n/a",
+   "class": "paid still (character sheet)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Character sheet: a village woman devotee in a simple sari, front and three-quarter views, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": false,
+   "cut_to": null,
+   "est_start_s": null,
+   "est_dur_s": 0
+  },
+  {
+   "id": "S01",
+   "media_from": null,
+   "text": "యాదగిరిగుట్టలో నరసింహుడు ఏ గుహలో ఉన్నాడో ఎలా తెలిసింది?",
+   "picture": "The cave mouth from her point of view; cut before the reveal. Title first frame.",
+   "what_changes": "Torch light flickers at the mouth.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Point of view looking into a rocky cave mouth on a hill at night, torch light, the inside lost in darkness, attached style. No people. No text. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions."
+    }
+   ],
+   "local": [
+    "title card",
+    "LampGlow"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 0.0,
+   "est_dur_s": 3.75
+  },
+  {
+   "id": "S02",
+   "media_from": null,
+   "text": "దేవస్థానం చెప్పే ఓ కథ ప్రకారం, ఆ దారి ఒక భక్తురాలికి కలలో తెలిసిందట. కానీ కథ మొదలయ్యేది గుట్ట కింద, ఒక ఋషి దగ్గర.",
+   "picture": "Recurring hill silhouette; drop to its foot.",
+   "what_changes": "Light moves down the hill.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "Y-HILL",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-HILL",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The rocky hill of Yadagirigutta as in reference image 1, seen in silhouette at dawn with forest at its foot, attached style. No text."
+    }
+   ],
+   "local": [
+    "Stage camera"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 4.25,
+   "est_dur_s": 7.7
+  },
+  {
+   "id": "S03",
+   "media_from": null,
+   "text": "యాద ఋషి తపస్సు చేశాడట. ఆయన తపస్సుకు మెచ్చిన నారాయణుడు ఆంజనేయుణ్ని పంపాడు.",
+   "picture": "Yada looks up from his penance toward a light.",
+   "what_changes": "He opens his eyes and looks up.",
+   "class": "paid still + paid clip",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-YADA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The rishi (reference image 1) seated in penance at the foot of the hill, eyes closed, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-YADA:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "7.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 5,
+      "start_image": "<S03:still>"
+     },
+     "references": [
+      "S03:still"
+     ],
+     "needs": [
+      "Y-FIGURES"
+     ],
+     "after": [
+      "S03:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "The rishi opens his eyes and slowly looks up toward a soft warm light. Face stays the same. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 12.45,
+   "est_dur_s": 4.97
+  },
+  {
+   "id": "S04",
+   "media_from": null,
+   "text": "ఆంజనేయుడు ఋషికి దారి చూపాడు.",
+   "picture": "A warm light moves ahead along the forest path; the rishi follows it. The guide himself is not drawn.",
+   "what_changes": "Light leads; he follows.",
+   "class": "paid still + paid clip (protect the guidance)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-YADA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The rishi (reference image 1) standing on a forest path at the foot of the hill, turning toward a warm light further along the path, attached style. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-YADA:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "4.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 3,
+      "start_image": "<S04:still>"
+     },
+     "references": [
+      "S04:still"
+     ],
+     "needs": [
+      "Y-FIGURES"
+     ],
+     "after": [
+      "S04:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "The warm light moves along the path and the rishi follows it with joined hands. Face stays the same. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.8,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 17.42,
+   "est_dur_s": 2.71
+  },
+  {
+   "id": "S05",
+   "media_from": null,
+   "text": "అక్కడ యాద ఋషికి లక్ష్మీ నరసింహస్వామి దర్శనమిచ్చాడు. ఈ కథలో ఆ మొదటి దర్శనం జరిగేది గుట్ట కింద. ఋషి అక్కడే ఉండి స్వామిని ఎన్నో ఏళ్లు పూజించాడు.",
+   "picture": "First darshan carried by the rishi's face lit by radiance from beyond frame; years of worship pass.",
+   "what_changes": "Light; seasons pass (local TimeOfDay).",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-YADA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "At the foot of the hill, the rishi (reference image 1) with joined hands and tears of joy, his face lit by a radiant golden light from beyond the frame, attached style. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-YADA:still"
+     ]
+    }
+   ],
+   "local": [
+    "Bloom",
+    "TimeOfDay"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 20.13,
+   "est_dur_s": 9.6
+  },
+  {
+   "id": "S06",
+   "media_from": null,
+   "text": "యాద ఋషి కాలం తర్వాత, స్వామి అక్కడ ఉన్నాడని విని ఆ చుట్టుపక్కల గిరిజనులు పూజకు వచ్చేవారట. కొంతకాలానికి స్వామి గుట్ట మీదకు వెళ్లిపోయాడని కథ చెబుతుంది.",
+   "picture": "Local worshippers bring flowers to the foot of the hill.",
+   "what_changes": "Local push up the hill.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Villagers from the surrounding forest bringing flowers to the foot of the hill, respectful everyday dress, attached style. No caricature. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [
+    "push up the hill"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 30.23,
+   "est_dur_s": 10.08
+  },
+  {
+   "id": "S06b",
+   "media_from": null,
+   "text": "మరి ఎక్కడికి వెళ్లాడు? వాళ్లు ఎంత వెతికినా జాడ దొరకలేదు.",
+   "picture": "Night: a small torch party searching among the rocks of the hill.",
+   "what_changes": "Torches move across the hill.",
+   "class": "paid still (extra still, approved list) + paid clip",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Night on a rocky hillside: a small group of villagers with burning torches searching among the boulders, respectful everyday dress, attached style. No caricature. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "6",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 4,
+      "start_image": "<S06b:still>"
+     },
+     "references": [
+      "S06b:still"
+     ],
+     "needs": [
+      "Y-FIGURES"
+     ],
+     "after": [
+      "S06b:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "The small group with torches climbs among the rocks searching, moving left to right; torch light flickers on the boulders. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 40.31,
+   "est_dur_s": 3.81
+  },
+  {
+   "id": "S07",
+   "media_from": null,
+   "text": "ఒక రోజు వాళ్లలో ఒక భక్తురాలికి స్వామి కలలో కనిపించాడు. గుట్ట మీద ఓ పెద్ద గుహ ఉందని, తాను అక్కడ ఉన్నానని ఆమెకి తెలిపాడట. ఎన్నాళ్లుగానో వాళ్లు వెతుకుతున్న చోటు ఆ గుహ.",
+   "picture": "Eye level with her: the soft light behind her forms a cave opening.",
+   "what_changes": "Dream dissolve to cave.",
+   "class": "paid still + paid clip (protect the dream reveal)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-DEVOTEE:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Night: the woman devotee (reference image 1) asleep on a mat, her face in soft light, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-DEVOTEE:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "7.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 5,
+      "start_image": "<S07:still>"
+     },
+     "references": [
+      "S07:still"
+     ],
+     "needs": [
+      "Y-FIGURES"
+     ],
+     "after": [
+      "S07:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "Her face rests; the soft light behind her forms the outline of a rocky cave opening. Face stays the same. Camera slowly pushes in."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 44.62,
+   "est_dur_s": 11.17
+  },
+  {
+   "id": "S08",
+   "media_from": null,
+   "text": "అక్కడ అందరికీ స్వామి ఐదు రూపాల్లో దర్శనమిచ్చాడని చెబుతారు. జ్వాల నరసింహుడు. యోగానంద నరసింహుడు. గండభేరుండ నరసింహుడు. ఉగ్ర నరసింహుడు. లక్ష్మీ నరసింహుడు. అందుకే యాదగిరిగుట్టను పంచ నరసింహ క్షేత్రం అని కూడా పిలుస్తారు.",
+   "picture": "The woman and villagers at the cave mouth, faces lit from inside; each form named on its own beat (typeset), no statues.",
+   "what_changes": "Names appear one per beat.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-DEVOTEE:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-FIGURES",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The woman devotee (reference image 1) and villagers gathered at the mouth of a cave with lamps, faces lit by golden light from inside the cave, attached style. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-DEVOTEE:still"
+     ]
+    }
+   ],
+   "local": [
+    "typeset five names"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 56.29,
+   "est_dur_s": 14.51
+  },
+  {
+   "id": "S09",
+   "media_from": null,
+   "text": "మొదట ఆంజనేయుడు ఒక ఋషికి దారి చూపాడు. తరవాత ఒక భక్తురాలికి వచ్చిన కలతో ఊరివాళ్లందరికీ దారి తెలిసింది. మీ ఇంట్లో యాదగిరిగుట్ట కథ ఎట్లా చెప్పేవాళ్లు?",
+   "picture": "Echo the guiding light (reuse S04); the woman's dream (reuse S07) on her line; finish on the identified present temple.",
+   "what_changes": "Cut to S07 on 'భక్తురాలికి', then to today's temple.",
+   "class": "reuse + paid still",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "Y-HILL",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "Y-HILL",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The present black-stone Yadagirigutta temple on its hill exactly as in reference image 1, evening, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [
+    "comment card"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": [
+    [
+     "S04",
+     0.0
+    ],
+    [
+     "S07",
+     2.6
+    ],
+    [
+     "S09",
+     6.8
+    ]
+   ],
+   "est_start_s": 71.3,
+   "est_dur_s": 9.95
+  }
+ ]
+}

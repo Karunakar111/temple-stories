@@ -1,0 +1,873 @@
+{
+ "episode": "ep02-kolanupaka",
+ "revision": 3,
+ "timing_basis": "PROVISIONAL until the take: EP01's 14.68 chars/s, +0.5 s per paragraph, + planned breaths.",
+ "est_total_s": 101.6,
+ "narration": [
+  {
+   "beat": "VO",
+   "provider": "elevenlabs",
+   "asset_type": "narration",
+   "model": "eleven_v4",
+   "quote": "1430",
+   "settings": {
+    "voice": "JWn8KOVJuYWznmih5YXL",
+    "takes": 1
+   },
+   "text_path": "episodes/ep02-kolanupaka/voice.te.txt",
+   "prompt": "voice.te.txt",
+   "references": [],
+   "needs": []
+  }
+ ],
+ "shots": [
+  {
+   "id": "CS-RENUKA",
+   "media_from": null,
+   "text": null,
+   "picture": "Character sheet: Renukacharya. Not on screen.",
+   "what_changes": "n/a",
+   "class": "paid still (character sheet)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Character sheet of a Shaiva sage in the attached illustrated folk style: lean ascetic, sacred ash over the body, rudraksha strands, wooden staff, brass water pot; front and three-quarter views, plain warm paper. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": false,
+   "cut_to": null,
+   "est_start_s": null,
+   "est_dur_s": 0
+  },
+  {
+   "id": "CS-AGASTYA",
+   "media_from": null,
+   "text": null,
+   "picture": "Character sheet: Agastya and Lopamudra. Not on screen.",
+   "what_changes": "n/a",
+   "class": "paid still (character sheet)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Character sheet: the sage Agastya (short, bearded, pot-bellied, matted hair, water pot in his left hand) and his wife Lopamudra in a simple sari; front and three-quarter views, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": false,
+   "cut_to": null,
+   "est_start_s": null,
+   "est_dur_s": 0
+  },
+  {
+   "id": "S01",
+   "media_from": null,
+   "text": "కొలనుపాక సోమేశ్వర",
+   "picture": "Temple interior at night: rows of oil lamps lead to a sanctum doorway of warm light; worshippers' silhouettes. Title on the first frame.",
+   "what_changes": "Lamps flicker; light gathers in the doorway.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Interior of a stone Shiva temple at night seen from the hall: rows of oil lamps lead the eye to a sanctum doorway filled with warm golden light, its inside lost in the glow; two worshippers in silhouette with joined hands in the foreground, attached illustrated folk style. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [
+    "title card",
+    "LampGlow",
+    "Bloom"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 0.0,
+   "est_dur_s": 1.16
+  },
+  {
+   "id": "S02",
+   "media_from": null,
+   "text": "లింగం నుంచి ఓ గురువు వచ్చాడట. ఎవరాయన?",
+   "picture": "The emergence: a sage resolves out of the light in the sanctum doorway; hold on his face after the question.",
+   "what_changes": "Light becomes a figure; settles; we hold his face.",
+   "class": "paid still + paid clip (priority: emergence)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-RENUKA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The same temple doorway of golden light; a Shaiva sage (as in reference image 1) standing in the glow, the worshippers' silhouettes leaning back in wonder, attached style. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-RENUKA:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "6",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 4,
+      "start_image": "<S02:still>"
+     },
+     "references": [
+      "S02:still"
+     ],
+     "needs": [
+      "K-RENUKA"
+     ],
+     "after": [
+      "S02:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "The golden light around the sage softens as he becomes solid and still; the worshippers lean back slightly. His face, ash marks and rudraksha stay exactly the same. Camera almost still."
+    }
+   ],
+   "local": [],
+   "note": "Spans the whole hook plus a 1.2 s breath; the clip is cut to fit.",
+   "hold_after_s": 1.2,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 1.16,
+   "est_dur_s": 3.72
+  },
+  {
+   "id": "S03",
+   "media_from": null,
+   "text": "ఊరి జనం కూడా ఆయన్ని చూసి అదే అడిగారు. వీరశైవుల గ్రంథం ‘సిద్ధాంత శిఖామణి’లో ఈ కథ ఇలా సాగుతుంది.",
+   "picture": "Villagers looking up; source name typeset as an editorial card.",
+   "what_changes": "Card rises on 'సిద్ధాంత శిఖామణి'.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Villagers of a Telangana village gathered at a temple doorway at night, looking in with wonder, lamp light on their faces, attached style. Respectful, no caricature. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image."
+    }
+   ],
+   "local": [
+    "source card"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 5.38,
+   "est_dur_s": 6.4
+  },
+  {
+   "id": "S04",
+   "media_from": "S02",
+   "text": "ఒంటినిండా విభూతి. మెడలో రుద్రాక్షలు. చేతిలో దండం, కమండలం.",
+   "picture": "Details from the S02 still at 2k: ash, rudraksha, staff, water pot.",
+   "what_changes": "Camera moves detail to detail on each phrase.",
+   "class": "reuse + local",
+   "paid": [],
+   "local": [
+    "Stage camera"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 12.28,
+   "est_dur_s": 3.88
+  },
+  {
+   "id": "S05",
+   "media_from": null,
+   "text": "తన పేరు రేణుకసిద్ధుడని, శివుడి ఆజ్ఞతో ఇక్కడికి వచ్చానని ఆ యోగి చెప్పాడట. ఆయన్నే రేణుకాచార్యుడని పిలుస్తారు.",
+   "picture": "The sage speaking to seated villagers outside the temple; name typeset 'రేణుకాచార్యుడు'.",
+   "what_changes": "Name card on the name.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-RENUKA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The Shaiva sage (reference image 1) standing in a temple courtyard, speaking calmly to seated villagers, one hand raised in blessing, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-RENUKA:still"
+     ]
+    }
+   ],
+   "local": [
+    "name card"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 16.16,
+   "est_dur_s": 7.29
+  },
+  {
+   "id": "S06",
+   "media_from": null,
+   "text": "ఊరి వాళ్లు ఇంకా చూస్తుండగానే ఆయన ఆకాశమార్గాన మలయ పర్వతానికి వెళ్లాడు.",
+   "picture": "He rises out of frame; match cut to the mountain sky.",
+   "what_changes": "Upward departure; heads tilt up.",
+   "class": "paid clip + local match cut",
+   "paid": [
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "7.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 5,
+      "start_image": "<S05:still>"
+     },
+     "references": [
+      "S05:still"
+     ],
+     "needs": [
+      "K-RENUKA"
+     ],
+     "after": [
+      "S05:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "The sage rises gently straight upward and out of the top of the frame; the villagers tilt their heads to follow. Faces and dress stay the same. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 23.95,
+   "est_dur_s": 4.7
+  },
+  {
+   "id": "S07",
+   "media_from": null,
+   "text": "అక్కడ అగస్త్య మహర్షి ఆశ్రమం ఉంది.",
+   "picture": "Wooded mountain and ashram.",
+   "what_changes": "Mist, birds, hut lamp.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "MALAYA-ASHRAM",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "A wooded mountain ridge at dawn, a small thatched hermitage in a clearing with a sacred fire, attached illustrated folk style. No people. No text."
+    }
+   ],
+   "local": [
+    "Stage parallax",
+    "Birds"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 28.65,
+   "est_dur_s": 2.25
+  },
+  {
+   "id": "S08",
+   "media_from": null,
+   "text": "రేణుకాచార్యుణ్ని చూడగానే అగస్త్యుడు కూర్చున్న చోటు నుంచి లేచాడు.",
+   "picture": "Agastya sees the visitor and rises.",
+   "what_changes": "Agastya stands to receive him.",
+   "class": "paid still + paid clip",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Agastya (reference image 2) seated on a deer skin outside the hermitage, looking up as the Shaiva sage (reference image 1) arrives, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "7.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 5,
+      "start_image": "<S08:still>"
+     },
+     "references": [
+      "S08:still"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA"
+     ],
+     "after": [
+      "S08:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "Agastya rises from his seat and steps forward with joined hands to receive the visitor. Faces and dress stay the same; hands whole with five fingers. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 30.9,
+   "est_dur_s": 4.36
+  },
+  {
+   "id": "S09",
+   "media_from": null,
+   "text": "లోపాముద్ర నీళ్లు తీసుకొచ్చింది.",
+   "picture": "Lopamudra brings the vessel; Agastya receives it.",
+   "what_changes": "One readable hand-over.",
+   "class": "paid still + paid clip (priority: two-person welcome)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Outside the hermitage: Lopamudra (reference image 2) has just arrived beside Agastya (reference image 2), holding a brass water vessel out to him with both hands; Agastya reaches for it; the visiting Shaiva sage (reference image 1) stands a step away, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "4.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 3,
+      "start_image": "<S09:still>"
+     },
+     "references": [
+      "S09:still"
+     ],
+     "needs": [
+      "K-AGASTYA"
+     ],
+     "after": [
+      "S09:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "Lopamudra offers the brass vessel; Agastya takes it in both hands and she lets go and steps back. One continuous hand-over. Faces and dress stay the same; hands whole with five fingers. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.6,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 35.26,
+   "est_dur_s": 2.71
+  },
+  {
+   "id": "S10",
+   "media_from": null,
+   "text": "ఆ నీళ్లతో అగస్త్యుడు స్వయంగా అతిథి పాదాలు కడిగాడు.",
+   "picture": "Closer: Agastya washes the visitor's feet.",
+   "what_changes": "Water pours; hands wash.",
+   "class": "paid still + paid clip (priority)",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Close view: Agastya (reference image 2) kneeling, pouring water from a brass vessel over the bare feet of the standing Shaiva sage (reference image 1), attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still"
+     ]
+    },
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "6",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 4,
+      "start_image": "<S10:still>"
+     },
+     "references": [
+      "S10:still"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA"
+     ],
+     "after": [
+      "S10:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "Agastya pours water slowly over the visitor's feet and gently washes them with his other hand. Feet, hands and faces stay whole and the same. Camera still."
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 37.97,
+   "est_dur_s": 3.41
+  },
+  {
+   "id": "S11",
+   "media_from": null,
+   "text": "ఆ తర్వాత ఇద్దరూ కూర్చున్నారు. ఎన్నో ఆగమాలు విన్న అగస్త్యుడికే ఇంకా సందేహాలున్నాయట. శివతత్త్వాన్ని మీ నోట వినాలని అడిగాడు.",
+   "picture": "Both seated; Agastya asks.",
+   "what_changes": "Cut on the question.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "Agastya (reference image 2) and the Shaiva sage (reference image 1) seated facing each other on mats inside the hermitage, Lopamudra seated a little behind Agastya; Agastya asks with an open hand, the sage listens with lowered eyes, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "CS-RENUKA:still",
+      "CS-AGASTYA:still"
+     ]
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 41.88,
+   "est_dur_s": 8.24
+  },
+  {
+   "id": "S12",
+   "media_from": null,
+   "text": "రేణుకాచార్యుడు ఒక్క క్షణం శివుణ్ని తలచుకుని చెప్పడం మొదలుపెట్టాడు.",
+   "picture": "Teacher pauses, then begins; listening reaction.",
+   "what_changes": "Key-pose cut T1 -> T2 (Experiment 01).",
+   "class": "paid still (second key pose) + local KeyPoseCut",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "S11:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-AGASTYA",
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "SAME composition and camera as reference image 1: now the Shaiva sage looks up and speaks with a raised teaching hand while Agastya listens with joined hands, attached style. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "S11:still"
+     ]
+    }
+   ],
+   "local": [
+    "KeyPoseCut"
+   ],
+   "note": "If the two key poses do not register, a straight cut (no extra spend).",
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 50.12,
+   "est_dur_s": 4.5
+  },
+  {
+   "id": "S13",
+   "media_from": "S12",
+   "text": "భక్తుని ప్రయాణం ఎక్కడ మొదలవుతుంది? శివుడితో ఐక్యం కావడమంటే ఏంటి? ఆ గ్రంథం ముందుకు సాగేది ఇలాంటి ప్రశ్నలతోనే.",
+   "picture": "The two questions typeset over the dimmed S12 frame.",
+   "what_changes": "Each question on its phrase.",
+   "class": "reuse + local",
+   "paid": [],
+   "local": [
+    "typeset questions"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 54.62,
+   "est_dur_s": 7.36
+  },
+  {
+   "id": "S14",
+   "media_from": null,
+   "text": "కథ చివర్లో రేణుకాచార్యుడు మళ్లీ కొలనుపాకకు వచ్చాడు. ఊరి జనం చూస్తుండగా సోమేశ్వరుడి ఎదుట నిలబడి ప్రార్థించాడు.",
+   "picture": "Return to the opening composition: the sage in prayer at the glowing doorway, villagers watching.",
+   "what_changes": "Lamps; slow push.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "S01:still",
+      "CS-RENUKA:still",
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-RENUKA",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "The same temple interior as reference image 1: the Shaiva sage (reference image 2) standing before the glowing sanctum doorway with palms joined in prayer, villagers watching from behind, attached style. No deity figure, idol, murti or linga is visible; the sacred presence is carried only by light, lamps and the worshippers' reactions. All figures fully clothed in simple period dress. No text, letters or script anywhere in the image.",
+     "after": [
+      "S01:still",
+      "CS-RENUKA:still"
+     ]
+    }
+   ],
+   "local": [],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 62.48,
+   "est_dur_s": 7.43
+  },
+  {
+   "id": "S15",
+   "media_from": null,
+   "text": "లింగం నుంచి శివుడి పిలుపు వినిపించిందట. వచ్చిన దారినే, ఒక జ్యోతిలా, ఆయన అందులో ఐక్యమయ్యాడని ఈ సంప్రదాయం చెబుతుంది.",
+   "picture": "He becomes light and flows into the doorway's glow; a witness lowers his hands.",
+   "what_changes": "Figure becomes light and merges.",
+   "class": "paid clip (priority: return into light) + local Bloom",
+   "paid": [
+    {
+     "max_s": 5,
+     "provider": "higgsfield",
+     "asset_type": "clip",
+     "model": "kling3_0",
+     "quote": "7.5",
+     "settings": {
+      "mode": "pro",
+      "sound": "off",
+      "aspect_ratio": "9:16",
+      "duration": 5,
+      "start_image": "<S14:still>"
+     },
+     "references": [
+      "S14:still"
+     ],
+     "needs": [
+      "K-RENUKA"
+     ],
+     "after": [
+      "S14:still"
+     ],
+     "timing_dependent": true,
+     "prompt": "The sage slowly turns into soft golden light that flows into the glowing sanctum doorway and disappears; a villager lowers his joined hands. Nothing inside the doorway becomes visible. Camera still."
+    }
+   ],
+   "local": [],
+   "note": "Artistic depiction of a tradition",
+   "hold_after_s": 0.6,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 69.91,
+   "est_dur_s": 8.37
+  },
+  {
+   "id": "S16a",
+   "media_from": "S16b",
+   "text": "ఇదే గుడి గురించి రాతి మీద మిగిలిన మాట కూడా ఒకటుంది.",
+   "picture": "The inscription card: the carved stone in raking light (the S16b still) before the date builds.",
+   "what_changes": "Light rakes across the stone.",
+   "class": "reuse (S16b inscription still) + local",
+   "paid": [],
+   "local": [
+    "Stage camera"
+   ],
+   "note": "No exterior photo needed (24 Nov)",
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 78.78,
+   "est_dur_s": 3.47
+  },
+  {
+   "id": "S16b",
+   "media_from": null,
+   "text": "వెయ్యి అరవై ఏడో సంవత్సరపు శాసనంలో ఇక్కడి స్వయంభూ సోమేశ్వరుడి పూజలకు ఇచ్చిన దానం నమోదైంది.",
+   "picture": "Stone detail in raking light; typeset 'క్రీ.శ. 1067 · పూజలకు దానం' builds on the year.",
+   "what_changes": "Light rakes; caption builds.",
+   "class": "paid still + local",
+   "paid": [
+    {
+     "provider": "higgsfield",
+     "asset_type": "still",
+     "model": "nano_banana_2",
+     "quote": "2",
+     "settings": {
+      "resolution": "2k",
+      "aspect_ratio": "9:16"
+     },
+     "references": [
+      "STYLE-PATNAM"
+     ],
+     "needs": [
+      "K-INSCRIPTION-TEXT",
+      "STYLE-PATNAM"
+     ],
+     "prompt": "A weathered grey stone slab with eroded, unreadable carved lines in a museum courtyard, raking evening light, attached style. No legible letters of any script."
+    }
+   ],
+   "local": [
+    "date card"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 82.25,
+   "est_dur_s": 6.06
+  },
+  {
+   "id": "S16c",
+   "media_from": "S01",
+   "text": "అంటే అప్పటికే ఇక్కడ పూజలు జరుగుతున్నాయని తెలుస్తోంది.",
+   "picture": "Consequence: worship continuing (reuse S01 with lamps and arati glow).",
+   "what_changes": "Lamps brighten; arati light circles.",
+   "class": "reuse + local",
+   "paid": [],
+   "local": [
+    "LampGlow",
+    "Bloom"
+   ],
+   "note": null,
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 88.31,
+   "est_dur_s": 3.61
+  },
+  {
+   "id": "S17",
+   "media_from": "S05",
+   "text": "కొలనుపాక వెళ్తే ఈ రెండు గుర్తుపెట్టుకోండి. లింగం దగ్గర రేణుకాచార్యుడి కథ. గుడి ఆవరణలోని శాసనంలో, ఆ పూజలు కొనసాగేందుకు ఎవరో ఇచ్చిన దానం.",
+   "picture": "Close on the approved Renukacharya artwork (the S05 still: the sage addressing the villagers); the two reminders typeset.",
+   "what_changes": "Slow push; two lines appear.",
+   "class": "reuse (S05 Renukacharya still) + local",
+   "paid": [],
+   "local": [
+    "reminders"
+   ],
+   "note": "No exterior photo needed (24 Nov)",
+   "hold_after_s": 0.0,
+   "clip_spans": null,
+   "on_screen": true,
+   "cut_to": null,
+   "est_start_s": 92.42,
+   "est_dur_s": 9.2
+  }
+ ]
+}

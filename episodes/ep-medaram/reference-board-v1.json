@@ -1,0 +1,109 @@
+{
+ "episode": "ep-medaram",
+ "revision": 1,
+ "prepared": "2026-11-28",
+ "note": "Drawing references only; not shown in the film. Higgsfield imports are free. All Commons photos date from 2018 or earlier; the gaddelu complex was rebuilt for the 2026 jatara, so the layout of today-frames needs a current photo.",
+ "references": [
+  {
+   "id": "R01",
+   "subject": "Sammakka gadde with the old tree",
+   "file": "R-sammakka-gadde-tree.jpg",
+   "media_id": "385ca118-7678-4839-8b8e-6c3661ed7efc",
+   "use": "S01, S21: gadde identity, tree, crowd scale",
+   "credit": "Sammakka gadde at sammakka saarakka jatara.jpg, Kasyap, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R02",
+   "subject": "Sammakka gadde pole, turmeric and vermilion",
+   "file": "R-sammakka-gadde-pole.jpg",
+   "media_id": "5c0a971b-8e52-4bc4-9f6f-af8a31ad8df1",
+   "use": "S02: the pole close-up; colours and cloth",
+   "credit": "Sammakka pic Medaram Jatara.jpg, Tmamatha, CC BY 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R03",
+   "subject": "Saralamma gadde with jaggery sacks",
+   "file": "R-saralamma-gadde-jaggery.jpg",
+   "media_id": "6e795704-a93d-455b-9e0b-9ee50637eba7",
+   "use": "S03: jaggery as offered, railings",
+   "credit": "Saarakka gadde.jpg, Kasyap, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R04",
+   "subject": "Jaggery weighing scale at the gaddelu (2018)",
+   "file": "R-weighing-scale.jpg",
+   "media_id": "a9489191-bf3f-46d2-84c3-b5dce729fa12",
+   "use": "S04: hanging scale, garlanded frame, jaggery blocks stacked on one pan; no likeness of the people",
+   "credit": "Vice President's Secretariat, GODL-India, Wikimedia Commons (2018)"
+  },
+  {
+   "id": "R05",
+   "subject": "Offering heap around the gadde pole",
+   "file": "R-offering-heap.jpg",
+   "media_id": "87888382-5aa5-40f2-90eb-9c29c0704256",
+   "use": "S19: how offerings pile up",
+   "credit": "Medaram sammakka sarakka jatara.jpg, Srikanth4sravya, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R06",
+   "subject": "Gadde at night, poles and garlands",
+   "file": "R-gadde-night.jpg",
+   "media_id": "1755206a-bbe8-49b2-b49d-d9056f6bf967",
+   "use": "S18: arrival at night",
+   "credit": "Sammakka sarakka jatara.jpg, Karthikreddy.c, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R07",
+   "subject": "Koya elder, ceremonial headdress",
+   "file": "R-koya-elder.jpg",
+   "media_id": "58fe68b3-91e2-4a88-bbdf-c17f5eb63d58",
+   "use": "Costume detail for priests (S17); never a likeness of this person",
+   "credit": "Koya Dora.jpg, Srikanth4sravya, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R08",
+   "subject": "Koya horned headgear",
+   "file": "R-koya-headgear.jpg",
+   "media_id": "25f987a0-6dc3-47e7-8b9c-bff1cdcb6f20",
+   "use": "S09 costume detail; photographed outside Telangana, check with a local reader",
+   "credit": "Koya headgear.jpg, Prateek Pattanaik, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R09",
+   "subject": "Jampanna vagu bathing",
+   "file": "R-jampanna-vagu.jpg",
+   "media_id": "ad6e1051-1c31-4b27-9a37-385305555f30",
+   "use": "Jatara atmosphere; spare shot if needed",
+   "credit": "People in Jampanna vaagu.jpg, Sureshphotojournalist, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "id": "R10",
+   "subject": "Eturnagaram forest near Medaram",
+   "file": "R-forest-eturnagaram.jpg",
+   "media_id": "8085750b-4278-43fc-9133-7c4dda1d6f52",
+   "use": "S05, S13 to S15: forest type and light for the legend path",
+   "credit": "Eturnagaram forest.jpg, CC BY-SA, Wikimedia Commons (author to confirm)"
+  },
+  {
+   "id": "N01",
+   "subject": "Current (2026) gaddelu layout",
+   "file": null,
+   "use": "All today-frames: the rebuilt platforms and pillars",
+   "credit": "Needed: rights-cleared photo (Telangana Digital Media / Endowments)"
+  },
+  {
+   "id": "N03",
+   "subject": "Priests bringing Sammakka from Chilakalagutta (public moment)",
+   "file": null,
+   "use": "S17: dress, torches, crowd; casket stays obscured",
+   "credit": "Needed: rights-cleared photo of the public procession only"
+  },
+  {
+   "id": "N04",
+   "subject": "Period soldiers for the Kakatiya force",
+   "file": null,
+   "use": "S08, S10: kept generic, no insignia claims",
+   "credit": "Needed: museum or sculpture reference (e.g. Kakatiya-era temple reliefs)"
+  }
+ ]
+}

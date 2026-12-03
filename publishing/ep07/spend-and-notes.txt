@@ -1,0 +1,6 @@
+EP07 Puri (Chhera Pahanra). Visuals locked at v2 (28 Nov, 23:06). No further paid generation.
+Spend: Higgsfield 40.5 (reference sheets + keyframes + repairs); ElevenLabs 726 (narration, 13 lines, one take each). No clips generated for EP07; S01/S06 clips reused from earlier.
+Build: scripts/ops/ep07/rough_chhera_v2.py, then blessing_tail.py (chant L13, gain 7, 2.2 s), then follow_card.py --seconds 2.0 (keeps the end silence under 2 s).
+SRT: film captions plus the two card-window lines (L05, Bahuda sentence) and the chant.
+Cover: K11 background, title in the grid-safe band (y 240 to 1680).
+Unverified: spoken pronunciation could not be played back here; listen once before posting.

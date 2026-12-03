@@ -1,0 +1,182 @@
+[
+ {
+  "index": 1,
+  "id": "V1",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. WIDE SHOT: a small thatched mud hut at the edge of a dry, cracked red-soil field under a pale hazy sky with no clouds; Ramayya stands alone at the field's edge, one hand shading his eyes, looking up at the empty sky for rain. A few dry palms. Quiet, worried mood."
+  }
+ },
+ {
+  "index": 2,
+  "id": "V2",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. MEDIUM SHOT: Ramayya walking slowly along a dry furrow, sowing seeds by hand from a small, almost empty cloth pouch tied at his waist; a few seeds falling from his fingers onto the cracked red soil. The hut small in the background."
+  }
+ },
+ {
+  "index": 3,
+  "id": "V3",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. MEDIUM WIDE SHOT at dusk: Ramayya sits on a raised earthen field bund, hands joined in prayer at his chest, eyes closed, facing a distant low hill silhouetted against an orange-violet sky. The dry field around him. No temple, no deity, no figure in the sky."
+  }
+ },
+ {
+  "index": 4,
+  "id": "H1",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. MEDIUM SHOT: first monsoon rain pouring over the field; Ramayya stands in the rain with his face turned up and both palms open, smiling with relief, his shirt soaked; raindrops splashing on the red soil, dark clouds above."
+  }
+ },
+ {
+  "index": 5,
+  "id": "H2",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. WIDE SHOT: a lush green paddy field under a bright sky after rain; Ramayya bent forward, knee-deep in the green rice plants, working with his hands; water glinting between the rows; the hut in the background."
+  }
+ },
+ {
+  "index": 6,
+  "id": "H3",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. MEDIUM WIDE SHOT: golden harvest; Ramayya carries a large sheaf of ripe golden paddy on his shoulder, his wife beside him holds a sickle and a smaller sheaf, the boy runs ahead carrying a tiny bundle; all three smiling; golden stubble field, late afternoon light."
+  }
+ },
+ {
+  "index": 7,
+  "id": "K1",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. MEDIUM SHOT at night inside the mud hut kitchen: the wife crouches by a clay stove, lifting the lid of a cooking vessel; steam rises from freshly cooked white rice; warm orange light from the stove fire and a small oil lamp; clay vessels on a shelf."
+  }
+ },
+ {
+  "index": 8,
+  "id": "K2",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. CLOSE SHOT at night on a woven mat inside the hut: the plain unpainted terracotta pot with its white cloth tied over the mouth with jute string, kept slightly apart; beside it two cloth-wrapped food bundles tied in knots; a small oil lamp glowing nearby; the wife's hands just finishing the last knot at the frame edge."
+  }
+ },
+ {
+  "index": 9,
+  "id": "D1",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Characters exactly as in reference image 1: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); his wife (green cotton sari, hair in a bun); the boy (about 8, white vest, khaki shorts). Props: the offering pot is always a plain unpainted terracotta pot with a white cloth tied over its mouth with jute string. Rural Telangana, red soil, neem and palm trees. CINEMATIC 16:9 framing. WIDE SHOT at dawn: the bamboo bullock cart with two white yoked bulls leaves the hut along a red-soil track; Ramayya sits at the front holding the reins, the boy beside him; the covered clay pot and two bundles in the cart; the wife stands at the hut doorway, one hand raised in farewell; soft pink-blue dawn sky."
+  }
+ }
+]

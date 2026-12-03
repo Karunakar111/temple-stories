@@ -1,0 +1,12 @@
+{
+  "episode": "ep05-yadagirigutta",
+  "script_sha256": "b7e4ad325a1a5bbdd432e0abc7608f031123b0a8b99fc74272e37ce5a2cc82a6",
+  "look_sha256": "5c6d8dc1ddd2284f24290f1b203cdabf1da25770b486f6c89d43a86ce57f3480",
+  "voice": "JWn8KOVJuYWznmih5YXL",
+  "caps": {
+    "higgsfield": "49.5",
+    "elevenlabs": "1152"
+  },
+  "approved_by": "Karunakar (chat, 24 Nov 2026 19:55 IST: EP03-08 under 299.5 Higgsfield / 6,668 ElevenLabs, one take each)",
+  "approved_at": "2026-11-24T14:29:58+00:00"
+}

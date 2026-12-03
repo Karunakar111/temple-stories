@@ -1,0 +1,465 @@
+{
+ "total": 208.14,
+ "scenes": [
+  {
+   "scene": "1 Cold open (locked)",
+   "start": 0.0,
+   "end": 7.16,
+   "len": 7.16
+  },
+  {
+   "scene": "2 Village",
+   "start": 8.06,
+   "end": 19.01,
+   "len": 10.95
+  },
+  {
+   "scene": "3 Vow",
+   "start": 19.91,
+   "end": 29.9,
+   "len": 9.99
+  },
+  {
+   "scene": "4 Rain to harvest",
+   "start": 30.8,
+   "end": 36.54,
+   "len": 5.74
+  },
+  {
+   "scene": "5 Home",
+   "start": 37.44,
+   "end": 48.12,
+   "len": 10.68
+  },
+  {
+   "scene": "6 Departure",
+   "start": 49.02,
+   "end": 55.01,
+   "len": 5.99
+  },
+  {
+   "scene": "7 The tree",
+   "start": 55.91,
+   "end": 123.97,
+   "len": 68.06
+  },
+  {
+   "scene": "8 Vemulawada",
+   "start": 124.87,
+   "end": 143.15,
+   "len": 18.28
+  },
+  {
+   "scene": "9 The dream",
+   "start": 144.05,
+   "end": 161.58,
+   "len": 17.53
+  },
+  {
+   "scene": "10 Waking",
+   "start": 162.48,
+   "end": 180.18,
+   "len": 17.7
+  },
+  {
+   "scene": "11 The way home",
+   "start": 181.08,
+   "end": 208.14,
+   "len": 27.06
+  }
+ ],
+ "events": [
+  {
+   "scene": "1 Cold open (locked)",
+   "kind": "fixed",
+   "at": 0.0,
+   "len": 7.16,
+   "what": "opening-test-v3: C1 untying, O2, O3, O4, old man, title"
+  },
+  {
+   "scene": "2 Village",
+   "kind": "say",
+   "take": "NA",
+   "src_in": 0,
+   "src_out": 10.95,
+   "at": 8.06,
+   "len": 10.95,
+   "shots": "black after title, then V1, V2"
+  },
+  {
+   "scene": "3 Vow",
+   "kind": "say",
+   "take": "NB",
+   "src_in": 0,
+   "src_out": 3.21,
+   "at": 19.91,
+   "len": 3.21,
+   "shots": "V3"
+  },
+  {
+   "scene": "3 Vow",
+   "kind": "say",
+   "take": "R01",
+   "src_in": 0,
+   "src_out": 5.33,
+   "at": 23.57,
+   "len": 5.33,
+   "shots": "V3 push"
+  },
+  {
+   "scene": "3 Vow",
+   "kind": "hold",
+   "at": 28.9,
+   "len": 1.0,
+   "what": "dusk settles"
+  },
+  {
+   "scene": "4 Rain to harvest",
+   "kind": "say",
+   "take": "NC",
+   "src_in": 0,
+   "src_out": 5.74,
+   "at": 30.8,
+   "len": 5.74,
+   "shots": "H1, H2, H3"
+  },
+  {
+   "scene": "5 Home",
+   "kind": "say",
+   "take": "NC",
+   "src_in": 5.74,
+   "src_out": 15.82,
+   "at": 37.44,
+   "len": 10.08,
+   "shots": "K1, K2"
+  },
+  {
+   "scene": "5 Home",
+   "kind": "hold",
+   "at": 47.52,
+   "len": 0.6,
+   "what": "pot and bundles"
+  },
+  {
+   "scene": "6 Departure",
+   "kind": "say",
+   "take": "NC",
+   "src_in": 15.82,
+   "src_out": 20.61,
+   "at": 49.02,
+   "len": 4.79,
+   "shots": "D1"
+  },
+  {
+   "scene": "6 Departure",
+   "kind": "hold",
+   "at": 53.81,
+   "len": 1.2,
+   "what": "cart leaves"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "ND",
+   "src_in": 0,
+   "src_out": 7.8,
+   "at": 55.91,
+   "len": 7.8,
+   "shots": "T4, T5"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "O01",
+   "src_in": 0,
+   "src_out": 3.24,
+   "at": 64.16,
+   "len": 3.24,
+   "shots": "T6"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "NE",
+   "src_in": 0,
+   "src_out": 26.49,
+   "at": 67.85,
+   "len": 26.49,
+   "shots": "T7 / C2 from T8 / C3 from T9 / T9b / T10 / O1"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "hold",
+   "at": 94.34,
+   "len": 0.4,
+   "what": "O3 reused"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "S00-opening-reuse",
+   "src_in": 0,
+   "src_out": 3.4,
+   "at": 95.19,
+   "len": 3.4,
+   "shots": "O3 then O2 (same take as the opening)"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "hold",
+   "at": 98.59,
+   "len": 0.6,
+   "what": "O4 reused"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "R02",
+   "src_in": 0,
+   "src_out": 5.33,
+   "at": 99.64,
+   "len": 5.33,
+   "shots": "T10d"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "hold",
+   "at": 104.97,
+   "len": 5.0,
+   "what": "C1 full: cover off, rice served; last frame = T10c"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "NF",
+   "src_in": 0,
+   "src_out": 2.21,
+   "at": 110.42,
+   "len": 2.21,
+   "shots": "T11"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "O02",
+   "src_in": 0,
+   "src_out": 1.72,
+   "at": 113.08,
+   "len": 1.72,
+   "shots": "T11"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "R03",
+   "src_in": 0,
+   "src_out": 3.85,
+   "at": 115.25,
+   "len": 3.85,
+   "shots": "T11"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "hold",
+   "at": 119.1,
+   "len": 0.8,
+   "what": "T12 smile begins"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "say",
+   "take": "O03",
+   "src_in": 0,
+   "src_out": 2.12,
+   "at": 120.35,
+   "len": 2.12,
+   "shots": "T12 voice-over"
+  },
+  {
+   "scene": "7 The tree",
+   "kind": "hold",
+   "at": 122.47,
+   "len": 1.5,
+   "what": "T12 holds; bulls natural"
+  },
+  {
+   "scene": "8 Vemulawada",
+   "kind": "say",
+   "take": "NG",
+   "src_in": 0,
+   "src_out": 10.53,
+   "at": 124.87,
+   "len": 10.53,
+   "shots": "E1, E2, E3"
+  },
+  {
+   "scene": "8 Vemulawada",
+   "kind": "say",
+   "take": "R04",
+   "src_in": 0,
+   "src_out": 5.8,
+   "at": 135.85,
+   "len": 5.8,
+   "shots": "E3"
+  },
+  {
+   "scene": "8 Vemulawada",
+   "kind": "hold",
+   "at": 141.65,
+   "len": 1.5,
+   "what": "sanctum light"
+  },
+  {
+   "scene": "9 The dream",
+   "kind": "say",
+   "take": "NH",
+   "src_in": 0,
+   "src_out": 6.54,
+   "at": 144.05,
+   "len": 6.54,
+   "shots": "N1"
+  },
+  {
+   "scene": "9 The dream",
+   "kind": "hold",
+   "at": 150.59,
+   "len": 1.0,
+   "what": "lamp flares, no figure"
+  },
+  {
+   "scene": "9 The dream",
+   "kind": "say",
+   "take": "O04-dream-reuse",
+   "src_in": 0,
+   "src_out": 8.34,
+   "at": 152.04,
+   "len": 8.34,
+   "shots": "N2 (approved take, echo added in the mix)"
+  },
+  {
+   "scene": "9 The dream",
+   "kind": "hold",
+   "at": 160.38,
+   "len": 1.2,
+   "what": "echo tail"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "say",
+   "take": "NI",
+   "src_in": 0,
+   "src_out": 2.19,
+   "at": 162.48,
+   "len": 2.19,
+   "shots": "C4 from W1"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "hold",
+   "at": 164.67,
+   "len": 1.0,
+   "what": "C4 continues"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "say",
+   "take": "R05",
+   "src_in": 0,
+   "src_out": 2.64,
+   "at": 166.12,
+   "len": 2.64,
+   "shots": "W2"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "say",
+   "take": "NJ",
+   "src_in": 0,
+   "src_out": 4.53,
+   "at": 169.21,
+   "len": 4.53,
+   "shots": "W3"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "say",
+   "take": "R06",
+   "src_in": 0,
+   "src_out": 3.18,
+   "at": 174.19,
+   "len": 3.18,
+   "shots": "W3"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "say",
+   "take": "NK",
+   "src_in": 0,
+   "src_out": 1.86,
+   "at": 177.82,
+   "len": 1.86,
+   "shots": "W4"
+  },
+  {
+   "scene": "10 Waking",
+   "kind": "hold",
+   "at": 179.68,
+   "len": 0.5,
+   "what": "W4"
+  },
+  {
+   "scene": "11 The way home",
+   "kind": "say",
+   "take": "NK",
+   "src_in": 1.86,
+   "src_out": 7.01,
+   "at": 181.08,
+   "len": 5.15,
+   "shots": "R1"
+  },
+  {
+   "scene": "11 The way home",
+   "kind": "say",
+   "take": "S01",
+   "src_in": 0,
+   "src_out": 4.52,
+   "at": 186.68,
+   "len": 4.52,
+   "shots": "R1"
+  },
+  {
+   "scene": "11 The way home",
+   "kind": "say",
+   "take": "NL",
+   "src_in": 0,
+   "src_out": 1.49,
+   "at": 191.65,
+   "len": 1.49,
+   "shots": "R2"
+  },
+  {
+   "scene": "11 The way home",
+   "kind": "say",
+   "take": "R07",
+   "src_in": 0,
+   "src_out": 6.55,
+   "at": 193.59,
+   "len": 6.55,
+   "shots": "R2"
+  },
+  {
+   "scene": "11 The way home",
+   "kind": "hold",
+   "at": 200.14,
+   "len": 5.0,
+   "what": "C5 cart into the sunset"
+  },
+  {
+   "scene": "11 The way home",
+   "kind": "hold",
+   "at": 205.14,
+   "len": 3.0,
+   "what": "end title"
+  }
+ ]
+}

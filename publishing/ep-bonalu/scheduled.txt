@@ -1,0 +1,5 @@
+Bonalu (Ujjaini Mahankali): scheduled in Zoho Social on 28 Nov 2026, about 02:20 IST (approved by Karunakar 01:50; date confirmed as today).
+Release: Sat 28 Nov 2026, 10:00 AM IST, one post to Instagram @gudikathalu (Reel, Add to Feed on, not a trial reel, thumbnail cover-1080x1920.jpg) and YouTube @gudikathalutelugu (Post as Shorts, Public).
+Video: full film 93.8 s, publish encode 41,636,041 bytes, sha256 fed48f0bfa3b4a84, reassembled in the page and matched before attaching. Same file on both channels (no separate YouTube cut, by his choice).
+Caption: instagram-caption.txt, in-page match exact. YouTube title sha f0b56a3f90439a47, description sha 8aa3e5a5f9778f58 (both match youtube-description.txt).
+Verified under Posts > Scheduled Posts (All and YouTube tabs).

@@ -1,0 +1,27 @@
+{
+ "reviewed_by": "Claude",
+ "reviewed_at": "2026-11-24",
+ "basis": "shots.json revision 3, before generation",
+ "notes": [
+  {
+   "shot": "S02",
+   "phrase": "భక్తురాలికి కలలో",
+   "severity": "check",
+   "note": "Introduces the woman devotee and the rishi over an empty hill. Both appear later, so this works as a setup line."
+  },
+  {
+   "shot": "S06b",
+   "phrase": "ఎంత వెతికినా",
+   "severity": "resolved",
+   "note": "Resolved with the approved extra still: S06b is the torch party among the rocks and is the clip's start image.",
+   "quote": 2
+  },
+  {
+   "shot": "S09",
+   "phrase": "భక్తురాలికి వచ్చిన",
+   "severity": "resolved",
+   "note": "Resolved at no cost: S09 now cuts to the S07 dream on this line, then to today's temple.",
+   "quote": 0
+  }
+ ]
+}

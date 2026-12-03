@@ -1,0 +1,18 @@
+{
+ "K01": "pass (note: open book with pages; R03 shows a flat closed book)",
+ "K02": "fail as full frame: bus text 'APS RTC' and an invented coloured Ganesha in the roadside niche. Fixed: niche painted dark with lamp glow (K02-fix), crop right of the bus (S02); S03 dropped, L02 second half uses S04",
+ "K03": "pass with crop: plaque with pseudo-text cropped out (S04, x from 470)",
+ "K04": "fail as full frame: pale garlanded deity shape in the sanctum. Fallback: tight crop on the father and daughter (S05)",
+ "K05": "pass",
+ "K06": "pass (closed flat book held by stone hands)",
+ "K07": "pass",
+ "K08": "pass",
+ "K09": "pass: stylus in lower right on a flat book in the left hand, trunk to his left, vibhuti and dot, no mouse; upper hands visible holding attributes",
+ "K10": "fail as full frame: an invented coloured Ganesha in the roadside niche. Fallback: crop excluding the niche (S11)",
+ "K11": "pass with crop: golden seated figure in the sanctum cropped out (S12)",
+ "K12": "pass",
+ "R1": "pass with crop: flat slab book and stylus as in S10; generated wider than asked, cropped to hands and book (S01, S11)",
+ "R2": "pass: modest covered approach, small shrine, family locked, faces clear, no idol, no text",
+ "R3": "pass: same family and shrine, lamps only in the doorway; car number plate outside all crops",
+ "R4": "partial: same family, sanctum glow with no figure, but the family faces the camera with the sanctum behind them, so they read as praying away from it. Only the girl crop is used (S10, flagged); L03 moves to the elder K05"
+}

@@ -1,0 +1,7 @@
+Sabarimala 18 steps: scheduled in Metricool (brand "Gudi Kathalu", 6873980) on 3 Dec 2026, 17:10 IST (Karunakar: "go ahead schedule it for 6pm today").
+Release: Thu 3 Dec 2026, 6:00 PM IST, autoPublish on. Picture approved (cut v6), final Higgsfield spend 83.25.
+1. Instagram @gudikathalu: Reel, showReelOnFeed true, isAiGenerated true, custom cover (release/sabarimala-18-steps-cover.jpg). Caption from release/METADATA.md. Metricool post 452411018 (uuid 6212299124944946672).
+2. YouTube Gudi Kathalu: Short, Public, madeForKids false, isAiGeneratedContent true, category FILM_ANIMATION, 18 tags, title and description (with Kerala Tourism sources) from METADATA.md. Cover sent as the thumbnail (YouTube shows Short thumbnails only where enabled on the channel). Metricool post 452411097 (uuid 5141433371657653861).
+Video: release/sabarimala-18-steps-master-1080p.mp4 (1080x1920, 103.7 s, captions burned in, in-house tanpura bed). Public copies on the Higgsfield CDN (video d0faec19, cover 503c0bec) matched by content-length (63,336,222 and 487,202 bytes).
+Verified with getScheduledPosts: both PENDING for 18:00 IST.
+Telugu subtitles (release/sabarimala-18-steps-telugu.srt) are not set by Metricool: add in YouTube Studio after it goes live if wanted.

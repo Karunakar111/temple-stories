@@ -1,0 +1,12 @@
+{
+  "episode": "ep06-kanipakam",
+  "script_sha256": "82df3eb993c203d02b20facdf1694a2dd89d77adc778e0a6ad7f4ac9c1155a65",
+  "look_sha256": "5784b3a03a06b30fe1bb63ae4c21a2b6f16f8dd9c2a12802ae1b6b893b4845f3",
+  "voice": "JWn8KOVJuYWznmih5YXL",
+  "caps": {
+    "higgsfield": "56",
+    "elevenlabs": "1091"
+  },
+  "approved_by": "Karunakar (chat, 24 Nov 2026 19:55 IST: EP03-08 under 299.5 Higgsfield / 6,668 ElevenLabs, one take each)",
+  "approved_at": "2026-11-24T14:29:58+00:00"
+}

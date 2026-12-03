@@ -1,0 +1,177 @@
+{
+ "total_est_s": 62.897,
+ "rate": 13.19,
+ "shots": [
+  {
+   "shot": "P01",
+   "start": 0.4,
+   "end": 3.96,
+   "plan": "gap",
+   "asset": null,
+   "note": "Close: golden broom sweeping the chariot deck, then the Gajapati and chariot. Title పూరీ జగన్నాథుడు · ఒడిశా. Chariot still.",
+   "text": "పూరీ జగన్నాథుడి రథాన్ని రాజే ఎందుకు ఊడుస్తాడు?"
+  },
+  {
+   "shot": "P02",
+   "start": 4.66,
+   "end": 6.58,
+   "plan": "cand",
+   "asset": "crop:nandighosa",
+   "note": "Nandighosa (Jagannath), red and yellow. Crop of S02: soft, neighbour chariot in frame.",
+   "text": "రథయాత్ర రోజు జగన్నాథుడు,"
+  },
+  {
+   "shot": "P03",
+   "start": 6.58,
+   "end": 7.89,
+   "plan": "cand",
+   "asset": "crop:taladhwaja",
+   "note": "Taladhwaja (Balabhadra), red and green. Crop of S02: soft at 1080.",
+   "text": "అన్న బలభద్రుడు,"
+  },
+  {
+   "shot": "P04",
+   "start": 7.89,
+   "end": 9.27,
+   "plan": "cand",
+   "asset": "crop:darpadalana",
+   "note": "Darpadalana (Subhadra), red and black. Crop of S02: soft at 1080.",
+   "text": "చెల్లెలు సుభద్ర…"
+  },
+  {
+   "shot": "P05",
+   "start": 9.27,
+   "end": 12.38,
+   "plan": "reuse",
+   "asset": "ep07-S02-still.png",
+   "note": "All three chariots on the same road.",
+   "text": "ఒక్కొక్కరూ ఒక్కో రథంలో కొలువుదీరుతారు."
+  },
+  {
+   "shot": "P06",
+   "start": 13.08,
+   "end": 16.21,
+   "plan": "cand",
+   "asset": "ep07-S06-still.png",
+   "note": "Hands on the rope, waiting. S06 still; men already lean into it.",
+   "text": "కానీ భక్తులు తాళ్లు పట్టి రథాలను లాగేముందు,"
+  },
+  {
+   "shot": "P07",
+   "start": 16.21,
+   "end": 18.86,
+   "plan": "gap",
+   "asset": null,
+   "note": "Gajapati arrives at the chariot. Costume from a ritual reference; representative, face not shown.",
+   "text": "పూరీ గజపతి మహారాజు ఓ సేవ చేస్తాడు."
+  },
+  {
+   "shot": "P08",
+   "start": 19.56,
+   "end": 21.32,
+   "plan": "gap",
+   "asset": null,
+   "note": "He climbs onto the chariot platform (own view, own clip).",
+   "text": "ఒక్కో రథం మీదికి ఎక్కి,"
+  },
+  {
+   "shot": "P09",
+   "start": 21.32,
+   "end": 24.43,
+   "plan": "cand",
+   "asset": "clip:ep07-S05-clip.mp4",
+   "note": "Full sweep on the SAME platform as P01. S05 is a temple pavilion, not a chariot deck.",
+   "text": "బంగారు చీపురుతో రథం మీద నేలను ఊడుస్తాడు."
+  },
+  {
+   "shot": "P10",
+   "start": 24.43,
+   "end": 26.85,
+   "plan": "cand",
+   "asset": "last:ep07-S05-clip.mp4",
+   "note": "Hold the end of the sweep; ritual name card alone.",
+   "text": "ఈ ఆచారాన్నే ఛేరా పహంరా అంటారు."
+  },
+  {
+   "shot": "P11",
+   "start": 27.55,
+   "end": 32.42,
+   "plan": "gap",
+   "asset": null,
+   "note": "Gajapati facing the deities’ chariot shrine, palms joined; same deck, clothes, light.",
+   "text": "ఎందుకంటే, ఆలయ సంప్రదాయంలో గజపతి రాజు జగన్నాథుడి ప్రథమ సేవకుడు."
+  },
+  {
+   "shot": "P12",
+   "start": 32.42,
+   "end": 36.05,
+   "plan": "gap",
+   "asset": null,
+   "note": "Closer devotional reaction; meaning lands. No humiliating action.",
+   "text": "దేవుడి ముందు రాజు కూడా సేవకుడే అని చాటే ఆచారం ఇది."
+  },
+  {
+   "shot": "P13",
+   "start": 36.75,
+   "end": 39.4,
+   "plan": "reuse",
+   "asset": "clip:ep07-S06-clip.mp4",
+   "note": "Hands pull, rope goes taut.",
+   "text": "ఆ తర్వాత భక్తులు తాళ్లు లాగుతారు."
+  },
+  {
+   "shot": "P14",
+   "start": 39.4,
+   "end": 41.14,
+   "plan": "reuse",
+   "asset": "clip:ep07-S01-clip.mp4",
+   "note": "Wheel begins to turn.",
+   "text": "చక్రాలు కదులుతాయి."
+  },
+  {
+   "shot": "P15a",
+   "start": 41.14,
+   "end": 43.34,
+   "plan": "gap",
+   "asset": null,
+   "note": "Three chariots moving down Bada Danda (identified road).",
+   "text": "మూడు రథాలూ పూరీ ప్రధాన వీధి మీదుగా"
+  },
+  {
+   "shot": "P15b",
+   "start": 43.34,
+   "end": 45.46,
+   "plan": "cand",
+   "asset": "ep07-S08-still.png",
+   "note": "Gundicha exterior. S08 must be checked against the Commons reference photo.",
+   "text": "గుండిచా గుడికి వెళ్తాయి."
+  },
+  {
+   "shot": "P16",
+   "start": 45.46,
+   "end": 51.06,
+   "plan": "reuse",
+   "asset": "ep07-S09-still.png",
+   "note": "Return on the same road, direction reversed; బహుడా యాత్ర card alone.",
+   "text": "కొన్ని రోజులు అక్కడ గడిపి తిరిగి వస్తారు. ఆ తిరుగు ప్రయాణమే బహుడా యాత్ర."
+  },
+  {
+   "shot": "P17",
+   "start": 51.76,
+   "end": 57.61,
+   "plan": "gap",
+   "asset": null,
+   "note": "Callback to the P01 broom detail (reuse P01 once made).",
+   "text": "ఈసారి పూరీ రథయాత్ర చూసినప్పుడు, రథం మీద చీపురు పట్టిన రాజునీ గుర్తు చేసుకోండి."
+  },
+  {
+   "shot": "P18",
+   "start": 57.61,
+   "end": 61.7,
+   "plan": "gap",
+   "asset": null,
+   "note": "Devotional closing image held; chant జై జగన్నాథ. Optional follow card after.",
+   "text": "జగన్నాథుడి ముందు ఆయన కూడా ఒక సేవకుడే. జై జగన్నాథ!"
+  }
+ ]
+}

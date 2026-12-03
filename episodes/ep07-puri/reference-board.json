@@ -1,0 +1,69 @@
+{
+ "episode": "ep07-puri",
+ "revision": 3,
+ "prepared": "2026-11-24",
+ "status_meanings": {
+  "approved-style": "EP01 art, style only",
+  "verified": "identity confirmed from a named source",
+  "needs photo": "identified place; a rights-cleared photo must be imported to Higgsfield before use",
+  "not depicted": "sacred imagery not drawn: light, lamps and reactions instead"
+ },
+ "references": [
+  {
+   "id": "STYLE-PATNAM",
+   "subject": "EP01 patnam close (accepted B-derived frame)",
+   "status": "approved-style",
+   "path": "assets/pilot/shot3-patnam-v3-final.png",
+   "use": "style input only",
+   "rights": "own artwork",
+   "media_id": "85b1b66a-3daa-4ab7-86e0-68bd5da05c9c",
+   "media_check": "2026-11-24: Higgsfield media 85b1b66a matches the repo file pixel for pixel (mean abs diff 0.0)"
+  },
+  {
+   "id": "P-CHARIOTS",
+   "subject": "Nandighosa (Jagannath) 16 wheels red/yellow; Taladhwaja (Balabhadra) 14 red/green; Darpadalana (Subhadra) 12 red/black",
+   "status": "verified",
+   "basis": "Odisha Reference Annual; Orissa Review; Odisha Tourism Ratha Jatra"
+  },
+  {
+   "id": "P-DEITIES",
+   "subject": "Jagannath, Balabhadra, Subhadra",
+   "status": "not depicted",
+   "basis": "Your rule: crowd reactions, cymbals, bells and light; the deities are named in type only"
+  },
+  {
+   "id": "P-PAHANDI",
+   "subject": "Pahandi: the swaying procession to the chariots with cymbals and bells",
+   "status": "verified",
+   "basis": "Odisha Tourism (N1); shown through the crowd, never the carried images"
+  },
+  {
+   "id": "P-GAJAPATI",
+   "subject": "Chhera pahanra: the Gajapati sweeps each chariot with a golden broom",
+   "status": "verified",
+   "basis": "Odisha Tourism (N1). A living person: seen from behind, face never shown"
+  },
+  {
+   "status": "needs photo",
+   "media_id": "7c07cbe2-ac61-443c-9ca4-8d1d8bbfa032",
+   "note": "Identified exterior. Needs one rights-cleared photo (e.g. Wikimedia Commons, CC licence) imported to Higgsfield; until then the stills that use it are held.",
+   "id": "P-GUNDICHA",
+   "subject": "Gundicha temple exterior, Puri",
+   "photo": "Gundicha Temple.jpg",
+   "licence": "CC BY-SA 4.0",
+   "credit": "Reference photo: Aliva Sahoo, Wikimedia Commons, CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gundicha_Temple.jpg"
+  },
+  {
+   "status": "needs photo",
+   "media_id": "ace57cf1-3d85-4e34-88d1-93019c338246",
+   "note": "Identified exterior. Needs one rights-cleared photo (e.g. Wikimedia Commons, CC licence) imported to Higgsfield; until then the stills that use it are held.",
+   "id": "P-BADADANDA",
+   "subject": "Bada Danda (Grand Road), Puri, with the chariots",
+   "photo": "All three chariots at Badadanda, Puri during 2022 Ratha Jatra.jpg",
+   "licence": "CC BY 4.0",
+   "credit": "Reference photo: Government of Odisha, Wikimedia Commons, CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:All_three_chariots_at_Badadanda,_Puri_during_2022_Ratha_Jatra.jpg"
+  }
+ ]
+}

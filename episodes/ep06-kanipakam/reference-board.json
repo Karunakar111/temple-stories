@@ -1,0 +1,45 @@
+{
+ "episode": "ep06-kanipakam",
+ "revision": 3,
+ "prepared": "2026-11-24",
+ "status_meanings": {
+  "approved-style": "EP01 art, style only",
+  "verified": "identity confirmed from a named source",
+  "needs photo": "identified place; a rights-cleared photo must be imported to Higgsfield before use",
+  "not depicted": "sacred imagery not drawn: light, lamps and reactions instead"
+ },
+ "references": [
+  {
+   "id": "STYLE-PATNAM",
+   "subject": "EP01 patnam close (accepted B-derived frame)",
+   "status": "approved-style",
+   "path": "assets/pilot/shot3-patnam-v3-final.png",
+   "use": "style input only",
+   "rights": "own artwork",
+   "media_id": "85b1b66a-3daa-4ab7-86e0-68bd5da05c9c",
+   "media_check": "2026-11-24: Higgsfield media 85b1b66a matches the repo file pixel for pixel (mean abs diff 0.0)"
+  },
+  {
+   "id": "C-BROTHERS",
+   "subject": "Three brothers (blind, deaf, unable to speak); no caricature",
+   "status": "verified",
+   "basis": "C1 telling; literary illustration"
+  },
+  {
+   "id": "C-WATER",
+   "subject": "Well, channel, field (no identity constraint)",
+   "status": "verified"
+  },
+  {
+   "status": "needs photo",
+   "media_id": "f6a4bf70-4040-4422-a85d-e8f39b0309f7",
+   "note": "Identified exterior. Needs one rights-cleared photo (e.g. Wikimedia Commons, CC licence) imported to Higgsfield; until then the stills that use it are held.",
+   "id": "C-EXTERIOR",
+   "subject": "Kanipakam Varasiddhi Vinayaka temple exterior (sanctum photography prohibited; no invented murti)",
+   "photo": "Kanipakam Temple.jpg",
+   "licence": "CC BY-SA 4.0",
+   "credit": "Reference photo: Vin09, Wikimedia Commons, CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanipakam_Temple.jpg"
+  }
+ ]
+}

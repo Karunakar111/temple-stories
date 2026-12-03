@@ -1,0 +1,222 @@
+[
+ {
+  "index": 1,
+  "id": "T4",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. WIDE SHOT: the cart has just stopped in the shade; Ramayya sits on the ground near the cart wheel feeding the boy a ball of rice from an opened brown cloth bundle on a banana leaf; the boy sits beside him. On the cart, the plain unpainted terracotta pot with a white cloth tied over its mouth with jute string sits apart from everything else. In the far left background, small and soft, a thin old figure sits against the neem trunk."
+  }
+ },
+ {
+  "index": 2,
+  "id": "T5",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM SHOT: the frail old man sits against the neem trunk, weak and tired, eyes half closed, hollow cheeks, hands resting limp on his knees, his hooked wooden cane on the ground beside him. Dappled midday shade. Empty red-soil road behind."
+  }
+ },
+ {
+  "index": 3,
+  "id": "T6",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. CLOSE-UP: the frail old man looks up toward screen right with tired, pleading eyes, one thin hand slightly raised, palm open, as he asks for food. Ash lines on his forehead, white stubble, torn shawl. Dappled shade, neem trunk behind him."
+  }
+ },
+ {
+  "index": 4,
+  "id": "T7",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM SHOT: Ramayya kneels before the old man and holds out his own opened brown cloth food bundle with rice on a banana leaf inside; the old man reaches for it with both thin hands. The hooked cane on the ground beside the old man. The cart is out of focus in the right background."
+  }
+ },
+ {
+  "index": 5,
+  "id": "T8",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM CLOSE SHOT: the old man sits against the neem trunk with the opened brown cloth bundle of rice in his lap; his thin right hand lifts a small pinch of rice toward his mouth, the hand unsteady and shaking slightly. His eyes are on the rice. Ramayya's knee and hand visible at the right edge."
+  }
+ },
+ {
+  "index": 6,
+  "id": "T9",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM SHOT: Ramayya sits close beside the old man against the neem trunk, holding a small ball of rice in his fingers, raising it gently toward the old man's mouth; the old man leans forward slightly, mouth beginning to open. The opened brown cloth bundle with a little rice left lies between them."
+  }
+ },
+ {
+  "index": 7,
+  "id": "T9b",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM CLOSE SHOT: Ramayya holds a small brass tumbler of water to the old man's lips, one hand supporting the old man's shoulder; the old man sips. Dappled shade, neem trunk behind."
+  }
+ },
+ {
+  "index": 8,
+  "id": "T10",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. OVER-THE-SHOULDER SHOT from behind Ramayya, who kneels by the old man: Ramayya turns his head toward the cart on the right, where the plain unpainted terracotta pot with its white cloth tied over the mouth with jute string sits alone on the cart bed; the bulls stand yoked; the empty brown bundle cloth lies on the ground. His face in profile shows he is thinking."
+  }
+ },
+ {
+  "index": 9,
+  "id": "T10d",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM SHOT: Ramayya, kneeling beside the old man, turns toward the boy standing at screen right and speaks gently, one hand open in explanation; the boy listens, uncertain. The covered clay pot beside Ramayya's knee. The old man soft in the left background."
+  }
+ },
+ {
+  "index": 10,
+  "id": "T11",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. MEDIUM SHOT: the old man sits against the neem trunk eating white rice from a green banana leaf with his right hand, content and calm; beside the leaf the plain terracotta pot stands open, its white cloth lying on the ground with a loose jute string coil. Ramayya kneels at the right, watching kindly. The hooked cane on the ground."
+  }
+ },
+ {
+  "index": 11,
+  "id": "T12",
+  "params": {
+   "model": "nano_banana_2",
+   "aspect_ratio": "16:9",
+   "resolution": "2k",
+   "medias": [
+    {
+     "value": "35e5b975-5a77-4ad8-93e1-4baa8944eaab",
+     "role": "image"
+    },
+    {
+     "value": "338be7f3-b12d-4025-97b1-5ad1489c97e6",
+     "role": "image"
+    }
+   ],
+   "prompt": "Hand-drawn Indian folk storybook illustration in exactly the style of reference images 1 and 2: clean dark ink outlines, flat warm painted colours with soft brush shading, painted backgrounds, earthy palette. Not a photograph, not 3D, not photorealistic. No border, no frame, no text, no watermark. Same scene as reference image 2: midday under the large neem tree beside the red-soil road; the tree trunk on the left; the bamboo bullock cart with two white bulls standing yoked on the right. Characters exactly as in references 1 and 2: Ramayya (lean, sun-dark, short black hair, moustache, white collared shirt, white dhoti, red-check towel on his shoulder); the boy (about 8, white vest, khaki shorts); the frail old man (bald crown, white hair at the sides, white stubble beard, three white ash lines on his forehead, very thin, torn off-white shawl, white dhoti), who always sits against the neem trunk with his hooked wooden cane lying on the ground beside him. CINEMATIC 16:9 framing. CLOSE-UP: the old man's face, softly lit in dappled shade; a slow, knowing, gentle smile forming, eyes calm and kind, looking toward screen right at Ramayya off-frame. Ash lines on his forehead, white stubble. Warm, peaceful, no glow, no halo, nothing supernatural."
+  }
+ }
+]

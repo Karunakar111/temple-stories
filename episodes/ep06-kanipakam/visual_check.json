@@ -1,0 +1,20 @@
+{
+ "reviewed_by": "Claude",
+ "reviewed_at": "2026-11-24",
+ "basis": "shots.json revision 3, before generation",
+ "notes": [
+  {
+   "shot": "S04",
+   "phrase": "కంటిచూపు లేదు",
+   "severity": "resolved",
+   "note": "Resolved at no cost: push to each brother on his own line (local move in the edit).",
+   "quote": 0
+  },
+  {
+   "shot": "S08",
+   "phrase": "రూపం వినాయకుడిది",
+   "severity": "check",
+   "note": "The voice names Vinayaka; by design the screen shows only villagers above the rim. Confirm this witness treatment."
+  }
+ ]
+}

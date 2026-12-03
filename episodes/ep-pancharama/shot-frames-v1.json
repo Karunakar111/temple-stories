@@ -1,0 +1,138 @@
+[
+ {
+  "id": "S01",
+  "line": 1,
+  "phrase": "కార్తీకంలో",
+  "clip": "P01-clip.mp4",
+  "layer": "today"
+ },
+ {
+  "id": "S02",
+  "line": 1,
+  "phrase": "ఈ ఐదు",
+  "still": "P02",
+  "fit": null,
+  "layer": "symbol"
+ },
+ {
+  "id": "S02b",
+  "line": 2,
+  "phrase": "అమరావతి",
+  "still": "P05",
+  "fit": null,
+  "layer": "today"
+ },
+ {
+  "id": "S03",
+  "line": 4,
+  "phrase": "ఎందుకంటే",
+  "still": "P06",
+  "crop": null,
+  "layer": "symbol"
+ },
+ {
+  "id": "S04",
+  "line": 6,
+  "phrase": "మరి",
+  "still": "P14",
+  "crop": [
+   218,
+   300,
+   1100
+  ],
+  "layer": "symbol"
+ },
+ {
+  "id": "S05",
+  "line": 7,
+  "phrase": "తారకాసురుడనే",
+  "still": "P09",
+  "crop": null,
+  "layer": "legend"
+ },
+ {
+  "id": "S06",
+  "line": 8,
+  "phrase": "దాని",
+  "still": "P10",
+  "crop": [
+   944,
+   0,
+   864
+  ],
+  "layer": "legend"
+ },
+ {
+  "id": "S07",
+  "line": 9,
+  "phrase": "కుమారస్వామి",
+  "still": "P11",
+  "crop": null,
+  "layer": "legend"
+ },
+ {
+  "id": "S08",
+  "line": 10,
+  "phrase": "విష్ణువు",
+  "still": "P12",
+  "crop": null,
+  "layer": "legend"
+ },
+ {
+  "id": "S09",
+  "line": 10,
+  "phrase": "అగ్ని",
+  "still": "P13",
+  "fit": [
+   1450,
+   430,
+   2420,
+   1150
+  ],
+  "layer": "legend"
+ },
+ {
+  "id": "S10",
+  "line": 11,
+  "phrase": "లింగం",
+  "still": "P14",
+  "crop": null,
+  "layer": "symbol"
+ },
+ {
+  "id": "S11",
+  "line": 12,
+  "phrase": "వాటిని",
+  "still": "P15",
+  "fit": null,
+  "layer": "symbol"
+ },
+ {
+  "id": "S12",
+  "line": 12,
+  "phrase": "అవే",
+  "still": "P02",
+  "fit": null,
+  "layer": "symbol"
+ },
+ {
+  "id": "S13",
+  "line": 13,
+  "phrase": "ఈసారి",
+  "still": "P16",
+  "crop": null,
+  "layer": "today"
+ },
+ {
+  "id": "S14",
+  "line": 14,
+  "phrase": "మీరు",
+  "still": "P16",
+  "crop": [
+   180,
+   560,
+   1180
+  ],
+  "layer": "today"
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "batch": "week-1",
+  "resolved": [
+    {"id": "D1", "title": "Unverified sacred imagery", "answer": "Worshippers' reactions, light and identified exteriors. No deity figure, idol, murti or linga is drawn in any of the seven films.",
+     "applied": "EP02 sanctum, emergence and return shots; EP03 the dream and the find in the tank; EP04 the forest stone kept in shadow; EP05 the guide and the first darshan as light; EP06 water hides the form; EP07 Pahandi through the crowd, deities named in type only; EP08 the icons and the repayment carried by light and the witnesses' faces."},
+    {"id": "D3", "title": "Vemulawada", "answer": "Focused on the kode mokku; no goshala content.",
+     "applied": "Paid motion only on the bull, the walk and the tethering. The origin legend (approved voice) is carried by stills and local motion; three legend clips removed (68 to 45.5 credits)."},
+    {"id": "D4", "title": "Puri and Bhadrachalam scripts", "answer": "Imported verbatim from the weekly kit (EP07.md, EP08.md).",
+     "applied": "Shot lists, references and quotes built; both are new drafts, covered by the one approval above."}
+  ],
+  "open": [
+    {"id": "X1", "title": "Identified exterior photos (free)",
+     "detail": "Nine places need one rights-cleared photo each, imported to Higgsfield so the stills can reference it: Kolanupaka Someshwara, Vemulawada temple and Dharma Gundam, Srikalahasti, Yadagirigutta, Kanipakam, Gundicha and the Bada Danda (Puri), Bhadrachalam temple, Golconda fort. Each still that needs one is held until it exists; every other shot proceeds.",
+     "ask": "Approving lets me choose openly licensed photos (Wikimedia Commons or similar, credited in sources) and import them. No credits."},
+    {"id": "X2", "title": "Higgsfield balance is short",
+     "detail": "The seven-film quote is 363.5 credits; the balance read 356.05 on 24 Nov 2026.",
+     "ask": "Top up at least 10 credits, or accept a 356 cap: then the last episode that cannot fit whole is held, never part-bought."},
+    {"id": "X3", "title": "ElevenLabs balance not recorded",
+     "detail": "The runner will not reserve narration against an unknown balance.",
+     "ask": "Tell me the credits left (Subscription page) and I record them with the date."}
+  ]
+}

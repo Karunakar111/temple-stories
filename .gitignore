@@ -4,3 +4,37 @@ node_modules/
 .DS_Store
 dist/
 .next/
+build/
+
+# gudi runtime state (ledger, locks, mock receipts) and local review exports
+state/
+review/
+__pycache__/
+public/render-stage/
+exports/films/
+exports/rehearsal/
+exports/pipeline-test/
+publishing/ep0[3-8]/*.mp4
+_upload/
+
+# Copyrighted idol photos: verification only, never committed
+assets/refs/sakshi-ganapathi/*.jpg
+assets/refs/sakshi-ganapathi/*.png
+episodes/ep-rajanna-annam/rough-cut/music-compare/
+
+# Rendered videos, audio and other media: kept locally, never committed (Karunakar, 3 Dec 2026).
+# Anything over 50 MB is listed by name below.
+*.mp4
+*.MP4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+# Temporary render frames
+episodes/**/tmp[0-9]*/
+episodes/ep-rajanna-annam/release/igcap/

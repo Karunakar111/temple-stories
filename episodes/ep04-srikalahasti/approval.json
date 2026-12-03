@@ -1,0 +1,12 @@
+{
+  "episode": "ep04-srikalahasti",
+  "script_sha256": "8bfe42d699aed84279ba6fd0800a3fa6462226cb2758bf5d3991b5acf8f95930",
+  "look_sha256": "7c4a9a6d9dab76c911d9f7a4eb41c4b155ce3f012a2516f61d0c8c2c7ad74ce1",
+  "voice": "JWn8KOVJuYWznmih5YXL",
+  "caps": {
+    "higgsfield": "46",
+    "elevenlabs": "1039"
+  },
+  "approved_by": "Karunakar (chat, 24 Nov 2026 19:55 IST: EP03-08 under 299.5 Higgsfield / 6,668 ElevenLabs, one take each)",
+  "approved_at": "2026-11-24T14:29:58+00:00"
+}

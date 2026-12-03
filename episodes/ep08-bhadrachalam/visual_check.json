@@ -1,0 +1,35 @@
+{
+ "reviewed_by": "Claude",
+ "reviewed_at": "2026-11-24",
+ "basis": "shots.json revision 3, before generation",
+ "notes": [
+  {
+   "shot": "S02",
+   "phrase": "రాముడి గుడి ఉంది",
+   "severity": "resolved",
+   "note": "Resolved with the approved extra still: S02 shows the temple on its hill above the Godavari (B-TEMPLE).",
+   "quote": 2
+  },
+  {
+   "shot": "S09",
+   "phrase": "గుడి పని జరిగింది",
+   "severity": "resolved",
+   "note": "Resolved at no extra cost: S09 reuses the S02 temple still.",
+   "quote": 0
+  },
+  {
+   "shot": "S04",
+   "phrase": "ధమ్మక్క అనే",
+   "severity": "resolved",
+   "note": "Resolved at no cost: name card 'ధమ్మక్క' added.",
+   "quote": 0
+  },
+  {
+   "shot": "S05",
+   "phrase": "చిన్న మండపంలో",
+   "severity": "resolved",
+   "note": "Resolved at no cost: S05 cuts to the S06 mandapam still on 'ఒక చిన్న మండపంలో'.",
+   "quote": 0
+  }
+ ]
+}
