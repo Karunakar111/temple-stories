@@ -4,7 +4,7 @@ Every prompt for this episode follows this sheet. A still that breaks a MUST NEV
 
 ## MUST appear
 - Pathinettampadi: 18 gold-covered steps leading up to the sannidhanam; pilgrims climb barefoot with the irumudi on the head.
-- Irumudi: a two-compartment cloth bundle carried on the head (front pouch munmudi with the ghee-filled coconut, back pouch pinmudi).
+- Irumudi: a two-compartment cloth bundle carried on the head (front pouch munmudi with the ghee-filled coconut, back pouch pinmudi). Check every shot, including after it is tied or tightened: two compartments with the knot between, never one round pouch or a wrapped parcel.
 - Pilgrims: black (or blue) dhoti and upper cloth, a tulsi or rudraksha mala at the neck, bare feet. Ordinary Telugu and Kerala devotees of mixed ages.
 - Manikandan (Karunakar's choice, Gate A): traditional iconography, face shown, following the Huskuru temple murals (R-manikandan-bow, R-manikandan-tigress): a boy prince of about twelve, gentle calm face, a golden bell (mani) on a chain at the neck, bow in the left hand and arrow, Kerala royal dress with gold ornaments and a small crown, seated on a tigress on his return with tigers following. Same face and costume in every legend shot (anchor still S09).
 - Pandalam: a Kerala palace (sloping tiled roofs, wooden pillars, oil lamps), King Rajasekhara in Kerala royal dress, the queen, a minister, a physician. Pamba river bank in forest.

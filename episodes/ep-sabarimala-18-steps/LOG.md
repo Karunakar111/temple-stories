@@ -71,3 +71,9 @@
 - K2 irumudi knot (5 s, start S03's own generation 42f16008: the S03 re-upload was rejected by Higgsfield moderation, not retried; job 8a32a27d) 6.25. Running total 70.00 = quoted plan. Pass: settles the coconut, gathers the two red ends, pulls the neck tight with a clear tug; man, mala, bundle and lamp match; doorway figures stay still. Note: the finished neck reads as a cinched twist with a couple of wraps rather than one tidy knot. Cut from 0.80 s (natural speed over 14.33-18.58), so the gather and tightening fill L04 and the tug lands on "మోసుకొచ్చే నెయ్యి అది".
 - Captions unchanged except: the L02 caption now stops at the cut into the ghee shot (10.50), and the ghee-shot captions sit at y 60 above the pouring hand.
 - rough-cut/sabarimala-rough-v5.mp4: 103.7 s, -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions. King clips (K3, K4) on hold.
+
+## 2026-12-03 Irumudi shape check on v5 (no spend; v5 not yet picture-approved)
+- Karunakar: twisted knot acceptable if the coconut stays enclosed and the bundle matches the next shot; new check: the irumudi keeps two compartments after tightening (added to ICONOGRAPHY.md and VISUAL-LESSONS 34).
+- K2: coconut stays enclosed (pass). Two compartments: FAIL, it ends as one round pouch (the S03 still already showed a single open bag). Next shot (S04, the mala) shows no bundle; the nearest irumudi shots (C1 climb, S01 on head at 8.2-10.5 s) show two lobes with the coconut face showing, so the tied pouch doesn't match them.
+- Also found: the bundle in the ghee shot (S02/K1) is a boxed parcel with a bow, not an irumudi.
+- review/irumudi-shape-check-v5.jpg. Nothing re-cut or bought; options held for Karunakar's v5 review.
