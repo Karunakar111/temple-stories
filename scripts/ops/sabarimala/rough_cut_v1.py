@@ -292,6 +292,8 @@ CHANT_AT = 99.30
 # overridable by later cuts (v3): hook title style, ending fade
 TITLE = dict(path=FM, size=56, y=46, fill=(245, 205, 110), stroke=5, shade=0)
 END_FADE = None   # (start, end): picture and chant text fade to dark
+CHANT_TEXT = "స్వామియే శరణం అయ్యప్ప"
+CHANT_SECOND_AT = None  # when set, the first word shows alone until this time, then the rest joins in place
 
 
 def render_still(a, u):
@@ -341,7 +343,14 @@ def frame(t, clips, end_img):
             k = min(1.0, (t - CHANT_AT) / 0.35)
             veil = Image.new("RGB", (W, H), (255, 236, 190))
             im = Image.blend(im, veil, 0.25 * k)
-            text_c(ImageDraw.Draw(im), 1320, "స్వామియే శరణం అయ్యప్ప", font(FB, 92), (255, 255, 255), stroke=7)
+            d = ImageDraw.Draw(im)
+            f = font(FB, 92)
+            if CHANT_SECOND_AT and t < CHANT_SECOND_AT:
+                first = CHANT_TEXT.split(" ")[0]
+                x = (W - d.textlength(CHANT_TEXT, font=f)) / 2
+                d.text((x, 1320), first, font=f, fill=(255, 255, 255), stroke_width=7, stroke_fill=(22, 12, 4))
+            else:
+                text_c(d, 1320, CHANT_TEXT, f, (255, 255, 255), stroke=7)
     if t < 4.71:  # the hook: place small above the bundle, question low, clear of head and hands
         d = ImageDraw.Draw(im)
         if TITLE["shade"]:

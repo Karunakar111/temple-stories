@@ -57,3 +57,10 @@
 - Karunakar: re-record "స్వామియే శరణమయ్యప్ప" as one take, స్వామియే stretched, శరణమయ్యప్ప in one breath, same voice, warm devotional.
 - ElevenLabs eleven_v4, voice JWn8KOVJuYWznmih5YXL, flow KhlTc8cZLTDXW0pPVhWF, node x445zpkWTAjblOmVzAEW, one take: "[warmly] [devotional call, drawn out] స్వామియే శరణమయ్యప్ప." 58 credits (quoted 58 before generating; the earlier "about 22" counted the words only, not the direction tags). ElevenLabs total 1,382.
 - takes/D2-chant-continuous.mp3, 3.28 s. Measured: స్ 0.06-0.27, వామియే stretched 0.28-1.39 (pitch rising 113 to 262 Hz), శ hiss 1.40-1.61, voice unbroken through రణమయ్య 1.62-2.30 (held high, then falling), the ప్ప stop closure 2.38-2.45 (the consonant, not a pause), final ప్పా 2.46-2.85 falling to 98 Hz, soft exhale to 3.1. No breath or silence between శరణం and అయ్యప్ప. Not mixed, no echo, not in the film.
+
+## 2026-12-03 Rough cut v4: approved continuous chant locked (no new spend)
+- Karunakar approved chant-v5-dry-continuous-take.mp3 (takes/D2-chant-continuous.mp3). Locked: used unedited at 99.45 s (narration_v5.py, takes/narration-v5.wav), delivery and timing preserved.
+- Light echo on the chant only: two short, quiet reflections (110 ms at 0.16, 190 ms at 0.08) so the words stay clear.
+- Music held quiet under the call and through the final fade (audio_mix hold 99.40-103.70); checked in the export: voice continuous 99.51-102.31, bed only fades after it.
+- Chant text now matches the take, "స్వామియే శరణమయ్యప్ప": "స్వామియే" up at its first sound (99.49), "శరణమయ్యప్ప" joins in place on the "శ" onset (100.85), held to the end of the voice, picture fades 102.55-103.70. Film runs 103.70 s (was 103.0) to keep the take's natural ending.
+- rough-cut/sabarimala-rough-v4.mp4: -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions unchanged. Paid action clips still on hold.
