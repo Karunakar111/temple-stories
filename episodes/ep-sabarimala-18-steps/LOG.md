@@ -52,3 +52,8 @@
 - narration_v4.py: 30 ms trimmed from the middle of the "శ" hiss; "శరణం" kept to the end of its voiced nasal (1.305 s, fade on its own decay), the click and breath skipped, "అయ్యప్ప" from 1.645 s just before its onset; no overlap, no syllable cut. Chant 2.03 s (take 2.43).
 - gudi/audio_mix.mix gains hold=[(start, end)]: an inaudible key keeps the bed ducked through a continuous call. In the export the second join is now a 40 ms dip with no drone and no breath.
 - review/chant/chant-v4-in-film.wav (as it will sound in the film) and chant-v4-dry.wav. Fallback if it still reads as two phrases: one fresh continuous take, 22 characters on ElevenLabs (about 22 credits).
+
+## 2026-12-03 Chant re-recorded as one continuous take (dry, for approval)
+- Karunakar: re-record "స్వామియే శరణమయ్యప్ప" as one take, స్వామియే stretched, శరణమయ్యప్ప in one breath, same voice, warm devotional.
+- ElevenLabs eleven_v4, voice JWn8KOVJuYWznmih5YXL, flow KhlTc8cZLTDXW0pPVhWF, node x445zpkWTAjblOmVzAEW, one take: "[warmly] [devotional call, drawn out] స్వామియే శరణమయ్యప్ప." 58 credits (quoted 58 before generating; the earlier "about 22" counted the words only, not the direction tags). ElevenLabs total 1,382.
+- takes/D2-chant-continuous.mp3, 3.28 s. Measured: స్ 0.06-0.27, వామియే stretched 0.28-1.39 (pitch rising 113 to 262 Hz), శ hiss 1.40-1.61, voice unbroken through రణమయ్య 1.62-2.30 (held high, then falling), the ప్ప stop closure 2.38-2.45 (the consonant, not a pause), final ప్పా 2.46-2.85 falling to 98 Hz, soft exhale to 3.1. No breath or silence between శరణం and అయ్యప్ప. Not mixed, no echo, not in the film.
