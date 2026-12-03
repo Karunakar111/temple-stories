@@ -64,3 +64,10 @@
 - Music held quiet under the call and through the final fade (audio_mix hold 99.40-103.70); checked in the export: voice continuous 99.51-102.31, bed only fades after it.
 - Chant text now matches the take, "స్వామియే శరణమయ్యప్ప": "స్వామియే" up at its first sound (99.49), "శరణమయ్యప్ప" joins in place on the "శ" onset (100.85), held to the end of the voice, picture fades 102.55-103.70. Film runs 103.70 s (was 103.0) to keep the take's natural ending.
 - rough-cut/sabarimala-rough-v4.mp4: -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions unchanged. Paid action clips still on hold.
+
+## 2026-12-03 Rough cut v5: two action clips (Higgsfield total 70.00)
+- Chant and its ending locked (v4).
+- K1 ghee pouring (kling3_0 std, sound off, 4 s, start S02 upload 7547c6b6, job fde111c0) 5.00. Running total 63.75. Pass: one continuous stream into the coconut hole for about 3.2 s, then the same brass jug tips back upright and the stream stops; hands, bangles, rudraksha band, coconut, bundle, lamp and bowls match S02; style holds. Used whole (4.04 s over 10.50-14.33, 1.05x).
+- K2 irumudi knot (5 s, start S03's own generation 42f16008: the S03 re-upload was rejected by Higgsfield moderation, not retried; job 8a32a27d) 6.25. Running total 70.00 = quoted plan. Pass: settles the coconut, gathers the two red ends, pulls the neck tight with a clear tug; man, mala, bundle and lamp match; doorway figures stay still. Note: the finished neck reads as a cinched twist with a couple of wraps rather than one tidy knot. Cut from 0.80 s (natural speed over 14.33-18.58), so the gather and tightening fill L04 and the tug lands on "మోసుకొచ్చే నెయ్యి అది".
+- Captions unchanged except: the L02 caption now stops at the cut into the ghee shot (10.50), and the ghee-shot captions sit at y 60 above the pouring hand.
+- rough-cut/sabarimala-rough-v5.mp4: 103.7 s, -14.3 LUFS, -1.5 dBTP, 0 clipped, no black frames, 51 captions. King clips (K3, K4) on hold.
