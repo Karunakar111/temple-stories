@@ -13,3 +13,8 @@
 - Opening: S16 (from behind, climbing to the light) replaces S01 for L01 and as C1's start frame; S01 kept as the character anchor and the L02 crop on the bundle. Change from the approved mock-up: needs Karunakar's OK.
 - Contact sheet with narration under each frame: review/sabarimala-stills-contact-v1.jpg (scripts/ops/sabarimala/contact_sheet.py).
 - Option for the arrow: S15 v2 (2) + C3 shortened to 3 s (5.25, quoted) keeps the total at 56.75 of 60.
+- Karunakar (13:07): S16 rear-view opening approved in principle; S15 direction fix approved (2). Asked: verify staircase and count before purchases; arrow animated in the edit; C3 to Mahishi's defeat; one clip plan within 60.
+- Staircase verified: S06 exactly 18 steps (pass). S16 about 20, top fading into light (not a clean 18): options in motion-plan-v2.md.
+- Narration windows measured: timing-v1.md (silence detection matched to every sentence break).
+- Arrow sprite lifted from S15 v1 by colour key: edit/arrow-sprite.png (works).
+- Motion plan v2: S15 v2 clean plate 2, C1 5 s 8.75, C3 Mahishi 5 s 8.75, C2 3 s 5.25 = 24.75; total 56.75 (58.75 with S16 v2). Nothing bought; awaiting approval.
