@@ -1,14 +1,14 @@
-# Sabarimala iconography sheet (draft, 3 Dec 2026)
+# Sabarimala iconography sheet (3 Dec 2026)
 
-Every prompt for this episode follows this sheet. A still that breaks a MUST NEVER line fails the self-check. Draft: each MUST line is checked against the reference bank (CREDITS.md) before the first still. Reference photos and paintings are for verification only: never copied, never shown in frames.
+Every prompt for this episode follows this sheet. A still that breaks a MUST NEVER line fails the self-check. Checked against the reference bank (CREDITS.md). Reference photos and paintings are for verification only: never copied, never shown in frames.
 
 ## MUST appear
 - Pathinettampadi: 18 gold-covered steps leading up to the sannidhanam; pilgrims climb barefoot with the irumudi on the head.
 - Irumudi: a two-compartment cloth bundle carried on the head (front pouch munmudi with the ghee-filled coconut, back pouch pinmudi).
 - Pilgrims: black (or blue) dhoti and upper cloth, a tulsi or rudraksha mala at the neck, bare feet. Ordinary Telugu and Kerala devotees of mixed ages.
-- Manikandan (Karunakar's choice, Gate A): traditional iconography, face shown. A boy prince with a bell (mani) at the neck; bow and arrow; Kerala royal dress and ornaments; seated on a tiger on his return. To verify against references: crown or not, colours, ornaments.
+- Manikandan (Karunakar's choice, Gate A): traditional iconography, face shown, following the Huskuru temple murals (R-manikandan-bow, R-manikandan-tigress): a boy prince of about twelve, gentle calm face, a golden bell (mani) on a chain at the neck, bow in the left hand and arrow, Kerala royal dress with gold ornaments and a small crown, seated on a tigress on his return with tigers following. Same face and costume in every legend shot (anchor still S09).
 - Pandalam: a Kerala palace (sloping tiled roofs, wooden pillars, oil lamps), King Rajasekhara in Kerala royal dress, the queen, a minister, a physician. Pamba river bank in forest.
-- Mahishi: buffalo-headed demoness, as traditionally depicted. To verify.
+- Mahishi: a demoness with a buffalo's head, shown falling or defeated, in shadow; never gory. (No free reference found; kept small in frame and in silhouette.)
 - Sabari hill: dense Western Ghats forest, hills at dusk.
 
 ## MUST NEVER appear
