@@ -76,7 +76,7 @@ Accepts videos up to 16 s only, so run it on the first 15.9 s (the hook and open
 ## 11. Publish
 Posting time 6 PM IST (Instagram and YouTube). One post per day, never two (28 Nov had Bonalu at 10 AM and Kanipakam at 6 PM; both stalled). Karthika Mondays get the strongest topic. Publishing and scheduling are separate decisions the owner approves.
 
-Trial Reel: every episode also goes out as one Instagram Trial Reel with the runner-up hook, at 1 PM IST the same day, via Metricool, share to followers manual, Instagram only (CREATIVE-BRIEF stage 8). It goes to non-followers only and does not count as a main post. The independent review (section 9) checks the trial's first 3 s muted as well.
+Trial Reel: every episode also goes out as one Instagram Trial Reel with the runner-up hook, at 1 PM IST the day after the main reel (a festival or date-bound reel: 1 PM the same day, or no trial), via Metricool, share to followers manual, Instagram only (CREATIVE-BRIEF stage 8). It goes to non-followers only and does not count as a main post. The independent review (section 9) checks the trial's first 3 s muted as well.
 
 Platform openings: one story master. A separate opening only for a reason named in the brief (aspect ratio, music licence, a Trial Reel test, a platform title), built from assets already bought.
 
