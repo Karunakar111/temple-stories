@@ -43,13 +43,20 @@ Unchanged by this: the illustrated style and locked designs, ICONOGRAPHY sheets,
    - Payoff: the emotional or informational answer at the end, returning to the first object.
    - First answer by about 20 s in human terms, then a second question into the legend (EP03 shape).
 
-4. **Three hooks.** Standing rule (VISUAL-LESSONS 30): the strongest moment plus the question in the first 2 seconds, before any title, logo or setup. Different angles so the choice is real: A the strange act, B the stakes (what devotees hope for or fear), C the viewer's own memory of doing it. Each gives: first frame (what moves in second 1), Telugu narration (question spoken within 2 s), on-screen text (one element: the question big, the place small). Recommend one, with the reason.
+4. **Three hooks.** Standing rule (VISUAL-LESSONS 30): the strongest moment plus the question in the first 2 seconds, before any title, logo or setup. Different angles so the choice is real: A the strange act, B the stakes (what devotees hope for or fear), C the viewer's own memory of doing it. Each gives: first frame (what moves in second 1), Telugu narration (question spoken within 2 s), on-screen text (one element: the question big, the place small). Recommend one, with the reason, and name the runner-up: it becomes the episode's Trial Reel (stage 8). Karunakar approves both in the same reply.
 
 5. **Opening mock-up, watched muted.** The first 3 to 5 s of the recommended hook, from our own approved stills and free-licence photos (never copyrighted reference photos), Telugu text rendered with PIL/RAQM exactly as it will appear (not libass: lesson 29). Karunakar watches it on his phone with the sound off. Pass: in 3 s a stranger can tell what is happening and what is being asked. If nothing we own fits, a labelled layout sketch, plus a separate quote for one still that he approves or declines.
 
 6. **Story direction and scene audit.** Beat outline, one line per beat with its picture type (action, hands, object, place, light, map). Audit every beat (table below). Estimated length = words ÷ 2.0 s. The story decides the length: no cap, no target.
 
 7. **Platform plan and cost.** Platforms, whether any needs its own opening and why (allowed reasons: aspect ratio, music licence, a Trial Reel test, a platform-specific title; taste alone is not a reason), and the full quote by provider.
+
+8. **Trial Reel (every episode, from 4 Dec 2026).** A second cut of the same film for Instagram's Trial Reels, which go to non-followers only. Its job is to test one hook against another every day, so the channel learns twice as fast without making twice the films.
+   - Only the opening changes: the runner-up hook's first frame, on-screen text and spoken opening line. The rest of the film, the caption, the AI label and the chant ending stay identical, so the hook is the only variable.
+   - Built only from the episode's approved stills and clips (crop, reorder, speed up to 1.35x). Zero Higgsfield credits. One extra ElevenLabs line for the new opening, included in the stage 7 quote. If the runner-up needs a picture the episode doesn't have, use the third hook; if neither fits, skip the trial that day and say so in the brief.
+   - Posted through Metricool as an Instagram Trial Reel at 1 PM IST on the same day as the main reel (6 PM), share to followers set to manual (Instagram doesn't allow changing it later). Instagram only: not YouTube, not Facebook. At most one trial a day. It does not count as a main post (AUDIENCE-LESSONS 4).
+   - Read at 24 h and 48 h with the main reel: skip rate in the first 3 s, average watch percent, shares per reach. Compare trials with trials (they always reach fewer people than a main reel), and the trial's skip rate with the main reel's. Log the hook type (A, B or C) of both in docs/PERFORMANCE.md.
+   - When one hook type wins on skip rate and watch percent in two or more episodes, propose it as a lesson in docs/AUDIENCE-LESSONS.md. A trial that clearly beats its main reel can be shared to followers by Karunakar in the app.
 
 ## Scene audit (outline before Gate A, rough cut before publishing)
 
@@ -131,6 +138,7 @@ Opening is for: Casual
 - On-screen text:
 
 Recommended: <A, B or C>, because
+Runner-up (Trial Reel): <A, B or C>
 
 ## 5. Opening mock-up
 
@@ -153,5 +161,11 @@ Estimated length: s (words ÷ 2.0)
 | Provider | Quote |
 |---|---|
 | Higgsfield | |
-| ElevenLabs | |
+| ElevenLabs | (include the Trial Reel's opening line) |
+
+## 8. Trial Reel
+
+- Hook: <runner-up letter> · Opening built from: <approved stills or clips>
+- Posts: <date> 13:00 IST, Instagram Trial Reel via Metricool, share to followers manual
+- Skipped today because: <only if skipped>
 ```

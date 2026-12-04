@@ -64,6 +64,7 @@ Before any paid call, including narration: write `episodes/<ep>/brief.md` and th
 7. The reel ends on the chant (Karunakar, 29 Nov). No follow card or like/comment/follow ask. `scripts/ops/follow_card.py` stays available but is not used.
 8. SRT: the film's phrases plus a cue for the chant. Cover: `assemble.render_cover` with the background copied into `public/` first (it only reads staged files).
 9. `scripts/ops/release_check.py MP4 SRT COVER` must return ok (decode, -14 LUFS ±1, true peak ≤ -1, no black, no silence over 2 s, cues valid, 1080x1920 cover).
+10. Trial cut (CREATIVE-BRIEF stage 8): copy the film spec, swap only the opening for the runner-up hook (its first frame from approved stills or clips, its on-screen text, its narration take), rebuild, run release_check on it too. Save as `publishing/<ep>/<ep>-trial.mp4`. No new stills or clips.
 
 ## 9. Independent review
 Launch a separate agent that did not make the video, with the reel, SRT, script, timing file, shot list, iconography sheet and copy. It checks: facts sourced, hook in 3 s, caption sync, chant ending, iconography, shot-to-word, and the rough-cut scene audit from docs/CREATIVE-BRIEF.md (narration, repetition, pace, transitions, visual strength, hook answered by about 20 s, first 3 s readable muted). Apply its fixes in the edit only (timing, captions, labels, crops, copy, cuts); no new clips. The opening must match the mock-up approved at Gate A; a different opening goes back to Karunakar.
@@ -74,6 +75,8 @@ Accepts videos up to 16 s only, so run it on the first 15.9 s (the hook and open
 
 ## 11. Publish
 Posting time 6 PM IST (Instagram and YouTube). One post per day, never two (28 Nov had Bonalu at 10 AM and Kanipakam at 6 PM; both stalled). Karthika Mondays get the strongest topic. Publishing and scheduling are separate decisions the owner approves.
+
+Trial Reel: every episode also goes out as one Instagram Trial Reel with the runner-up hook, at 1 PM IST the same day, via Metricool, share to followers manual, Instagram only (CREATIVE-BRIEF stage 8). It goes to non-followers only and does not count as a main post. The independent review (section 9) checks the trial's first 3 s muted as well.
 
 Platform openings: one story master. A separate opening only for a reason named in the brief (aspect ratio, music licence, a Trial Reel test, a platform title), built from assets already bought.
 
