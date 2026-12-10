@@ -1,0 +1,487 @@
+{
+  "slug": "gudimallam",
+  "title": "Gudimallam Parasurameswara Swamy",
+  "description": "గుడిమల్లం పరశురామేశ్వర స్వామి ఆలయం: శివలింగంపై నిలబడిన రూపం, ఒక్క పువ్వు కథ, దారి, వేళలు, అడుగడుగునా గైడ్. Gudimallam Parasurameswara temple visit guide.",
+  "short_name": [
+    "గుడిమల్లం",
+    "Gudimallam"
+  ],
+  "share_msg": "గుడిమల్లం పరశురామేశ్వర స్వామి దర్శనం పూర్తి చేశాను. మీరూ ఈ గైడ్ చూడండి:",
+  "checked": [
+    "డిసెంబర్ 2026",
+    "December 2026"
+  ],
+  "hero": {
+    "h1": [
+      "గుడిమల్లం పరశురామేశ్వర స్వామి",
+      "Gudimallam Parasurameswara Swamy"
+    ],
+    "sub": [
+      "గుడిమల్లం, ఏర్పేడు మండలం, తిరుపతి జిల్లా, ఆంధ్రప్రదేశ్",
+      "Gudimallam, Yerpedu mandal, Tirupati district, Andhra Pradesh"
+    ],
+    "lead": [
+      "శివలింగం మీదే నిలబడిన మనిషి రూపం ఉన్న అరుదైన లింగం ఇక్కడ ఉంది. చరిత్రకారులు దీన్ని శివుడి అతి పురాతన రూపాల్లో ఒకటిగా చూస్తారు. 1954 నుంచి పురావస్తు శాఖ (ASI) రక్షణలో ఉన్న ఈ గుడిలో ఇప్పటికీ పూజలు జరుగుతాయి. తిరుపతి నుంచి రోడ్డుపై సుమారు 24 కి.మీ.",
+      "Home to a rare linga with a standing human figure carved on it, which historians see as one of the oldest images of Shiva. Protected by the Archaeological Survey of India (ASI) since 1954, the temple is still in worship. About 24 km by road from Tirupati."
+    ],
+    "photo": {
+      "src": "img/gateway.jpg",
+      "alt": "Stone gateway and path inside the Parasurameswara temple compound at Gudimallam",
+      "caption": [
+        "గుడిమల్లం ఆలయ ప్రాంగణంలో రాతి ద్వారం",
+        "Stone gateway inside the Gudimallam temple compound"
+      ],
+      "credit": "Ms Sarah Welch, CC BY-SA 4.0"
+    }
+  },
+  "facts": [
+    {
+      "value": "~24 km",
+      "desc": [
+        "తిరుపతి నుంచి రోడ్డుపై, సుమారు 30 నుంచి 60 నిమిషాలు. మీ దారి మ్యాప్‌లో చూసుకోండి",
+        "from Tirupati by road, about 30 to 60 minutes. Check your route on the map"
+      ]
+    },
+    {
+      "value": "6 AM – 8 PM",
+      "desc": [
+        "సాధారణంగా చెప్పే వేళలు. అధికారిక పట్టిక మాకు దొరకలేదు, ముందే కనుక్కోండి",
+        "the commonly listed hours; we found no official timetable, so confirm before you go"
+      ]
+    },
+    {
+      "value": [
+        "ఒక గంట",
+        "About an hour"
+      ],
+      "desc": [
+        "ఆలయంలో. తిరుపతి నుంచి వెళ్ళి రావడానికి సగం రోజు",
+        "at the temple; half a day for the round trip from Tirupati"
+      ]
+    },
+    {
+      "value": [
+        "సంప్రదాయ దుస్తులు",
+        "Traditional clothes"
+      ],
+      "desc": [
+        "నిరాడంబరమైన సంప్రదాయ దుస్తులు మంచిది",
+        "modest traditional clothes are best"
+      ]
+    }
+  ],
+  "notice": {
+    "title": [
+      "ఏప్రిల్ 2026 నుంచి నిత్య పూజలు మళ్ళీ మొదలయ్యాయి",
+      "Daily worship resumed in April 2026"
+    ],
+    "text": [
+      "ఏప్రిల్ 2026లో ఇక్కడ ఐదు రోజుల జీర్ణోద్ధరణ అష్టబంధన మహా కుంభాభిషేకం జరిగింది. ఆ తర్వాత నిత్య పూజలు మళ్ళీ మొదలయ్యాయని వార్తలు చెబుతున్నాయి. దేవాదాయ శాఖ, ASI కలిసి పనిచేస్తున్నాయి. వేళలు, ఏర్పాట్లు మారవచ్చు, ముందే కనుక్కోండి.",
+      "A five-day Jeernodharana Ashtabandhana Maha Kumbhabhishekam was held here in April 2026, and news reports say regular daily worship resumed after it, with the Endowments department and the ASI working together. Timings and arrangements may change; confirm before you go."
+    ]
+  },
+  "map": {
+    "coords": "13.603425,79.576767",
+    "addr": [
+      "శ్రీ పరశురామేశ్వర స్వామి ఆలయం, గుడిమల్లం, ఏర్పేడు మండలం, తిరుపతి జిల్లా",
+      "Sri Parasurameswara Swamy Temple, Gudimallam, Yerpedu mandal, Tirupati district"
+    ],
+    "rows": [
+      [
+        "తిరుపతి నుంచి రోడ్డుపై సుమారు 24 కి.మీ.",
+        "About 24 km by road from Tirupati"
+      ],
+      [
+        "దగ్గరి రైల్వే స్టేషన్ రేణిగుంట జంక్షన్. రేణిగుంట నుంచి పాపనాయుడుపేటకు బస్సులు, షేర్ ఆటోలు తరచుగా ఉంటాయి. అక్కడి నుంచి గుడిమల్లం దగ్గర",
+        "The nearest railway station is Renigunta Junction. Buses and share autos run often from Renigunta to Papanaidupet, close to Gudimallam"
+      ],
+      [
+        "తిరుపతి విమానాశ్రయం (రేణిగుంట) దగ్గర్లోనే ఉంది",
+        "Tirupati airport (Renigunta) is close by"
+      ],
+      [
+        "గుడిమల్లానికి నేరుగా బస్సులు తక్కువ. సొంత వాహనం లేదా టాక్సీ సులువు",
+        "Direct buses to Gudimallam are few; your own vehicle or a taxi is easier"
+      ],
+      [
+        "మ్యాప్ స్థానం వికీపీడియా కోఆర్డినేట్స్ నుంచి తీసుకున్నాం",
+        "The map pin uses Wikipedia's coordinates"
+      ]
+    ]
+  },
+  "story": {
+    "h2": [
+      "శివలింగం మీద ఈ రూపం ఎవరిది?",
+      "Who is the figure on the linga?"
+    ],
+    "paras": [
+      [
+        "గర్భగుడిలో ఉన్న సుమారు ఐదు అడుగుల లింగం ముందు భాగంలో, ఒక మరగుజ్జు భుజాల మీద నిలబడిన మనిషి రూపం చెక్కి ఉంది. కుడి చేత్తో ఒక జంతువును వెనుక కాళ్ళతో పట్టుకుని, ఎడమ చేత్తో చిన్న పాత్రను పట్టుకున్నాడు. ఎడమ భుజం మీదుగా గొడ్డలి కనిపిస్తుంది. చరిత్రకారులు ఈ రూపాన్ని వేటగాడి రూపంలో ఉన్న శివుడిగా గుర్తిస్తారు.",
+        "On the front of the roughly five-foot linga in the sanctum, a human figure stands on the shoulders of a crouching dwarf. His right hand holds an animal by its hind legs, his left holds a small pot, and an axe rises over his left shoulder. Historians identify the figure as Shiva in the form of a hunter."
+      ],
+      [
+        "దీని కాలం మీద అంచనాలు వేర్వేరుగా ఉన్నాయి: క్రీ.పూ. 3వ శతాబ్దం నుంచి క్రీ.శ. 4వ శతాబ్దం మధ్య. ఇప్పుడు కనిపించే ఆలయ కట్టడం లింగం కంటే చాలా తర్వాతిది. ఇక్కడి తొలి శాసనం క్రీ.శ. 802 నాటిది.",
+        "Estimates of its age range from the 3rd century BC to the 4th century AD. The temple building you see today is much later than the linga; the earliest inscription here dates to 802 AD."
+      ],
+      [
+        "స్థలకథనం ప్రకారం, తల్లిని వధించిన పాపానికి ప్రాయశ్చిత్తంగా పరశురాముడు ఇక్కడ శివుడిని ఆరాధించాడు. పక్కనే ఉన్న కోనేటిలో రోజూ పూసే ఒక్క పువ్వును శివుడికి సమర్పించేవాడు. దాన్ని కాపాడిన యక్షుడు చిత్రసేనుడు ఒకరోజు ఆ పువ్వును తానే సమర్పించాడు. ఇద్దరి మధ్య పద్నాలుగేళ్ళు యుద్ధం సాగిందని, ఆ పోరుతో ఏర్పడిన పల్లం వల్లే గుడిమల్లం అనే పేరు వచ్చిందని స్థానికులు చెబుతారు. చివరికి శివుడు ఇద్దరినీ తనలో ఐక్యం చేసుకున్నాడని నమ్మకం.",
+        "The local legend says Parasurama worshipped Shiva here in penance for killing his mother, offering the single flower that bloomed each day in a nearby pond. Its guardian, the yaksha Chitrasena, one day offered the flower himself. Locals say the two fought for fourteen years, and that the hollow their fight left behind gave Gudimallam its name. In the end, devotees believe, Shiva merged both into himself."
+      ],
+      [
+        "భక్తులు ఈ శిల్పంలోని గొడ్డలిలో పరశురాముడి కథను చూస్తారు. ఈ లింగాన్ని త్రిమూర్తులతో అనుసంధానించే స్థానిక విశ్వాసమూ ఉంది. ఇవి భక్తుల నమ్మకాలు, చరిత్రకారుల వివరణ వేరు.",
+        "Devotees see Parasurama's story in the axe of the sculpture, and a local belief links the linga with the Trimurti. These are devotees' beliefs; historians read the figure differently."
+      ]
+    ],
+    "episode": [
+      "గుడి కథలు: గుడిమల్లం, ఒక్క పువ్వు కోసం పద్నాలుగేళ్ళ యుద్ధం. మా రీల్ ఇన్‌స్టాగ్రామ్, యూట్యూబ్‌లో.",
+      "Gudi Kathalu: Gudimallam, a fourteen-year battle for one flower. Watch our reel on Instagram and YouTube."
+    ]
+  },
+  "plan": {
+    "car": [
+      "తిరుపతి నుంచి సుమారు 24 కి.మీ. రేణిగుంట దాటి పాపనాయుడుపేట వైపు. మ్యాప్‌లో దారి చూసుకోండి",
+      "About 24 km from Tirupati, past Renigunta towards Papanaidupet. Follow the map"
+    ],
+    "bus": [
+      "రేణిగుంట నుంచి పాపనాయుడుపేటకు బస్సులు, షేర్ ఆటోలు తరచుగా ఉంటాయి. గుడిమల్లానికి నేరుగా బస్సులు తక్కువ",
+      "Buses and share autos run often from Renigunta to Papanaidupet; direct buses to Gudimallam are few"
+    ],
+    "train": [
+      "దగ్గరి స్టేషన్ రేణిగుంట జంక్షన్. అక్కడి నుంచి రోడ్డుపై",
+      "The nearest station is Renigunta Junction; continue by road"
+    ]
+  },
+  "when": [
+    [
+      "మహా శివరాత్రి ఇక్కడి పెద్ద పండుగ, ఆ రోజు రద్దీ ఎక్కువ.",
+      "Maha Shivaratri is the main festival here and the busiest day."
+    ],
+    [
+      "ఉగాది, నవరాత్రి, ఆరుద్ర దర్శనం రోజుల్లో కూడా ప్రత్యేక పూజలు ఉంటాయని చెబుతారు.",
+      "Ugadi, Navaratri and Arudra Darshan are also said to be celebrated."
+    ],
+    [
+      "అక్టోబర్ నుంచి మార్చి వరకు వాతావరణం అనుకూలం. వేసవిలో ఉదయం పూట వెళ్ళండి.",
+      "October to March is the pleasant season; in summer, go in the morning."
+    ]
+  ],
+  "when_note": [
+    "వేళలు, పండుగ ఏర్పాట్లు ఆలయంలోనే కనుక్కోండి.",
+    "Confirm timings and festival arrangements at the temple."
+  ],
+  "carry": [
+    [
+      "నీళ్ళు, టోపీ.",
+      "Water and a cap."
+    ],
+    [
+      "అర్చన, హుండీ కోసం చిల్లర.",
+      "Small change for archana and the hundi."
+    ],
+    [
+      "ASI రక్షిత కట్టడం: గోడలు, శాసనాల మీద ఎక్కకండి, రాయకండి.",
+      "It is an ASI-protected monument: do not climb on or write on the walls and inscriptions."
+    ],
+    [
+      "గర్భగుడిలో ఫోటోలు తీసే ముందు అడగండి.",
+      "Ask before taking photos inside the sanctum."
+    ]
+  ],
+  "stops": [
+    {
+      "text": [
+        "రాతి ద్వారం",
+        "The stone gateway",
+        "ప్రాంగణ గోడకు పడమర వైపు సాదా గోపురం ఉందని ASI బోర్డు చెబుతుంది. అక్కడి నుంచి ఆలయ ప్రాంగణంలోకి వెళ్తారు.",
+        "The ASI board says a plain gopuram stands at the western entrance of the compound wall; you enter the temple court from here.",
+        "రాతి దారి, పచ్చిక, చుట్టూ రాతి గోడ.",
+        "The stone path, the lawns and the stone compound wall."
+      ],
+      "photo": {
+        "src": "img/gateway.jpg",
+        "caption": [
+          "ఆలయ ప్రాంగణంలో రాతి ద్వారం",
+          "Stone gateway in the temple compound"
+        ],
+        "credit": "Ms Sarah Welch, CC BY-SA 4.0"
+      }
+    },
+    {
+      "text": [
+        "ASI చరిత్ర బోర్డు",
+        "The ASI history board",
+        "ఆలయ చరిత్ర క్లుప్తంగా ఇక్కడ రాసి ఉంది: అప్సిడల్ గర్భగుడి, తర్వాత కలిపిన మండపాలు, పల్లవ, చోళ కాలం శాసనాలు.",
+        "A short history of the temple is written here: the apsidal sanctum, the halls added later, and inscriptions from Pallava and Chola times.",
+        "బోర్డులో శాసనాల తేదీలు చూడండి.",
+        "Look for the inscription dates on the board."
+      ],
+      "photo": {
+        "src": "img/board.jpg",
+        "caption": [
+          "ASI చరిత్ర బోర్డు",
+          "The ASI history board"
+        ],
+        "credit": "Ms Sarah Welch, CC BY-SA 4.0"
+      }
+    },
+    {
+      "text": [
+        "గజపృష్ఠ ఆకారం",
+        "The apsidal shrine",
+        "గర్భగుడి వెనుక భాగం ఏనుగు వీపులా గుండ్రంగా ఉంటుంది (గజపృష్ఠం). బయటి నుంచి చుట్టూ నడిచి చూడండి.",
+        "The back of the sanctum curves round like an elephant's back (gaja-prishta). Walk round it from outside.",
+        "గుండ్రని వెనుక గోడ, పైన ఇటుక విమానం.",
+        "The curved back wall and the brick vimana above it."
+      ],
+      "photo": {
+        "src": "img/apse.jpg",
+        "caption": [
+          "గర్భగుడి గుండ్రని వెనుక భాగం",
+          "The curved back of the sanctum"
+        ],
+        "credit": "Ms Sarah Welch, CC BY-SA 4.0"
+      }
+    },
+    {
+      "text": [
+        "స్తంభాల ప్రాకారం",
+        "The pillared cloister",
+        "గర్భగుడి చుట్టూ స్తంభాలతో కూడిన ప్రాకారం ఉంది. నెమ్మదిగా ప్రదక్షిణ చేయండి.",
+        "A pillared cloister runs around the sanctum; walk round it slowly.",
+        "స్తంభాల మీద చెక్కడాలు, గుండ్రని గోడ వెంట వెలుతురు.",
+        "Carving on the pillars and the light along the curved wall."
+      ],
+      "photo": {
+        "src": "img/cloister.jpg",
+        "caption": [
+          "గర్భగుడి చుట్టూ స్తంభాలు",
+          "Pillars around the sanctum"
+        ],
+        "credit": "Ms Sarah Welch, CC BY-SA 4.0"
+      }
+    },
+    {
+      "text": [
+        "కిందకి దిగే గర్భగుడి, లింగం",
+        "The sunken sanctum and the linga",
+        "గర్భగుడి నేల మండపం కంటే కొన్ని మెట్లు కిందకి ఉంటుంది. అక్కడ ఉన్న లింగం మీద నిలబడిన రూపాన్ని దగ్గరగా చూడండి.",
+        "The sanctum floor lies a few steps below the hall. Look closely at the standing figure on the linga.",
+        "గొడ్డలి, వెనుక కాళ్ళతో పట్టుకున్న జంతువు, చిన్న పాత్ర, కాళ్ళ కింద మరగుజ్జు.",
+        "The axe, the animal held by its hind legs, the small pot, and the dwarf under his feet."
+      ],
+      "photo": {
+        "src": "img/relief1916.jpg",
+        "caption": [
+          "లింగం మీది రూపం, 1916 ఛాయాచిత్రం",
+          "The figure on the linga, photographed in 1916"
+        ],
+        "credit": "T. A. Gopinatha Rao, public domain",
+        "whole": true
+      }
+    },
+    {
+      "text": [
+        "గోడల మీది శాసనాలు",
+        "The inscriptions",
+        "ఆలయ గోడల మీద పాత శాసనాలు ఉన్నాయి. రాజులు ఇచ్చిన దానాలు, ఆలయ మార్పుల గురించి అవి చెబుతాయి.",
+        "Old inscriptions run along the temple walls, recording royal gifts and changes to the temple.",
+        "అడుగు భాగం, గోడల మీద చెక్కిన అక్షరాలు.",
+        "Letters carved on the base and the walls."
+      ],
+      "photo": {
+        "src": "img/inscription.jpg",
+        "caption": [
+          "ఆలయ గోడ మీద శాసనం",
+          "An inscription on the temple wall"
+        ],
+        "credit": "Ms Sarah Welch, CC BY-SA 4.0"
+      }
+    },
+    {
+      "text": [
+        "ప్రాంగణంలోని ఉపాలయాలు",
+        "The smaller shrines",
+        "ప్రాకారంలో కార్తికేయ, సుబ్రహ్మణ్య ఉపాలయాలు, వాయవ్య మూలలో అమ్మవారి గుడి ఉన్నాయని ASI బోర్డు చెబుతుంది.",
+        "The ASI board lists Kartikeya and Subrahmanya shrines in the courtyard and a goddess shrine at the north-west corner.",
+        "ప్రదక్షిణలో ఒక్కో ఉపాలయం దగ్గర ఆగండి.",
+        "Stop at each shrine as you go round."
+      ],
+      "art": 4
+    },
+    {
+      "text": [
+        "ఊరి పొలాలు, కొండలు",
+        "The fields and hills",
+        "గుడి నుంచి బయటకు వచ్చాక గుడిమల్లం చుట్టూ పొలాలు, దూరంగా కొండలు కనిపిస్తాయి.",
+        "Outside the temple, Gudimallam is ringed by fields with hills in the distance.",
+        "పచ్చని పొలాలు, దూరంగా కొండల వరుస.",
+        "The green fields and the line of hills."
+      ],
+      "photo": {
+        "src": "img/fields.jpg",
+        "caption": [
+          "గుడిమల్లం చుట్టూ పొలాలు",
+          "Fields around Gudimallam"
+        ],
+        "credit": "Ms Sarah Welch, CC0"
+      }
+    }
+  ],
+  "miss": [
+    [
+      "గర్భగుడి గుండ్రని వెనుక భాగం (గజపృష్ఠం)",
+      "The curved, elephant-back shape of the sanctum"
+    ],
+    [
+      "మండపం కంటే కిందకి ఉన్న గర్భగుడి నేల",
+      "The sanctum floor, set below the hall"
+    ],
+    [
+      "లింగం మీది రూపం: గొడ్డలి, జంతువు, పాత్ర, మరగుజ్జు",
+      "The figure on the linga: axe, animal, pot and dwarf"
+    ],
+    [
+      "గోడల మీది శాసనాలు",
+      "The inscriptions on the walls"
+    ]
+  ],
+  "nearby": [
+    {
+      "title": [
+        "శ్రీకాళహస్తి →",
+        "Srikalahasti →"
+      ],
+      "text": [
+        "గుడిమల్లం నుంచి సుమారు 38 కి.మీ. చాలామంది రెండు గుడులనూ ఒకే రోజు చూస్తారు. మా పూర్తి గైడ్ చూడండి.",
+        "About 38 km from Gudimallam; many visitors see both on one day. Open our full guide."
+      ],
+      "href": "/srikalahasti/"
+    },
+    {
+      "title": [
+        "తిరుపతి, తిరుమల",
+        "Tirupati and Tirumala"
+      ],
+      "text": [
+        "గుడిమల్లం తిరుపతి నుంచి సుమారు 24 కి.మీ. తిరుమల యాత్రతో కలిపి చూడవచ్చు.",
+        "Gudimallam is about 24 km from Tirupati and pairs easily with a Tirumala trip."
+      ]
+    }
+  ],
+  "sevas": {
+    "at_temple": [
+      "నిత్య పూజలు జరుగుతాయి. అభిషేకం, అర్చన చేయించుకోవచ్చో ఆలయంలో అడగండి.",
+      "Daily worship is held. Ask at the temple whether abhishekam or archana can be done."
+    ],
+    "note": [
+      "ధరలు, సమయాలు ఆలయంలోనే అడగండి.",
+      "Ask at the temple for prices and timings."
+    ],
+    "online": {
+      "status": [
+        "ఆన్‌లైన్ బుకింగ్ దొరకలేదు",
+        "No online booking found"
+      ],
+      "text": [
+        "ఈ ఆలయానికి అధికారిక ఆన్‌లైన్ సేవా బుకింగ్ పేజీ మాకు దొరకలేదు. సేవలు ఆలయంలోనే అడగండి.",
+        "We found no official online seva booking page for this temple. Ask for sevas at the temple."
+      ],
+      "links": []
+    }
+  },
+  "day": [
+    [
+      "7:00",
+      "తిరుపతి నుంచి బయలుదేరండి.",
+      "Leave Tirupati."
+    ],
+    [
+      "7:45",
+      "గుడిమల్లం చేరుకుని ప్రాంగణం, ప్రాకారం చూడండి.",
+      "Reach Gudimallam; see the court and the cloister."
+    ],
+    [
+      "8:15",
+      "గర్భగుడిలో దర్శనం, తర్వాత శాసనాలు, ఉపాలయాలు.",
+      "Darshan in the sanctum, then the inscriptions and shrines."
+    ],
+    [
+      "9:15",
+      "శ్రీకాళహస్తికి బయలుదేరండి (సుమారు 38 కి.మీ.).",
+      "Head to Srikalahasti (about 38 km)."
+    ]
+  ],
+  "day_note": [
+    "ఇది సూచన మాత్రమే. శివరాత్రి, సెలవు రోజుల్లో ఎక్కువ సమయం పడుతుంది.",
+    "A suggested plan only. Shivaratri and holidays take longer."
+  ],
+  "photo_ask": [
+    "గుడిమల్లం ఆలయం, ప్రాకారం, ఉపాలయాల ఫోటోలు మీ దగ్గర ఉన్నాయా? మాకు పంపండి.",
+    "Have photos of the Gudimallam temple, its cloister or shrines? Send them to us."
+  ],
+  "credits": [
+    {
+      "what": [
+        "రాతి ద్వారం",
+        "Stone gateway"
+      ],
+      "author": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parasurameswara_Swamy_Shiva_temple_Gudimallam,_ancient_Shiva_Linga,_Yarpedu,_Chittoor_Andhra_Pradesh_-_1.jpg"
+    },
+    {
+      "what": [
+        "ASI చరిత్ర బోర్డు",
+        "ASI history board"
+      ],
+      "author": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parasurameswara_Swamy_Shiva_temple_Gudimallam,_ancient_Shiva_Linga,_Yarpedu,_Chittoor_Andhra_Pradesh_-_2.jpg"
+    },
+    {
+      "what": [
+        "గర్భగుడి వెనుక భాగం",
+        "Back of the sanctum"
+      ],
+      "author": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parasurameswara_Swamy_Shiva_temple_Gudimallam,_ancient_Shiva_Linga,_Yarpedu,_Chittoor_Andhra_Pradesh_-_10.jpg"
+    },
+    {
+      "what": [
+        "గర్భగుడి చుట్టూ స్తంభాలు",
+        "Pillars around the sanctum"
+      ],
+      "author": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parasurameswara_Swamy_Shiva_temple_Gudimallam,_ancient_Shiva_Linga,_Yarpedu,_Chittoor_Andhra_Pradesh_-_5.jpg"
+    },
+    {
+      "what": [
+        "ఆలయ గోడ మీద శాసనం",
+        "Inscription on the temple wall"
+      ],
+      "author": "Ms Sarah Welch",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Parasurameswara_Swamy_Shiva_temple_Gudimallam,_ancient_Shiva_Linga,_Yarpedu,_Chittoor_Andhra_Pradesh_-_8.jpg"
+    },
+    {
+      "what": [
+        "గుడిమల్లం పొలాలు",
+        "Gudimallam fields"
+      ],
+      "author": "Ms Sarah Welch",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gudimallam_village_farms_and_environment,_Andhra_Pradesh_India.jpg"
+    },
+    {
+      "what": [
+        "లింగం మీది రూపం, 1916",
+        "The figure on the linga, 1916"
+      ],
+      "author": "T. A. Gopinatha Rao",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Gudimallam_statue_details.jpg"
+    }
+  ]
+}
