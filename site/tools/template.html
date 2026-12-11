@@ -476,7 +476,7 @@ footer p{max-width:70ch}
   const rail = document.getElementById('rail');
   rail.innerHTML = stops.map((x, i) => `<article class="stop" id="stop-${i}">
     <div class="art">${photos[i] ? `<img src="${photos[i][0]}" alt="${photos[i][2]}" loading="lazy"${photos[i][4] ? ' class="whole"' : ''}>` : `<svg viewBox="0 0 240 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${art[i]}</svg>`}<span class="chip">${i + 1}</span></div>
-    <p class="pcap">${photos[i] ? `${tt(photos[i][1], photos[i][2])}. Photo: ${photos[i][3]}` : tt('గుడి కథలు చిత్రం. ఫోటో త్వరలో.', 'Gudi Kathalu illustration. Photo coming soon.')}</p>
+    <p class="pcap">${photos[i] ? `${tt(photos[i][1], photos[i][2])}${photos[i][3] ? '. Photo: ' + photos[i][3] : ''}` : tt('గుడి కథలు చిత్రం. ఫోటో త్వరలో.', 'Gudi Kathalu illustration. Photo coming soon.')}</p>
     <div class="sbody"><h3>${tt(x[0], x[1])}</h3><p>${tt(x[2], x[3])}</p>
     <div class="look"><b>${tt('గమనించండి: ', 'Look for: ')}</b>${tt(x[4], x[5])}</div>
     <button type="button" class="seenbtn" data-i="${i}" aria-pressed="false">${tt('దర్శించాను', 'Seen')}</button></div></article>`).join('');
