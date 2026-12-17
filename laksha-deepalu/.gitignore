@@ -1,0 +1,11 @@
+# Devotee names and follower data never go into this public repo.
+data/
+# Audio takes and music beds stay local (repo-wide rule, 3 Dec 2026).
+audio/
+# Rendered frames, plates and reels stay local.
+days/*/frames/
+days/*/plates/
+days/*/out/
+*.mp4
+*.png
+!look/*.png
