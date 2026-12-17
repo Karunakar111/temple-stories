@@ -60,10 +60,10 @@ dist, nl = cv2.distanceTransformWithLabels(seeds, cv2.DIST_L2, 5, labelType=cv2.
 ys, xs = np.where(seeds == 0)
 lut = np.full(nl.max() + 1, -1, np.int32); lut[nl[ys, xs]] = lab_rank[ys, xs]
 idx = lut[nl]
-size = np.zeros(len(lamps), np.float32)
-for k, (i, a, c) in enumerate(lamps): size[rank[k]] = a
+size = np.zeros(len(lamps), np.float32); cxy = np.zeros((len(lamps), 2), np.float32)
+for k, (i, a, c) in enumerate(lamps): size[rank[k]] = a; cxy[rank[k]] = c
 reach = np.minimum(6 + 9 * np.sqrt(size), 160)                      # light radius per lamp, px
 idx[dist > reach[np.clip(idx, 0, None)]] = -1
 np.save(f"{out}/lamp_index.npy", idx)
-json.dump({"lamps": len(lamps), "size": [int(s) for s in size]}, open(f"{out}/lamps.json", "w"))
+json.dump({"lamps": len(lamps), "size": [int(s) for s in size], "xy": cxy.round(1).tolist()}, open(f"{out}/lamps.json", "w"))
 print("lamps", len(lamps), "covered px", int((idx >= 0).sum()))
