@@ -10,3 +10,5 @@ days/*/out/
 *.png
 !look/*.png
 !characters/*.png
+!motion-test/*.png
+!assets/irumudi/renders/*.png
