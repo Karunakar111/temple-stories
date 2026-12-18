@@ -59,6 +59,15 @@ for t in S.get("bell", []):           # small temple bell: inharmonic partials, 
         sig += a * np.sin(2 * np.pi * f0 * r * x + rng.uniform(0, 6)) * np.exp(-x / d) * (1 + 0.04 * np.sin(2 * np.pi * 2.3 * x))
     sig *= np.clip(x / 0.004, 0, 1)
     place(sig / np.abs(sig).max() * 0.16, t)
+for t in S.get("tap", []):            # soft wooden tok for the follow tap
+    k = int(0.09 * SR); x = np.arange(k) / SR
+    sig = np.sin(2 * np.pi * 820 * x) * np.exp(-x / 0.012) + bp(rng.normal(0, 1, k), 1500, 4000) * np.exp(-x / 0.004) * 0.3
+    place(sig / np.abs(sig).max() * 0.14, t)
+for t in S.get("ember", []):          # the spark's short airy glide
+    k = int(0.8 * SR); x = np.arange(k) / SR
+    env = np.sin(np.pi * np.clip(x / 0.8, 0, 1)) ** 2
+    sig = bp(rng.normal(0, 1, k), 2500, 7000) * env
+    place(sig / np.abs(sig).max() * 0.06, t, pan=-0.3)
 mix = np.stack([L, R], 1)
 mix = np.tanh(mix * 1.1) / 1.1
 mix *= 0.7 / max(1e-6, np.abs(mix).max())
