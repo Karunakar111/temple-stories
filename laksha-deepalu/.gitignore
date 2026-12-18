@@ -9,3 +9,4 @@ days/*/out/
 *.mp4
 *.png
 !look/*.png
+!characters/*.png
