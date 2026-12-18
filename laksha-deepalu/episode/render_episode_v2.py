@@ -395,12 +395,14 @@ for f in range(int(round(DUR * FPS))):
         if sg > 0.3: fr = cv2.GaussianBlur(fr, (0, 0), sg)
     if sh.get("dim"): fr *= 1 - sh["dim"] * ease((t - sh["t0"]) / 0.5)
     if t > DUR - 0.5: fr *= max(0.0, (DUR - t) / 0.5) * 0.6 + 0.4
-    draw_demo(fr, t, M)
-    draw_counter_big(fr, t)
-    over(fr, HEADER, 0, 200)
-    draw_chip(fr, t)
-    draw_extras(fr, t)
-    for cp in CAPS: draw_caption(fr, cp, t)
+    if C.get("fade_in") and t < C["fade_in"]: fr *= ease(t / C["fade_in"])
+    if not os.environ.get("NOTEXT"):
+        draw_demo(fr, t, M)
+        draw_counter_big(fr, t)
+        over(fr, HEADER, 0, 200)
+        draw_chip(fr, t)
+        draw_extras(fr, t)
+        for cp in CAPS: draw_caption(fr, cp, t)
     out = np.clip(fr, 0, 255).astype(np.uint8)
     for s in stills:
         if abs(t - s) < 0.5 / FPS: cv2.imwrite(os.path.join(OUT_DIR, f"still_{s:05.2f}.png"), out)

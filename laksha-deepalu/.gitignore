@@ -13,3 +13,4 @@ days/*/out/
 !motion-test/*.png
 !assets/irumudi/renders/*.png
 episode/out/
+!reel-frames/*.png
