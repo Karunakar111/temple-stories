@@ -252,16 +252,16 @@ def draw_counter_big(fr, t):
     a = window(t, a0, a1, 0.3)
     # darken the upper half a touch for legibility
     g = np.clip(1 - np.abs(np.linspace(-1, 1, 900)) ** 2, 0, 1)[:, None, None] * 0.45 * a
-    fr[250:1150] *= 1 - g
+    fr[280:1180] *= 1 - g
     n = int(round(N * ease((t - a0 - 0.15) / 1.2)))
     num = big_number(n)
-    over(fr, num, (W - num.shape[1]) / 2, 330, a)
-    over(fr, OF_GOAL, (W - OF_GOAL.shape[1]) / 2, 600, a)
+    over(fr, num, (W - num.shape[1]) / 2, 400, a)
+    over(fr, OF_GOAL, (W - OF_GOAL.shape[1]) / 2, 665, a)
     ra = a * ease((t - a0 - 0.9) / 0.35)
-    over(fr, ROUTE, (W - ROUTE.shape[1]) / 2, 735 + 20 * (1 - ra), ra)
+    over(fr, ROUTE, (W - ROUTE.shape[1]) / 2, 790 + 20 * (1 - ra), ra)
     if REM is not None:
         rb = a * ease((t - a0 - 1.25) / 0.35)
-        over(fr, REM, (W - REM.shape[1]) / 2, 860 + 20 * (1 - rb), rb)
+        over(fr, REM, (W - REM.shape[1]) / 2, 905 + 20 * (1 - rb), rb)
 
 
 CHIP = text_img([(ind(N), ImageFont.truetype(LAT_K, 58), WHITE), (f" / {ind(GOAL)}", ImageFont.truetype(LAT_B, 40), (225, 222, 210)), (" దీపాలు", tf(TE_K, 44), (225, 222, 210))], 26)
@@ -347,6 +347,34 @@ def draw_demo(fr, t, M):
         fr += (ring.astype(np.float32) / 255 * (1 - u) * 0.8)[..., None] * np.array([60, 170, 255], np.float32)
 
 
+
+# ------------------------------------------------ persistent mechanic indicator, disclosure, teaser
+def _pill(parts, pad=22):
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    w = int(sum(d.textlength(t, font=f) for t, f, _ in parts)) + 2 * pad
+    im = Image.new("RGBA", (w, 82), (0, 0, 0, 0)); dd = ImageDraw.Draw(im)
+    dd.rounded_rectangle((0, 2, w - 1, 78), 39, fill=(10, 16, 34, 200), outline=GOLD + (255,), width=3)
+    x = pad
+    for t, f, col in parts:
+        dd.text((x, 12 if f.path.endswith("otf") else 4), t, font=f, fill=col); x += dd.textlength(t, font=f)
+    return np.asarray(im).astype(np.float32)
+
+
+IND = _pill([("1 FOLLOW = 1 ", ImageFont.truetype(LAT_K, 40), WHITE), ("దీపం", tf(TE_K, 44), GOLD)])
+DISC = text_img([(C["disclosure"]["text"], tf(TE_B, 46), (236, 232, 220))], 20) if C.get("disclosure") else None
+TEASE = _pill([(C["teaser"]["text"], tf(TE_B, 40), WHITE)]) if C.get("teaser") else None
+
+
+def draw_extras(fr, t):
+    if C.get("indicator") and t >= C["indicator"]["t0"]:
+        chip_on = C["chip"][0] <= t <= C["chip"][1]
+        ix, iy = (40, 416) if chip_on else (W - 40 - IND.shape[1], 318)
+        over(fr, IND, ix, iy, ease((t - C["indicator"]["t0"]) / 0.4))
+    if DISC is not None and C["disclosure"]["t0"] <= t <= C["disclosure"]["t1"]:
+        over(fr, DISC, (W - DISC.shape[1]) / 2, 1010, window(t, C["disclosure"]["t0"], C["disclosure"]["t1"], 0.3))
+    if TEASE is not None and t >= C["teaser"]["t0"]:
+        over(fr, TEASE, 40, 512, ease((t - C["teaser"]["t0"]) / 0.4))
+
 # ------------------------------------------------ render
 sel = set(int(v) for v in ONLY.split(",")) if ONLY else None
 stills = [float(v) for v in STILLS.split(",")] if STILLS else []
@@ -371,6 +399,7 @@ for f in range(int(round(DUR * FPS))):
     draw_counter_big(fr, t)
     over(fr, HEADER, 0, 200)
     draw_chip(fr, t)
+    draw_extras(fr, t)
     for cp in CAPS: draw_caption(fr, cp, t)
     out = np.clip(fr, 0, 255).astype(np.uint8)
     for s in stills:
