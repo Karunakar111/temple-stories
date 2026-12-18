@@ -1,0 +1,255 @@
+{
+ "series": "కన్నె స్వామి యాత్ర",
+ "handle": "@gudikathalu",
+ "day": 1,
+ "followers": 10964,
+ "followers_note": "Live count read from the @gudikathalu profile (exact title value) on 18 Dec 2026, 18:38 IST; refresh before the final render",
+ "goal": 100000,
+ "names": [],
+ "milestones": [
+  {
+   "at": 0,
+   "label": "పంపా"
+  },
+  {
+   "at": 25000,
+   "label": "నీలిమల"
+  },
+  {
+   "at": 50000,
+   "label": "శబరిపీఠం"
+  },
+  {
+   "at": 75000,
+   "label": "శరంకుత్తి"
+  },
+  {
+   "at": 100000,
+   "label": "సన్నిధానం"
+  }
+ ],
+ "duration": 23.0,
+ "fps": 30,
+ "shots": [
+  {
+   "id": "S1",
+   "t0": 0.0,
+   "t1": 3.0,
+   "type": "clip",
+   "src": "motion-test/motion-test-composite-ep.mp4",
+   "in": 0.0,
+   "note": "Nervous look up, hesitant barefoot step (motion test 0-3 s)"
+  },
+  {
+   "id": "S2",
+   "t0": 3.0,
+   "t1": 6.0,
+   "type": "clip",
+   "src": "motion-test/motion-test-composite-ep.mp4",
+   "in": 3.0,
+   "note": "Foreground diya ignites on the wick as his foot plants; surprise, then the smile"
+  },
+  {
+   "id": "S3",
+   "t0": 6.0,
+   "t1": 9.0,
+   "type": "wide",
+   "note": "Cut to the V1 hill: today's deepams light from the foot of the path",
+   "keys": [
+    [
+     6.0,
+     768,
+     1960,
+     1.5
+    ],
+    [
+     9.0,
+     768,
+     1640,
+     1.1
+    ]
+   ]
+  },
+  {
+   "id": "S4",
+   "t0": 9.0,
+   "t1": 13.0,
+   "type": "wide",
+   "note": "Tilt up the remaining dark path to the shrine",
+   "keys": [
+    [
+     9.0,
+     768,
+     1640,
+     1.1
+    ],
+    [
+     9.6,
+     768,
+     1600,
+     1.18
+    ],
+    [
+     13.0,
+     768,
+     1000,
+     1.45
+    ]
+   ]
+  },
+  {
+   "id": "S5",
+   "t0": 13.0,
+   "t1": 17.0,
+   "type": "wide",
+   "note": "Pull back, campaign counter counts up; brief glimpse of the goal",
+   "keys": [
+    [
+     13.0,
+     768,
+     1000,
+     1.45
+    ],
+    [
+     14.4,
+     768,
+     1200,
+     1.0
+    ],
+    [
+     17.0,
+     768,
+     1200,
+     1.03
+    ]
+   ]
+  },
+  {
+   "id": "S6",
+   "t0": 17.0,
+   "t1": 20.0,
+   "type": "wide",
+   "note": "Push in on the frontier: one more deepam lights (the follow mechanic)",
+   "keys": [
+    [
+     17.0,
+     768,
+     1200,
+     1.03
+    ],
+    [
+     18.0,
+     "frontier_x",
+     "frontier_y_view",
+     3.0
+    ],
+    [
+     20.0,
+     "frontier_x",
+     "frontier_y_view",
+     3.15
+    ]
+   ]
+  },
+  {
+   "id": "S7",
+   "t0": 20.0,
+   "t1": 23.0,
+   "type": "still",
+   "src": "motion-test/start-frame.png",
+   "crop": [
+    0,
+    1220,
+    864
+   ],
+   "flip": true,
+   "push": [
+    1.0,
+    1.07
+   ],
+   "darken": 0.2,
+   "note": "The next unlit diya at the bend: tomorrow's name"
+  }
+ ],
+ "wide": {
+  "reveal": [
+   6.25,
+   8.7
+  ],
+  "extra_lamp_at": 18.15,
+  "goal_glimpse": [
+   15.2,
+   16.7
+  ]
+ },
+ "counter_from": 13.2,
+ "captions": [
+  {
+   "t0": 0.25,
+   "t1": 2.85,
+   "style": "thought",
+   "y": 1250,
+   "text": "ఇంత చీకట్లో…\nనేను ఒక్కడినే ఎలా వెళ్ళాలి?"
+  },
+  {
+   "t0": 3.3,
+   "t1": 5.85,
+   "style": "narrator",
+   "y": 1250,
+   "text": "నువ్వు ఒక్కడివి కాదు {స్వామీ…}"
+  },
+  {
+   "t0": 6.35,
+   "t1": 8.85,
+   "style": "narrator",
+   "y": 1180,
+   "text": "{మేమంతా} నీతోనే ఉన్నాం!"
+  },
+  {
+   "t0": 9.25,
+   "t1": 12.85,
+   "style": "narrator",
+   "y": 1180,
+   "text": "ఈ కన్నె స్వామిని {మకరజ్యోతి} నాటికి\n{సన్నిధానం} చేర్చాలి"
+  },
+  {
+   "t0": 13.3,
+   "t1": 16.85,
+   "style": "narrator",
+   "y": 1180,
+   "text": "అందుకోసం {లక్ష దీపాలు} వెలిగిద్దాం!"
+  },
+  {
+   "t0": 17.3,
+   "t1": 19.85,
+   "style": "narrator",
+   "y": 1180,
+   "text": "మీ ఒక్క ఫాలో…\n{తన దారిలో ఒక దీపం}"
+  },
+  {
+   "t0": 20.3,
+   "t1": 23.0,
+   "style": "narrator",
+   "y": 560,
+   "text": "రేపు ఈ దీపం మీద\n{ఎవరి పేరుంటుందో?}"
+  }
+ ],
+ "sfx": {
+  "wind": true,
+  "footsteps": [
+   1.98,
+   2.96
+  ],
+  "ignite": [
+   3.0,
+   18.15
+  ],
+  "reveal_shimmer": [
+   6.25
+  ],
+  "bell": [
+   6.0,
+   20.05
+  ]
+ }
+}

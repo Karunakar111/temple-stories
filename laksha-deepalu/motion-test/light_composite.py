@@ -18,6 +18,8 @@ FR = os.environ.get("FRAMES", "/tmp/lc"); os.makedirs(FR, exist_ok=True)
 ONLY = os.environ.get("ONLY")
 IGNITE = int(os.environ.get("IGNITE", "72"))
 GAIN = float(os.environ.get("GAIN", "0.6"))
+HALO = float(os.environ.get("HALO", "0.2"))
+OURW = float(os.environ.get("OURW", "1.0"))
 
 sys.path.insert(0, HERE)
 from lamp_composite import flame_sprite, ease
@@ -108,7 +110,7 @@ for fi, fr in enumerate(frames):
         I *= 1 + 0.04 * math.sin(t * 13.1) + 0.03 * math.sin(t * 23.7)
     our = np.zeros((qh, qw), np.float32)
     if I > 0:
-        our[int(wy / q) - 8:int(wy / q), int(wx / q) - 2:int(wx / q) + 3] = 255 * I
+        our[int(wy / q) - 8:int(wy / q), int(wx / q) - 2:int(wx / q) + 3] = 255 * I * OURW
 
     # 3. light from every flame
     fq = cv2.resize(fm, (qw, qh), interpolation=cv2.INTER_AREA).astype(np.float32) + our
@@ -139,9 +141,9 @@ for fi, fr in enumerate(frames):
         sa = a[cy0 - fy0:cy1 - fy0, cx0 - fx0:cx1 - fx0] * min(1.0, I)
         reg = f32[cy0:cy1, cx0:cx1]
         reg[:] = reg * (1 - sa[..., None]) + rgb[cy0 - fy0:cy1 - fy0, cx0 - fx0:cx1 - fx0] * sa[..., None]
-        hr = int(h * 1.5)
+        hr = int(h * (1.5 if HALO >= 0.2 else 0.9))
         gy, gx = np.mgrid[max(0, int(wy - h) - hr):min(H, int(wy) + hr), max(0, int(wx) - hr):min(W, int(wx) + hr)].astype(np.float32)
-        halo = np.exp(-((gx - wx) ** 2 + (gy - (wy - 0.45 * h)) ** 2) / (0.9 * hr) ** 2) * 0.2 * min(1, I)
+        halo = np.exp(-((gx - wx) ** 2 + (gy - (wy - 0.45 * h)) ** 2) / (0.9 * hr) ** 2) * HALO * min(1, I)
         f32[int(gy[0, 0]):int(gy[-1, 0]) + 1, int(gx[0, 0]):int(gx[0, -1]) + 1] += halo[..., None] * np.array([40, 140, 255], np.float32)
     out = np.clip(f32, 0, 255).astype(np.uint8)
     cv2.imwrite(os.path.join(FR, f"f{fi:04d}.jpg"), out, [cv2.IMWRITE_JPEG_QUALITY, 95])

@@ -12,3 +12,4 @@ days/*/out/
 !characters/*.png
 !motion-test/*.png
 !assets/irumudi/renders/*.png
+episode/out/
