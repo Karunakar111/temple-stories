@@ -764,11 +764,16 @@ def build():
         if i < len(builders):
             d = Vector((slope(gy), 1.0, 0)).normalized()
             n = Vector((d.y, -d.x, 0))
-            pl = Vector((gx, gy, 0)) + 1.5 * n + 0.5 * d
+            pl = Vector((gx, gy, 0)) + 0.95 * n - 0.95 * d
             ped = pedestal(f"ped{i}", tuple(pl), M, M.velvet_red if i != 1 else M.velvet_green)
             ped.rotation_euler = (0, 0, 0.5)
-            ped.scale = (1.25, 1.25, 1.25)
-            builders[i](ped, M)
+            ped.scale = (0.9, 0.9, 0.9)
+            obj = bpy.data.objects.new(f"objroot{i}", None)      # the sacred object at 1.5x, its base on the pedestal top
+            link(obj)
+            obj.parent = ped
+            obj.location = (0, 0, -1.17 * 0.5)
+            obj.scale = (1.5, 1.5, 1.5)
+            builders[i](obj, M)
     # lamps along both kerbs
     y = -1.0
     while y < 20:
