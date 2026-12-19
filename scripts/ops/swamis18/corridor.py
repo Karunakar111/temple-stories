@@ -24,7 +24,7 @@ ASSETS = os.path.join(ROOT, "assets", "swamis18")
 OUT = os.environ.get("W3D_ROOT", "/tmp/w3d")
 VARIANT = os.environ.get("VARIANT", "A")
 FPS = 30
-SPEED = 1.4           # m/s, matched to the pilgrim's stride in the Muse clip
+SPEED = 1.15          # m/s, matched to the pilgrim's stride in the Muse clip
 LEAD = 3.2            # pilgrim distance ahead of the camera (variant D)
 CURVE = 0.05          # path bends right: x = CURVE * (y - 1)^2
 CACHE = os.environ.get("PH_CACHE", "/tmp/phcache")
@@ -75,7 +75,7 @@ def arc_of(y0):
     return _ARC[-1][0]
 
 
-GATE_Y = [4.0, 7.0, 10.0, 13.0, 16.0]
+GATE_Y = [4.0, 6.6, 9.2, 11.8, 14.4]
 GATES = [(path_x(y), y) for y in GATE_Y]   # (x, y) of each toran centre
 
 
@@ -764,9 +764,10 @@ def build():
         if i < len(builders):
             d = Vector((slope(gy), 1.0, 0)).normalized()
             n = Vector((d.y, -d.x, 0))
-            pl = Vector((gx, gy, 0)) + 1.8 * n - 0.9 * d
+            pl = Vector((gx, gy, 0)) + 1.5 * n + 0.5 * d
             ped = pedestal(f"ped{i}", tuple(pl), M, M.velvet_red if i != 1 else M.velvet_green)
             ped.rotation_euler = (0, 0, 0.5)
+            ped.scale = (1.25, 1.25, 1.25)
             builders[i](ped, M)
     # lamps along both kerbs
     y = -1.0
@@ -916,7 +917,7 @@ def world_and_light(sc):
 
 def cam_y(f):
     """Camera moves along the path's arc length at walking speed."""
-    s0 = arc_of(GATE_Y[0]) - 3.2 - (2.0 * SPEED if VARIANT == "A" else 0.0)
+    s0 = arc_of(GATE_Y[0]) - 2.8 - (2.0 * SPEED if VARIANT == "A" else 0.0)
     return y_at(s0 + SPEED * (f - 1) / FPS)
 
 
@@ -949,7 +950,7 @@ def camera(sc):
 def render_settings(sc):
     sc.render.engine = "CYCLES"
     sc.cycles.device = "CPU"
-    sc.cycles.samples = int(os.environ.get("W3D_SAMPLES", "48"))
+    sc.cycles.samples = int(os.environ.get("W3D_SAMPLES", "28"))
     sc.cycles.use_adaptive_sampling = True
     sc.cycles.use_denoising = True
     sc.cycles.max_bounces = 6
@@ -958,7 +959,7 @@ def render_settings(sc):
     sc.cycles.sample_clamp_indirect = 4.0
     sc.cycles.caustics_reflective = False
     sc.cycles.caustics_refractive = False
-    res = os.environ.get("W3D_RES", "1080x1920").split("x")
+    res = os.environ.get("W3D_RES", "720x1280").split("x")
     sc.render.resolution_x, sc.render.resolution_y = int(res[0]), int(res[1])
     sc.render.resolution_percentage = 100
     sc.render.fps = FPS
@@ -980,6 +981,17 @@ def main():
     a, b = (int(sys.argv[-2]), int(sys.argv[-1])) if len(sys.argv) >= 3 and sys.argv[-1].isdigit() else (1, 1)
     build()
     sc = bpy.context.scene
+    if os.environ.get("W3D_PROJECT"):            # pilgrim feet/head screen positions per frame, for compositing
+        from bpy_extras.object_utils import world_to_camera_view
+        res = {}
+        for f in range(1, sc.frame_end + 1):
+            sc.frame_set(f)
+            py = y_at(arc_of(cam_y(f)) + LEAD)
+            ft = world_to_camera_view(sc, sc.camera, Vector((path_x(py), py, 0.0)))
+            hd = world_to_camera_view(sc, sc.camera, Vector((path_x(py), py, 1.72)))
+            res[f] = [ft.x, 1 - ft.y, hd.x, 1 - hd.y]
+        json.dump(res, open(os.environ["W3D_PROJECT"], "w"))
+        return
     os.makedirs(os.path.join(OUT, "frames"), exist_ok=True)
     open(os.path.join(OUT, "tag.txt"), "w").write("swamis18-" + VARIANT.lower() + ("-stills" if os.environ.get("W3D_STILLS") else ""))
     b = min(b, sc.frame_end)
