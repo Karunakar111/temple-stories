@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Experience from "@/components/Experience";
-import { getDedication, stats } from "@/lib/store";
+import { getDedication, stats, episode } from "@/lib/store";
 import { dedicationLine } from "@/lib/relations";
 
 export const dynamic = "force-dynamic";
@@ -15,5 +15,5 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 export default async function DedicationPage({ params }: { params: Promise<{ id: string }> }) {
   const d = await getDedication((await params).id);
   if (!d) notFound();
-  return <Experience initialStats={await stats()} viewDedication={{ id: d.id, relation: d.relation, name: d.name, lamp_rank: d.lamp_rank }} />;
+  return <Experience initialStats={await stats()} viewDedication={{ id: d.id, relation: d.relation, name: d.name, town: d.town ?? null, lamp_rank: d.lamp_rank }} episode={await episode()} />;
 }

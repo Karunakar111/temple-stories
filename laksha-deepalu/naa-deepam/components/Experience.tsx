@@ -3,26 +3,29 @@ import { useEffect, useRef, useState } from "react";
 import { RELATIONS, dedicationLine, cleanName } from "@/lib/relations";
 import { loadHill, bakeHill, drawHill, toScreen, lerpCam, litLamps, ease, Cam, HillData } from "./hill";
 import { drawFlame } from "./flame";
-import { ind, shareDedication } from "./share";
+import { ind, shareDedication, CardFormat } from "./share";
+import { TOWNS, townById } from "@/lib/towns";
 
 type Stats = { followers: number; dedications: number; total: number };
-type Ded = { id: string; relation: string; name: string | null; lamp_rank: number };
+type Ded = { id: string; relation: string; name: string | null; town: string | null; lamp_rank: number };
+type Episode = { url: string; label: string };
 type Step = "intro" | "who" | "name" | "light" | "reveal";
 
-const IG = "https://www.instagram.com/gudikathalu/";
 const REST: Cam = { cx: 768, cy: 1880, z: 1.32 };
 const WIDE: Cam = { cx: 768, cy: 1500, z: 1.0 };
 
-export default function Experience({ initialStats, viewDedication }: { initialStats: Stats; viewDedication?: Ded | null }) {
+export default function Experience({ initialStats, viewDedication, episode }: { initialStats: Stats; viewDedication?: Ded | null; episode: Episode }) {
   const [step, setStep] = useState<Step>(viewDedication ? "reveal" : "intro");
   const [stats, setStats] = useState<Stats>(initialStats);
   const [relation, setRelation] = useState<string>("");
   const [name, setName] = useState("");
   const [consent, setConsent] = useState(false);
+  const [town, setTown] = useState("");
+  const [townN, setTownN] = useState(0);
   const [err, setErr] = useState("");
   const [ded, setDed] = useState<Ded | null>(viewDedication || null);
   const [lit, setLit] = useState(false);
-  const [sharing, setSharing] = useState(false);
+  const [sharing, setSharing] = useState<CardFormat | null>(null);
   const own = !viewDedication;
 
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -105,10 +108,10 @@ export default function Experience({ initialStats, viewDedication }: { initialSt
   async function ignite() {
     setErr("");
     try {
-      const r = await fetch("/api/dedications", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ relation, name, consent }) });
+      const r = await fetch("/api/dedications", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ relation, name, town: town || undefined, consent }) });
       const j = await r.json();
       if (!r.ok) throw new Error(j.error || "error");
-      setDed(j.dedication); setStats(j.stats);
+      setDed(j.dedication); setStats(j.stats); setTownN(j.townCount || 0);
       history.replaceState(null, "", `/d/${j.dedication.id}`);
       setTimeout(() => setStep("reveal"), 3200);
     } catch (e) {
@@ -162,6 +165,12 @@ export default function Experience({ initialStats, viewDedication }: { initialSt
           <input id="nm" className="input" value={name} maxLength={24} placeholder="ఉదా: లక్ష్మి" onChange={(e) => setName(e.target.value)} autoComplete="off" />
           <p className="hint">మొదటి పేరు మాత్రమే. పిల్లల కోసమైతే బంధుత్వం చాలు.</p>
           {!nameCheck.ok && <p className="err">{nameCheck.reason}</p>}
+          <label className="lbl" htmlFor="town">మీ ఊరు (ఐచ్ఛికం)</label>
+          <select id="town" className="input select" value={town} onChange={(e) => setTown(e.target.value)}>
+            <option value="">చెప్పకూడదనుకుంటున్నాను</option>
+            {TOWNS.map((t) => <option key={t.id} value={t.id}>{t.label}</option>)}
+          </select>
+          <p className="hint">మీ ఊరి నుండి ఎన్ని దీపాలు వెలిగాయో చూపిస్తాం.</p>
           <label className="consent"><input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} />
             <span>ఈ పేరు ఈ వెబ్‌సైట్‌లో, గుడి కథలు ఎపిసోడ్లలో కనిపించవచ్చు. తీసేయాలంటే @gudikathalu కి తెలియజేయండి.</span></label>
           <div className="row">
@@ -179,28 +188,35 @@ export default function Experience({ initialStats, viewDedication }: { initialSt
         </>
       )}
 
-      {step === "reveal" && ded && (
-        <>
-          <div id="mine-label" className="mine">{own ? "మీ దీపం" : "ఈ దీపం"}<span>{dedicationLine(ded.relation, ded.name)}</span></div>
-          <section className="panel bottom fade slow">
-            <p className="count big">{ind(stats.total)} <span>దీపాలు · లక్ష్యం 1,00,000</span></p>
-            {own ? (
-              <>
-                <button className="primary" disabled={sharing} onClick={async () => { setSharing(true); await shareDedication(dedicationLine(ded.relation, ded.name), stats.total, link); setSharing(false); }}>కుటుంబంతో పంచుకోండి</button>
-                <div className="row">
-                  <a className="ghost" href={IG} target="_blank" rel="noreferrer">కన్నె స్వామి యాత్ర చూడండి</a>
-                  <button className="ghost" onClick={() => { setDed(null); setName(""); setRelation(""); setConsent(false); S.current.litAt = 0; history.replaceState(null, "", "/"); setStep("who"); }}>ఇంకో దీపం</button>
-                </div>
-              </>
-            ) : (
-              <>
-                <button className="primary" onClick={() => { setDed(null); history.replaceState(null, "", "/"); setStep("who"); }}>మీరూ ఒక దీపం వెలిగించండి</button>
-                <a className="ghost" href={IG} target="_blank" rel="noreferrer">కన్నె స్వామి యాత్ర చూడండి</a>
-              </>
-            )}
-          </section>
-        </>
-      )}
+      {step === "reveal" && ded && (() => {
+        const line = dedicationLine(ded.relation, ded.name);
+        const from = townById(ded.town)?.from || null;
+        const share = async (f: CardFormat) => { setSharing(f); await shareDedication(line, stats.total, link, f, from); setSharing(null); };
+        return (
+          <>
+            <div id="mine-label" className="mine">{own ? "మీ దీపం" : "ఈ దీపం"}<span>{line}</span>{from && <em>{from}</em>}</div>
+            <section className="panel bottom fade slow">
+              <p className="count big">{ind(stats.total)} <span>దీపాలు · లక్ష్యం 1,00,000</span></p>
+              {own && from && townN > 0 && <p className="town">{from} <b>{ind(townN)}</b> {townN === 1 ? "దీపం" : "దీపాలు"}</p>}
+              {own ? (
+                <>
+                  <button className="primary" disabled={!!sharing} onClick={() => share("post")}>కుటుంబంతో పంచుకోండి</button>
+                  <div className="row">
+                    <button className="ghost" disabled={!!sharing} onClick={() => share("story")}>స్టోరీలో పెట్టండి</button>
+                    <a className="ghost gold" href={episode.url} target="_blank" rel="noreferrer">{episode.label}</a>
+                  </div>
+                  <button className="textbtn" onClick={() => { setDed(null); setName(""); setRelation(""); setConsent(false); setTownN(0); S.current.litAt = 0; history.replaceState(null, "", "/"); setStep("who"); }}>ఇంకో దీపం వెలిగించండి</button>
+                </>
+              ) : (
+                <>
+                  <button className="primary" onClick={() => { setDed(null); history.replaceState(null, "", "/"); setStep("who"); }}>మీరూ ఒక దీపం వెలిగించండి</button>
+                  <a className="ghost gold" href={episode.url} target="_blank" rel="noreferrer">{episode.label}</a>
+                </>
+              )}
+            </section>
+          </>
+        );
+      })()}
 
       <p className="disclose">ఇవి వర్చువల్ దీపాలు. శబరిమలలో మీ పేరున ఎలాంటి పూజ, దీపారాధన జరగదు. దీపాల సంఖ్య = ఫాలోవర్లు + అంకితాలు.</p>
     </main>
