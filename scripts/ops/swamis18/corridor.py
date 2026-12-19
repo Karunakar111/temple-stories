@@ -26,7 +26,7 @@ VARIANT = os.environ.get("VARIANT", "A")
 FPS = 30
 SPEED = 1.15          # m/s, matched to the pilgrim's stride in the Muse clip
 LEAD = 3.2            # pilgrim distance ahead of the camera (variant D)
-CURVE = 0.05          # path bends right: x = CURVE * (y - 1)^2
+CURVE = 0.035 if os.environ.get("VARIANT") == "D2" else 0.05   # path bends right: x = CURVE * (y - 1)^2
 CACHE = os.environ.get("PH_CACHE", "/tmp/phcache")
 random.seed(18)
 
@@ -75,7 +75,21 @@ def arc_of(y0):
     return _ARC[-1][0]
 
 
-GATE_Y = [4.0, 6.6, 9.2, 11.8, 14.4]
+# D2 camera: push, settle, push. Speed dips to 0.35 m/s at each station and peaks at 2.05 m/s between them.
+D2_FRAMES = 285                 # 9.5 s of corridor
+D2_PERIOD, D2_T0, D2_SETTLE = 3.0, 0.9, 4.0   # s per station, first settle time, camera distance before the gate at settle
+D2_LEAD, D2_WALK = 2.6, 1.15
+
+
+def cam_arc_d2(t):
+    a = 0.85 * D2_PERIOD / (2 * math.pi)
+    return arc_of(0.0) + 1.2 * t - a * (math.sin(2 * math.pi * (t - D2_T0) / D2_PERIOD) - math.sin(-2 * math.pi * D2_T0 / D2_PERIOD))
+
+
+if os.environ.get("VARIANT") == "D2":
+    GATE_Y = [y_at(cam_arc_d2(D2_T0 + D2_PERIOD * k) + D2_SETTLE) for k in range(5)]
+else:
+    GATE_Y = [4.0, 6.6, 9.2, 11.8, 14.4]
 GATES = [(path_x(y), y) for y in GATE_Y]   # (x, y) of each toran centre
 
 
@@ -291,8 +305,8 @@ def mat_plain(name, col, rough=0.6, emit=0.0, emit_col=None, sss=0.0):
     return m
 
 
-def mat_board(name, mask_path, wood_mat_asset):
-    """Maroon carved wood with raised gold letters from a code-made mask."""
+def mat_board(name, mask_path, wood_mat_asset, glow=0.0):
+    """Maroon carved wood with raised gold letters from a code-made mask. glow lifts the gold so it reads on a phone."""
     m, nt, b = node_mat(name)
     tex = ph_texture(wood_mat_asset) if wood_mat_asset else None
     mask = nt.nodes.new("ShaderNodeTexImage")
@@ -331,6 +345,13 @@ def mat_board(name, mask_path, wood_mat_asset):
     bp.inputs["Distance"].default_value = 0.004
     nt.links.new(mask.outputs["Color"], bp.inputs["Height"])
     nt.links.new(bp.outputs["Normal"], b.inputs["Normal"])
+    if glow:
+        b.inputs["Emission Color"].default_value = (1.0, 0.74, 0.32, 1)
+        mul = nt.nodes.new("ShaderNodeMath")
+        mul.operation = "MULTIPLY"
+        mul.inputs[1].default_value = glow
+        nt.links.new(mask.outputs["Color"], mul.inputs[0])
+        nt.links.new(mul.outputs[0], b.inputs["Emission Strength"])
     return m
 
 
@@ -403,7 +424,7 @@ def uv_cube(o, scale=1.0):
                 uv[li].uv = (v.x, v.y)
 
 
-def lathe(name, prof, mat, seg=48, parent=None, loc=(0, 0, 0)):
+def lathe(name, prof, mat, seg=48, parent=None, loc=(0, 0, 0), caps=True):
     """prof: list of (radius, z) from bottom to top. Closed ends."""
     bm = bmesh.new()
     rings = []
@@ -417,9 +438,9 @@ def lathe(name, prof, mat, seg=48, parent=None, loc=(0, 0, 0)):
         for i in range(seg):
             j = (i + 1) % seg
             bm.faces.new((rings[k][i], rings[k][j], rings[k + 1][j], rings[k + 1][i]))
-    if prof[0][0] > 0:
+    if prof[0][0] > 0 and caps:
         bm.faces.new(list(reversed(rings[0])))
-    if prof[-1][0] > 0:
+    if prof[-1][0] > 0 and caps:
         bm.faces.new(rings[-1])
     bmesh.ops.remove_doubles(bm, verts=bm.verts, dist=1e-6)
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
@@ -536,7 +557,7 @@ def toran(i, gx, gy, M, name_mask, num_mask):
         box(f"t{i}_fv{s}", (0.06, 0.05, bh + 0.12), (s * (bw / 2 + 0.03), -0.045, bz), M.gold, 0.012, root)
     for s in (-1, 1):
         box(f"t{i}_fh{s}", (bw + 0.12, 0.05, 0.06), (0, -0.045, bz + s * (bh / 2 + 0.03)), M.gold, 0.012, root)
-    face = plane(f"t{i}_face", bw, bh, mat_board(f"board{i}", name_mask, "dark_wood"), root)
+    face = plane(f"t{i}_face", bw, bh, mat_board(f"board{i}", name_mask, "dark_wood", 1.1 if VARIANT == "D2" else 0.0), root)
     face.rotation_euler = (math.pi / 2, 0, 0)
     face.location = (0, -0.041, bz)
     # number roundel on the beam front
@@ -545,10 +566,28 @@ def toran(i, gx, gy, M, name_mask, num_mask):
     disc.location = (0, -0.16, 3.1)
     bm = bmesh.new()
     bmesh.ops.create_circle(bm, cap_ends=True, radius=0.165, segments=48)
-    num = obj_from_bm(f"t{i}_num", bm, mat_board(f"num{i}", num_mask, None), smooth=False, parent=root)
+    num = obj_from_bm(f"t{i}_num", bm, mat_board(f"num{i}", num_mask, None, 1.4 if VARIANT == "D2" else 0.0), smooth=False, parent=root)
     num.rotation_euler = (math.pi / 2, 0, 0)
     num.location = (0, -0.196, 3.1)
     uv_unit(num, circle=True)
+    if VARIANT == "D2":                     # bigger medallion with a raised gold ring, and a warm light on board and medallion
+        for o in (disc, num):
+            o.scale = (1.45, 1.45, 1.45)
+            o.location.z = 2.98
+        num.location.y = -0.216
+        ring = lathe(f"t{i}_ring", [(0.255, 0.0), (0.29, 0.0), (0.29, 0.03), (0.255, 0.03), (0.255, 0.0)], M.gold, 64, root, caps=False)
+        ring.rotation_euler = (math.pi / 2, 0, 0)
+        ring.location = (0, -0.205, 2.98)
+        li = bpy.data.lights.new(f"boardlight{i}", "AREA")
+        li.shape = "RECTANGLE"
+        li.size, li.size_y = 2.2, 0.8
+        li.energy = 32.0
+        li.color = (1.0, 0.86, 0.66)
+        lo = link(bpy.data.objects.new(f"boardlight{i}", li))
+        lo.parent = root
+        lo.location = (0, -1.4, 2.05)
+        lo.rotation_euler = Vector((0, 1.4, 0.75)).to_track_quat("-Z", "Y").to_euler()
+        lo.visible_camera = False
     # marigold garlands and mango leaf fringe across the beam front
     for k, (sag, mat) in enumerate(((0.28, M.marigold), (0.16, M.marigold_y))):
         pts = catenary((-W / 2 - 0.1, -0.2 - k * 0.03, 2.98), (W / 2 + 0.1, -0.2 - k * 0.03, 2.98), sag, 70)
@@ -736,7 +775,7 @@ def build():
     W = 2.4
     rows = []
     for k in range(seg + 1):
-        y = -6 + 30 * k / seg
+        y = -6 + (36 if VARIANT == "D2" else 30) * k / seg
         x = path_x(y)
         rows.append((bm.verts.new((x - W / 2, y, 0)), bm.verts.new((x + W / 2, y, 0))))
     for k in range(seg):
@@ -748,7 +787,7 @@ def build():
         bm = bmesh.new()
         prev = None
         for k in range(seg + 1):
-            y = -6 + 30 * k / seg
+            y = -6 + (36 if VARIANT == "D2" else 30) * k / seg
             x = path_x(y) + s * (W / 2 + 0.08)
             ring = [bm.verts.new((x - 0.1, y, 0)), bm.verts.new((x - 0.1, y, 0.1)), bm.verts.new((x + 0.1, y, 0.1)), bm.verts.new((x + 0.1, y, 0))]
             if prev:
@@ -776,7 +815,7 @@ def build():
             builders[i](obj, M)
     # lamps along both kerbs
     y = -1.0
-    while y < 20:
+    while y < (28 if VARIANT == "D2" else 20):
         for s in (-1, 1):
             if all(abs(y - gy) > 1.1 for _, gy in GATES):
                 lamp(path_x(y) + s * (W / 2 + 0.35), y, M)
@@ -794,9 +833,12 @@ def build():
         uv_cyl(t)
     vegetation(M)
     world_and_light(sc)
-    if VARIANT == "D":
+    if VARIANT in ("D", "D2"):
         muse_environment()
+    if VARIANT == "D":
         stand_in()
+    if VARIANT == "D2":
+        pilgrim_card()
     camera(sc)
     render_settings(sc)
 
@@ -852,6 +894,9 @@ def muse_environment():
     o.location = (5.5, 40, 22)
     o.visible_shadow = False
     fol = mat_cutout("foliage", os.path.join(ASSETS, "foliage-cut.png"))
+    if VARIANT == "D2":
+        billboard_foliage(fol)
+        return
     rnd = random.Random(11)
     for k in range(28):
         s = 1 if k % 2 else -1
@@ -864,6 +909,74 @@ def muse_environment():
         c.location = (x, y, w * 0.5615 / 2 - 0.08)
         if rnd.random() < 0.5:
             c.scale.x = -1
+
+
+def plane_xz(name, w, h, mat, base=0.0):
+    """Vertical card facing -Y, bottom edge at z = base; UVs 0..1."""
+    bm = bmesh.new()
+    vs = [bm.verts.new((x * w / 2, 0, base + z * h)) for x, z in ((-1, 0), (1, 0), (1, 1), (-1, 1))]
+    bm.faces.new(vs)
+    uvl = bm.loops.layers.uv.new()
+    for f in bm.faces:
+        for l in f.loops:
+            l[uvl].uv = (l.vert.co.x / w + 0.5, (l.vert.co.z - base) / h)
+    return obj_from_bm(name, bm, mat, smooth=False)
+
+
+def face_camera(o):
+    c = o.constraints.new("LOCKED_TRACK")
+    c.target = bpy.context.scene.camera
+    c.track_axis = "TRACK_NEGATIVE_Y"
+    c.lock_axis = "LOCK_Z"
+
+
+_BILLBOARDS = []
+
+
+def billboard_foliage(mat):
+    """Layered cut-out jungle cards that always face the camera, so no edge or flat plane ever shows."""
+    rnd = random.Random(21)
+    for k in range(90):
+        s = 1 if k % 2 else -1
+        far = k % 3 == 0
+        y = -3 + rnd.uniform(0, 30)
+        depth = rnd.uniform(6.5, 12.0) if far else rnd.uniform(1.75, 5.5)
+        x = path_x(y) + s * depth
+        w = rnd.uniform(4.5, 8.0) if far else rnd.uniform(2.2, 4.4)
+        c = plane_xz(f"fcard{k}", w, w * 0.5615, mat, base=-0.1)
+        c.location = (x, y, 0)
+        if rnd.random() < 0.5:
+            c.scale.x = -1
+        _BILLBOARDS.append(c)
+
+
+def pilgrim_card():
+    """The keyed Muse pilgrim as a camera-facing card inside the world: real occlusion and a real cast shadow."""
+    meta = json.load(open(os.path.join(ASSETS, "pilgrim", "pilgrim.json")))
+    hm = 1.72 / meta["height_px"]                   # metres per pixel
+    w, h = meta["w"] * hm, meta["h"] * hm
+    base = -(meta["h"] - meta["foot_y"]) * hm
+    m, nt, b = node_mat("pilgrim")
+    im = nt.nodes.new("ShaderNodeTexImage")
+    img = bpy.data.images.load(os.path.join(ASSETS, "pilgrim", "p01.png"))
+    img.source = "SEQUENCE"
+    im.image = img
+    im.image_user.frame_duration = meta["frames"]
+    im.image_user.frame_start = 1
+    im.image_user.use_cyclic = True
+    im.image_user.use_auto_refresh = True
+    nt.links.new(im.outputs["Color"], b.inputs["Base Color"])
+    nt.links.new(im.outputs["Alpha"], b.inputs["Alpha"])
+    nt.links.new(im.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = 0.55
+    b.inputs["Roughness"].default_value = 0.6
+    o = plane_xz("pilgrim", w, h, m, base=base)
+    o.location.x -= (meta["cx"] - meta["w"] / 2) * hm
+    global PILGRIM
+    PILGRIM = o
+
+
+PILGRIM = None
 
 
 def stand_in():
@@ -896,7 +1009,7 @@ def world_and_light(sc):
         bgn.inputs["Color"].default_value = (0.55, 0.62, 0.55, 1)
         bgn.inputs["Strength"].default_value = 0.6
     sun = bpy.data.lights.new("sun", "SUN")
-    sun.energy = 4.2
+    sun.energy = 5.2 if VARIANT == "D2" else 4.2
     sun.color = (1.0, 0.82, 0.6)
     sun.angle = math.radians(1.5)
     so = link(bpy.data.objects.new("sun", sun))
@@ -913,7 +1026,7 @@ def world_and_light(sc):
     vnt = vm.node_tree
     vnt.nodes.remove(vnt.nodes["Principled BSDF"])
     pv = vnt.nodes.new("ShaderNodeVolumePrincipled")
-    pv.inputs["Density"].default_value = 0.008
+    pv.inputs["Density"].default_value = 0.013 if VARIANT == "D2" else 0.008
     pv.inputs["Anisotropy"].default_value = 0.55
     pv.inputs["Color"].default_value = (0.95, 0.9, 0.82, 1)
     vnt.links.new(pv.outputs[0], vnt.nodes["Material Output"].inputs["Volume"])
@@ -936,6 +1049,9 @@ def camera(sc):
     co = link(bpy.data.objects.new("cam", cd))
     sc.camera = co
     frames = 240 if VARIANT == "A" else 180
+    if VARIANT == "D2":
+        camera_d2(sc, co, cd)
+        return
     for f in range(1, frames + 1):
         y = cam_y(f)
         bob = 0.012 * math.sin(2 * math.pi * (f - 1) / FPS / 1.05)      # a soft walking sway
@@ -950,6 +1066,31 @@ def camera(sc):
         cd.dof.focus_distance = LEAD if VARIANT == "D" else 4.0
     sc.frame_start = 1
     sc.frame_end = frames
+
+
+def camera_d2(sc, co, cd):
+    for c in _BILLBOARDS:
+        face_camera(c)
+    face_camera(PILGRIM)
+    cd.dof.focus_object = PILGRIM
+    cd.dof.aperture_fstop = 4.0
+    for f in range(1, D2_FRAMES + 1):
+        t = (f - 1) / FPS
+        sa = cam_arc_d2(t)
+        y = y_at(sa)
+        bob = 0.010 * math.sin(2 * math.pi * t / 1.17)
+        pos = Vector((path_x(y), y, 1.55 + bob))
+        ya = y_at(sa + 3.0)
+        q = (Vector((path_x(ya), ya, 1.95)) - pos).to_track_quat("-Z", "Y")
+        co.location = pos
+        co.rotation_euler = q.to_euler()
+        co.keyframe_insert("location", frame=f)
+        co.keyframe_insert("rotation_euler", frame=f)
+        yp = y_at(cam_arc_d2(0) + D2_LEAD + D2_WALK * t)
+        PILGRIM.location = (path_x(yp), yp, 0.0)
+        PILGRIM.keyframe_insert("location", frame=f)
+    sc.frame_start = 1
+    sc.frame_end = D2_FRAMES
 
 
 def render_settings(sc):
