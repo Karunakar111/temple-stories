@@ -78,6 +78,11 @@ def board(n, letters_only=False):
         mask = os.path.join(OUT, "blank.png")
         Image.new("L", (64, 64), 0).save(mask)
     m = L["mat_board"](f"b{n}", mask, None, glow=0.35)
+    if os.environ.get("E2") and not letters_only:   # face plane takes the same deep maroon
+        bsdf = m.node_tree.nodes["Principled BSDF"]
+        for nd in m.node_tree.nodes:
+            if nd.type == "RGB":
+                nd.outputs[0].default_value = (0.045, 0.006, 0.005, 1)
     if letters_only:      # transparent everywhere except the letters
         nt = m.node_tree
         b = nt.nodes["Principled BSDF"]
@@ -87,7 +92,13 @@ def board(n, letters_only=False):
     face.rotation_euler = (math.pi / 2, 0, 0)
     face.location = (0, 0, 0)
     if not letters_only:
-        L["box"]("panel", (bw + 0.16, 0.07, bh + 0.16), (0, 0.04, 0), L["mat_plain"]("maroon", (0.09, 0.012, 0.01), 0.6), 0.015)
+        maroon = (0.045, 0.006, 0.005) if os.environ.get("E2") else (0.09, 0.012, 0.01)
+        L["box"]("panel", (bw + 0.16, 0.07, bh + 0.16), (0, 0.04, 0), L["mat_pbr"]("maroonwood", None, 3.0, None, maroon, 0.45, 0.15), 0.015)
+        if os.environ.get("E2"):           # elegant inner gold line and corner bosses
+            for s2 in (-1, 1):
+                L["box"](f"iv{s2}", (0.014, 0.02, bh - 0.06), (s2 * (bw / 2 - 0.05), -0.012, 0), M_gold, 0.004)
+                L["box"](f"ih{s2}", (bw - 0.1, 0.02, 0.014), (0, -0.012, s2 * (bh / 2 - 0.05)), M_gold, 0.004)
+            L["spheres"]("bosses", [(sx * (bw / 2 + 0.03), -0.03, sz * (bh / 2 + 0.03)) for sx in (-1, 1) for sz in (-1, 1)], 0.045, M_gold, None, 2)
         for s in (-1, 1):
             L["box"](f"fv{s}", (0.06, 0.05, bh + 0.12), (s * (bw / 2 + 0.03), -0.005, 0), M_gold, 0.012)
             L["box"](f"fh{s}", (bw + 0.12, 0.05, 0.06), (0, -0.005, s * (bh / 2 + 0.03)), M_gold, 0.012)
